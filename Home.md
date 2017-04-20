@@ -8,3 +8,4 @@ More information:
 * [astro-api installation documentation](installation)
 * [astro-api **event** documentation](event)
 * [astro-api **state** documentation](state)
+* [**astro.met.no** notifications](notifications)
