@@ -1,4 +1,4 @@
-# atro-api installation documentation
+# astro-api installation documentation
 
 ### Setting up emacs on Ubuntu Xenial
 
