@@ -1,0 +1,122 @@
+# atro-api installation documentation
+
+### Setting up emacs on Ubuntu Xenial
+
+Install emacs (and get rid of the default electric-indentation-mode):
+
+     sudo apt update
+
+     sudo apt-get install emacs
+
+     echo "(when (fboundp 'electric-indent-mode) (electric-indent-mode -1))" >> ~/.emacs
+
+### Creating a new partition (`/astro`)
+
+Create a new partition on your unformatted disk:
+ 
+    sudo apt install gparted
+
+    sudo gparted
+
+Select your unformatted device (/dev/vdb1) and create the new partition:
+   1.  device > create partition table -> apply (msdos)
+   2.  make partition
+
+Create the mounting point `/astro` and mount the `/dev/vdb1`:
+
+    sudo echo "/dev/vdb1 /astro ext4 defaults 0 0" >>  /etc/fstab
+
+    sudo mkdir /astro
+
+    sudo mount /astro
+
+    sudo chmod a+rwx /astro
+
+### Put your code into the `/astro` partition
+
+    cd /astro
+
+    sudo apt-get install git
+
+    git clone https://github.com/FrankThomasTveter/astro-api 
+
+### Compile the **astro-api** code
+
+    sudo apt install tcsh
+
+    sudo apt install make
+
+    sudo apt-get install gfortran
+
+    sudo apt install devscripts
+
+    cd astro/src
+
+    make
+
+    cd astro/perl
+
+    perl Makefile.PL
+
+    make
+
+    sudo make install
+
+### install apache2 with mod_perl
+
+    sudo su
+
+    # sudo locale-gen en_US:en
+
+    # sudo locale-gen "en_US.UTF-8"
+
+    # sudo useradd -d /home/www -m www
+
+    # tail -f /var/log/apache2/error.log
+
+    # Firefox Web-Konsole: Ctrl+shift+K
+
+    sudo apt-get install libdatetime-perl
+
+    sudo apt-get install libxml-libxml-perl
+
+    sudo dpkg --configure -a
+
+    sudo apt-get install apache2
+
+    #sudo apt-get install libapache2-mod-perl2
+
+    sudo apt install aptitude
+
+    sudo aptitude install libapache2-mod-perl2
+
+    cd /etc/apache2/
+    
+    ls
+
+    cd sites-enabled/
+
+    emacs 000-default.conf
+
+    ########## add script aliases as indicated below
+        DocumentRoot /home/www/html
+
+        ScriptAlias "/cgi-bin/" "/home/www/cgi-bin/"
+        <Directory "/home/www/cgi-bin">
+        AllowOverride None
+        Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
+        Require all granted
+        </Directory>
+    ############
+
+    ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
+
+    ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
+
+    ls -l /etc/apache2/mods-enabled/ | grep cgi
+
+    service apache2 reload
+
+    tail -f /var/log/apache2/error.log
+
+The apache2 webserver should now be running and availabel under your [localhost](http://localhost/index.html).
