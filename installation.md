@@ -32,7 +32,7 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
     sudo chmod a+rwx /astro
 
-### Put your code into the `/astro` partition
+### Clone the **astro-api** source to the `/astro` partition
 
     cd /astro
 
@@ -120,3 +120,14 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
     tail -f /var/log/apache2/error.log
 
 The apache2 webserver should now be running and availabel under your [localhost](http://localhost/index.html).
+
+### Copy the html and cgi-bin code to their dedicated directories
+
+    sudo mv html/astro /var/www/html
+    sudo mv cgi-bin/astro /astro/cgi-bin
+
+### Test your local installation
+
+[Demonstration](http://localhost/astro/index.html).
+
+
