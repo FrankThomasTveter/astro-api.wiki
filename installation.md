@@ -1,8 +1,8 @@
 # astro-api installation documentation
 
-### Remote login to your Ubuntu Xenial server
+### Remote login to your Ubuntu Xenial server (with graphics-forwarding)
 
-    ssh <ubuntu>@<astro.met.no>
+    ssh -X <ubuntu>@<astro.met.no>
 
 ### Install useful tools
 
