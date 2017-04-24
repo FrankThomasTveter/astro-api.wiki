@@ -62,9 +62,9 @@ And this is the resulting XML output:
 
 URL arguments:
 * **eventid**`=100;`
-* **eventVal1`=<latitude of observer (deg)>;`
-* **eventVal2`=<longtitude of observer (deg)>;`
-* **eventVal3`=<height of observer (deg)>;`
+* **eventVal1**`=<latitude of observer (deg)>;`
+* **eventVal2**`=<longtitude of observer (deg)>;`
+* **eventVal3**`=<height of observer (deg)>;`
 
 XML report output:  
 * **repId**`=100` : if (**repVal**` >= 1`) "moon is above horison", (**repVal**` <=-1`) "moon is below"
