@@ -1,10 +1,30 @@
 # astro-api installation documentation
 
-### Setting up emacs on Ubuntu Xenial
+### Remote login to your Ubuntu Xenial server
+
+    ssh <ubuntu>@<astro.met.no>
+
+### Install useful tools
+
+    sudo apt update
+
+    sudo apt-get install git
+
+    sudo apt install tcsh
+
+    sudo apt install make
+
+    sudo apt-get install gfortran
+
+    sudo apt install devscripts
+ 
+    sudo apt install gparted
+
+    sudo apt-get install libdatetime-perl
+
+    sudo apt-get install libxml-libxml-perl
 
 Install emacs (and get rid of the default electric-indentation-mode):
-
-     sudo apt update
 
      sudo apt-get install emacs
 
@@ -13,8 +33,6 @@ Install emacs (and get rid of the default electric-indentation-mode):
 ### Creating a new partition (`/astro`)
 
 Create a new partition on your unformatted disk:
- 
-    sudo apt install gparted
 
     sudo gparted
 
@@ -36,19 +54,9 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
     cd /astro
 
-    sudo apt-get install git
-
     git clone https://github.com/FrankThomasTveter/astro-api 
 
 ### Compile the **astro-api** code
-
-    sudo apt install tcsh
-
-    sudo apt install make
-
-    sudo apt-get install gfortran
-
-    sudo apt install devscripts
 
     cd astro/src
 
@@ -75,10 +83,6 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
     # tail -f /var/log/apache2/error.log
 
     # Firefox Web-Konsole: Ctrl+shift+K
-
-    sudo apt-get install libdatetime-perl
-
-    sudo apt-get install libxml-libxml-perl
 
     sudo dpkg --configure -a
 
@@ -126,8 +130,9 @@ The apache2 webserver should now be running and availabel under your [localhost]
     sudo mv html/astro /var/www/html
     sudo mv cgi-bin/astro /astro/cgi-bin
 
-### Test your local installation
+### Test your installation
 
-[Demonstration](http://localhost/astro/index.html).
+Compare your [local demonstration](http://localhost/astro/index.html) of the **astro-api** 
+to the [online demonstration](http://astro.met.no/astro/index.html).
 
 
