@@ -123,12 +123,16 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
     tail -f /var/log/apache2/error.log
 
+Kill the `sudo su` shell:
+
+    Ctrl + d
+
 The apache2 webserver should now be running and availabel under your [localhost](http://localhost/index.html).
 
 ### Copy the html and cgi-bin code to their dedicated directories
 
-    sudo mv html/astro /var/www/html
-    sudo mv cgi-bin/astro /astro/cgi-bin
+    sudo mv /astro/astro/html/astro     /var/www/html
+    sudo mv /astro/astro/cgi-bin/astro  /astro/cgi-bin
 
 ### Test your installation
 
