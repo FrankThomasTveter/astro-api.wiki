@@ -193,19 +193,34 @@ URL arguments:
 XML output:  
 * **repId**=190 : **repVal** = \<sun range (km)\>
 
-### 200 - DETECT EARTH IN APHELION
+### 195 - DETECT EARTH IN APHELION
+
+URL arguments:
+* **eventid**=195
+
+XML output:  
+* **repId**=195 : **repVal** = \<sun range (km)\>
+
+Example: [http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=195;eventStart=2014-10-10T10:10:10Z;eventSearch=1](http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=195;eventStart=2014-10-10T10:10:10Z;eventSearch=1)
+
+***
+
+### 200 - DETECT MOON IN PERIGEE
 
 URL arguments:
 * **eventid**=200
 
 XML output:  
-* **repId**=200 : **repVal** = \<sun range (km)\>
+* **repId**=200 : **repVal** = \<moon range (km)\>
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=200;eventStart=2014-10-10T10:10:10Z;eventSearch=1](http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=200;eventStart=2014-10-10T10:10:10Z;eventSearch=1)
+### 205 - DETECT MOON IN APOGEE
 
-***
-      
+URL arguments:
+* **eventid**=205
 
+XML output:  
+* **repId**=205 : **repVal** = \<moon range (km)\>
+   
 ### 210 - DETECT NEW MOON (PHASE=0/100)
 
 URL arguments:
@@ -272,7 +287,7 @@ URL arguments:
 XML output:  
 * **repId**=280 : event found
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;eventStart=2014-10-10T10:10:10Z;eventSearch=1](http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;eventStart=2014-10-10T10:10:10Z;eventSearch=1)
+Example: [http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;eventStart=2014-10-10T10:10:10Z;eventSearch=1](http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;eventStart=2014-10-10T10:10:10Z;eventSearch=1)
 
 ***
       
