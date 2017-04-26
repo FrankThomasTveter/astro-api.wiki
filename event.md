@@ -8,6 +8,7 @@
 [Polar day/night Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#940---detect-local-polar-lunar-day-start),
 [Apparent Solar/Lunar time](https://github.com/FrankThomasTveter/astro-api/wiki/event#750---detect-local-diurnal-sun-azimuth-0north-90east),
 [Moon Orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#200---detect-moon-in-perigee),
+[Moon Equinoxes](https://github.com/FrankThomasTveter/astro-api/wiki/event#290---detect-lunar-winter-solstice),
 [Solar eclipse](https://github.com/FrankThomasTveter/astro-api/wiki/event#980---detect-local-solar-eclipse-minocc-maxocc),
 [Lunar eclipse](https://github.com/FrankThomasTveter/astro-api/wiki/event#550---detect-lunar-eclipse-minocc-maxocc),
 [Earth orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#150---detect-winter-solstice),
@@ -311,7 +312,43 @@ XML output:
 Example: [http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;eventStart=2014-10-10T10:10:10Z;eventSearch=1](http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;eventStart=2014-10-10T10:10:10Z;eventSearch=1)
 
 ***
-      
+
+### 290 - DETECT LUNAR WINTER SOLSTICE
+
+URL arguments:
+* **eventid**=290
+
+XML output:  
+* **repId**=290 : event found
+
+### 292 - DETECT LUNAR VERNAL EQUINOX
+
+URL arguments:
+* **eventid**=292
+
+XML output:  
+* **repId**=292 : event found
+
+### 294 - DETECT LUNAR SUMMER SOLSTICE
+
+URL arguments:
+* **eventid**=294
+
+XML output:  
+* **repId**=294 : event found
+
+### 296 - DETECT LUNAR AUTUMNAL EQUINOX
+
+URL arguments:
+* **eventid**=296
+
+XML output:  
+* **repId**=296 : event found
+
+
+Example: [http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=290;event2Id=292;event3Id=294;event4Id=296;event5Id=200;event6Id=205;eventStart=2014-10-10T10:10:10Z;eventSearch=1](http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=290;event2Id=292;event3Id=294;event4Id=296;event5Id=200;event6Id=205;eventStart=2014-10-10T10:10:10Z;eventSearch=1)
+
+***
 
 ### 300 - DETECT MERCURY INFERIOR CONJUNCTION
 
