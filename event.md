@@ -1,5 +1,5 @@
 
-# **astro-api** `cgi-bin/event.pl` documentation
+# `cgi-bin/event.pl` documentation
 
 ## Interface
 
