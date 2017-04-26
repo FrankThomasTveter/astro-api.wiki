@@ -1,24 +1,24 @@
 
 # `cgi-bin/event.pl` documentation
 
-[Elevation Sun](https://github.com/FrankThomasTveter/astro-api/wiki/event#600---detect-local-diurnal-sun-rise),
-[Elevation Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#800---detect-local-diurnal-moon-rise),
+[Sun elevation](https://github.com/FrankThomasTveter/astro-api/wiki/event#600---detect-local-diurnal-sun-rise),
+[Moon elevation](https://github.com/FrankThomasTveter/astro-api/wiki/event#800---detect-local-diurnal-moon-rise),
 [Twilight](https://github.com/FrankThomasTveter/astro-api/wiki/event#640---detect-local-diurnal-civil-twilight-start),
 [Polar day/night Sun](https://github.com/FrankThomasTveter/astro-api/wiki/event#900---detect-local-polar-sun-day-start),
 [Polar day/night Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#940---detect-local-polar-lunar-day-start),
-[Time Solar/Lunar](https://github.com/FrankThomasTveter/astro-api/wiki/event#750---detect-local-diurnal-sun-azimuth-0north-90east),
-[Orbit Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#200---detect-moon-in-perigee),
-[Eclipse Sun](https://github.com/FrankThomasTveter/astro-api/wiki/event#980---detect-local-solar-eclipse-minocc-maxocc),
-[Eclipse Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#550---detect-lunar-eclipse-minocc-maxocc),
-[Orbit Earth](https://github.com/FrankThomasTveter/astro-api/wiki/event#150---detect-winter-solstice),
-[Orbit Mercury](https://github.com/FrankThomasTveter/astro-api/wiki/event#300---detect-mercury-inferior-conjunction),
-[Orbit Venus](https://github.com/FrankThomasTveter/astro-api/wiki/event#340---detect-venus-inferior-conjunction),
-[Orbit Mars ](https://github.com/FrankThomasTveter/astro-api/wiki/event#380---detect-mars-conjunction),
-[Orbit Jupiter](https://github.com/FrankThomasTveter/astro-api/wiki/event#420---detect-jupiter-conjunction),
-[Orbit Saturn](https://github.com/FrankThomasTveter/astro-api/wiki/event#460---detect-saturn-conjunction),
+[Apparent Solar/Lunar time](https://github.com/FrankThomasTveter/astro-api/wiki/event#750---detect-local-diurnal-sun-azimuth-0north-90east),
+[Moon Orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#200---detect-moon-in-perigee),
+[Solar eclipse](https://github.com/FrankThomasTveter/astro-api/wiki/event#980---detect-local-solar-eclipse-minocc-maxocc),
+[Lunar eclipse](https://github.com/FrankThomasTveter/astro-api/wiki/event#550---detect-lunar-eclipse-minocc-maxocc),
+[Earth orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#150---detect-winter-solstice),
+[Mercury orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#300---detect-mercury-inferior-conjunction),
+[Venus orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#340---detect-venus-inferior-conjunction),
+[Mars orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#380---detect-mars-conjunction),
+[Jupiter orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#420---detect-jupiter-conjunction),
+[Saturn orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#460---detect-saturn-conjunction),
 [Transit Mercury/Venus](https://github.com/FrankThomasTveter/astro-api/wiki/event#500---detect-mercury-transit-anywhere-on-earth),
-[State Moon/Sun](https://github.com/FrankThomasTveter/astro-api/wiki/event#100---report-local-initial-moon-state),
-[State Solar system](https://github.com/FrankThomasTveter/astro-api/wiki/event#1000---report-local-tc-ef-solar-system-positions-at-time-increment)  
+[Moon/Sun state](https://github.com/FrankThomasTveter/astro-api/wiki/event#100---report-local-initial-moon-state),
+[Solar system state](https://github.com/FrankThomasTveter/astro-api/wiki/event#1000---report-local-tc-ef-solar-system-positions-at-time-increment)  
 
 ***
 
