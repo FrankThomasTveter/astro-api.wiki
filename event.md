@@ -8,7 +8,7 @@
 [Polar day/night Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#940---detect-local-polar-lunar-day-start),
 [Apparent Solar/Lunar time](https://github.com/FrankThomasTveter/astro-api/wiki/event#750---detect-local-diurnal-sun-azimuth-0north-90east),
 [Moon Orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#200---detect-moon-in-perigee),
-[Moon Equinoxes](https://github.com/FrankThomasTveter/astro-api/wiki/event#290---detect-lunar-winter-solstice),
+[Moon Equinoxes](https://github.com/FrankThomasTveter/astro-api/wiki/event#290---detect-northern-lunastice),
 [Solar eclipse](https://github.com/FrankThomasTveter/astro-api/wiki/event#980---detect-local-solar-eclipse-minocc-maxocc),
 [Lunar eclipse](https://github.com/FrankThomasTveter/astro-api/wiki/event#550---detect-lunar-eclipse-minocc-maxocc),
 [Earth orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#150---detect-winter-solstice),
@@ -175,7 +175,7 @@ Example: [http://astro.met.no/astro/cgi-bin/event.pl/?eventId=130;eventStart=201
 
 ***
 
-### 150 - DETECT WINTER SOLSTICE
+### 150 - DETECT NORTHERN SOLSTICE
 
 URL arguments:
 * **eventid**=150
@@ -183,7 +183,7 @@ URL arguments:
 XML output:  
 * **repId**=150 : event found
 
-### 160 - DETECT VERNAL EQUINOX
+### 160 - DETECT ASCENDING SOLAR EQUINOX
 
 URL arguments:
 * **eventid**=160
@@ -191,7 +191,7 @@ URL arguments:
 XML output:  
 * **repId**=160 : event found
 
-### 170 - DETECT SUMMER SOLSTICE
+### 170 - DETECT SOUTHERN SOLSTICE
 
 URL arguments:
 * **eventid**=170
@@ -199,7 +199,7 @@ URL arguments:
 XML output:  
 * **repId**=170 : event found
 
-### 180 - DETECT AUTUMNAL EQUINOX
+### 180 - DETECT DESCENDING SOLAR EQUINOX
 
 URL arguments:
 * **eventid**=180
@@ -313,7 +313,7 @@ Example: [http://astro.met.no/astro/cgi-bin/event.pl/?event1Id=210;event2Id=220;
 
 ***
 
-### 290 - DETECT LUNAR WINTER SOLSTICE
+### 290 - DETECT NORTHERN LUNASTICE
 
 URL arguments:
 * **eventid**=290
@@ -321,7 +321,7 @@ URL arguments:
 XML output:  
 * **repId**=290 : event found
 
-### 292 - DETECT LUNAR VERNAL EQUINOX
+### 292 - DETECT ASCENDING LUNAR EQUINOX
 
 URL arguments:
 * **eventid**=292
@@ -329,7 +329,7 @@ URL arguments:
 XML output:  
 * **repId**=292 : event found
 
-### 294 - DETECT LUNAR SUMMER SOLSTICE
+### 294 - DETECT SOUTHERN LUNASTICE
 
 URL arguments:
 * **eventid**=294
@@ -337,7 +337,7 @@ URL arguments:
 XML output:  
 * **repId**=294 : event found
 
-### 296 - DETECT LUNAR AUTUMNAL EQUINOX
+### 296 - DETECT DESCENDING LUNAR EQUINOX
 
 URL arguments:
 * **eventid**=296
