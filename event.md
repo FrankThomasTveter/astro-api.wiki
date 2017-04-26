@@ -11,7 +11,7 @@
 [Moon Equinoxes](https://github.com/FrankThomasTveter/astro-api/wiki/event#290---detect-northern-lunastice),
 [Solar eclipse](https://github.com/FrankThomasTveter/astro-api/wiki/event#980---detect-local-solar-eclipse-minocc-maxocc),
 [Lunar eclipse](https://github.com/FrankThomasTveter/astro-api/wiki/event#550---detect-lunar-eclipse-minocc-maxocc),
-[Earth orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#150---detect-winter-solstice),
+[Earth orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#150---detect-northern-solstice),
 [Mercury orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#300---detect-mercury-inferior-conjunction),
 [Venus orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#340---detect-venus-inferior-conjunction),
 [Mars orbit](https://github.com/FrankThomasTveter/astro-api/wiki/event#380---detect-mars-conjunction),
