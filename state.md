@@ -1,4 +1,5 @@
 
+
 # `cgi-bin/state.pl` documentation
 
 The `cgi-bin/state.pl` can be used to retrieved the state of the solar system as seen from an observer at any specified times.
@@ -85,24 +86,25 @@ And this is the resulting XML output:
      </times>  
     </solarsystem>
 
-The XML master node, `<solarsystem\>` contains an `<location\>`, `<initial\>` and `<times\>` node.
+The XML master node, `<solarsystem/>` contains a `<location/>`, `<initial/>` and `<times/>` node.
 
-The `<location\>` node repeats the geographic location of observer.
+The `<location/>` node repeats the geographic location of observer.
 
-The `<initial\>` node contains a list of `<body\>` nodes, where each `<body\>` node contains the right ascencsion 
-and declination of the rotational poles, along with rotational rate and standard gravitional parameters for the 
-available celestial bodies in the solar system.
+The time independent `<initial/>` node contains a list of `<body/>` nodes, where each `<body/>` node contains 
+the right ascencsion and declination of the rotational poles, along with rotational rate and standard gravitional 
+parameters for the available celestial bodies in the solar system.
 
-The `<times`>` node  contain a list of `<time\>` nodes, where each `<time\>` node contains an
-`<observer\>` node and a `<state\>` node. 
-The `jd2000` attribute in the `<time\>` node refers to the number of julian days since the epoch 2000-01-01T12:0:0Z.
+The `<times>` node  contain a list of `<time/>` nodes, one for each of the requested times.
+The `jd2000` attribute in the `<time/>` node refers to the number of julian days since the epoch 2000-01-01T12:0:0Z.
+Each `<time/>` node contains an `<observer/>` node and a `<state/>` node. 
 
-The `<observer\>` attribute `body` indicates which celestial body is used as origo.
-The attribute `ref` indicates the coordinate axis used, and `MJD2000` is the commonly used "mean system of date at the epoch 2000-01-01T12:0:0Z".
-The '<i\>`, `<j\>` and `<k\>` nodes indicate the axis of the earth fixed coordinate system
-with x-axis pointing towards the observer and z-axis pointing along the rotational axis of the celestial body.
-The `<location\>` indicates the position of the observer.
-The `<zenith\>` node indicates the zenith-direction.
+The `<observer/>` node attribute `body` indicates which celestial body is used as origo and the attribute `ref` indicates the coordinate axis used.
+`MJD2000` is the commonly used "mean system of date at the epoch 2000-01-01T12:0:0Z" coordinate axis.
+The `<i/>`, `<j/>` and `<k/>` nodes indicate the axis of the earth fixed coordinate system
+with k-axis pointing along the rotational axis of the celestial body and i-axis pointing from the rotational axis towards the observer.
+The `<location/>` indicates the Cartesian coordinates of the observer.
+The `<zenith/>` node indicates the zenith-direction relative to the reference ellipsoide.
 
-The `<state\>` node contains a list of `<body\>` nodes that specify the position and velocity of 
+The `<state/>` node contains a list of `<body/>` nodes that specify the position and velocity of 
 the available celestial bodies in the solar system. The default origo is here the solar system barycentre.
+
