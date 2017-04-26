@@ -1,16 +1,37 @@
 
 # `cgi-bin/event.pl` documentation
 
-## Interface
+[Elevation Sun](https://github.com/FrankThomasTveter/astro-api/wiki/event#600---detect-local-diurnal-sun-rise),
+[Elevation Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#800---detect-local-diurnal-moon-rise),
+[Twilight](https://github.com/FrankThomasTveter/astro-api/wiki/event#640---detect-local-diurnal-civil-twilight-start),
+[Polar day/night Sun](https://github.com/FrankThomasTveter/astro-api/wiki/event#900---detect-local-polar-sun-day-start),
+[Polar day/night Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#940---detect-local-polar-lunar-day-start),
+[Time Solar/Lunar](https://github.com/FrankThomasTveter/astro-api/wiki/event#750---detect-local-diurnal-sun-azimuth-0north-90east),
+[Orbit Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#200---detect-moon-in-perigee),
+[Eclipse Sun](https://github.com/FrankThomasTveter/astro-api/wiki/event#980---detect-local-solar-eclipse-minocc-maxocc),
+[Eclipse Moon](https://github.com/FrankThomasTveter/astro-api/wiki/event#550---detect-lunar-eclipse-minocc-maxocc),
+[Orbit Earth](https://github.com/FrankThomasTveter/astro-api/wiki/event#150---detect-winter-solstice),
+[Orbit Mercury](https://github.com/FrankThomasTveter/astro-api/wiki/event#300---detect-mercury-inferior-conjunction),
+[Orbit Venus](https://github.com/FrankThomasTveter/astro-api/wiki/event#340---detect-venus-inferior-conjunction),
+[Orbit Mars ](https://github.com/FrankThomasTveter/astro-api/wiki/event#380---detect-mars-conjunction),
+[Orbit Jupiter](https://github.com/FrankThomasTveter/astro-api/wiki/event#420---detect-jupiter-conjunction),
+[Orbit Saturn](https://github.com/FrankThomasTveter/astro-api/wiki/event#460---detect-saturn-conjunction),
+[Transit Mercury/Venus](https://github.com/FrankThomasTveter/astro-api/wiki/event#500---detect-mercury-transit-anywhere-on-earth),
+[State Moon/Sun](https://github.com/FrankThomasTveter/astro-api/wiki/event#100---report-local-initial-moon-state),
+[State Solar system](https://github.com/FrankThomasTveter/astro-api/wiki/event#1000---report-local-tc-ef-solar-system-positions-at-time-increment)  
+
+***
+
+## `cgi-bin/event.pl` interface
 
 All times are in UTC. Coordinates are given with east and north as positive values.
 
 A `cgi-bin/event.pl?` URL-request has the following parameters:
 * **eventStart**:   start time given as "YYYY-MM-DDTHH:MI:SSZ"
-* **eventSearch**:  event search code; -1:previous, +1:next, 0: both, +2:until eventStop
-* **eventStop**:    report all events until **eventStop** given as "YYYY-MM-DDTHH:MI:SSZ", must only be present if **eventSearch*=+2.
+* **eventSearch**:  event search code; -1:previous, +1:next, 0: both, +2:until **eventStop**
+* **eventStop**:    report all events until **eventStop** given as "YYYY-MM-DDTHH:MI:SSZ", must only be present if **eventSearch**=+2.
 * **eventId**:      requested event id (SEE TABLES BELOW)
-* **eventVal**`<N>`:  input data (SEE TABLES BELOW) array, where `<N>` is the array index.
+* **eventVal**\<N\>:  input data (SEE TABLES BELOW) array, where \<N\> is the array index.
 * **debug**:  report CPU-usage: `1` for active otherwise inactive.
 
 Several event-requests can be processed in the same URL by 
@@ -39,7 +60,7 @@ Each event contains reports with data attributes:
 * **repVal** : report value
 * **hint** : a redundant description of the report
 
-### Example of `cgi-bin/event.pl?` URL
+### `cgi-bin/event.pl` example
 
 This is an example of a `cgi-bin/event.pl?` [URL](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;event1Id=600;event3Id=610;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;):
 
@@ -62,14 +83,14 @@ And this is the resulting XML output:
 
 URL arguments:
 * **eventid**=100;
-* **eventVal1**=<geographic latitude of observer (deg)>;
-* **eventVal2**=<geographic longitude of observer (deg)>;`
-* **eventVal3**=<height of observer above reference ellipsoide (km)>;`
+* **eventVal1**=\<geographic latitude of observer (deg)\>;
+* **eventVal2**=\<geographic longitude of observer (deg)\>;`
+* **eventVal3**=\<height of observer above reference ellipsoide (km)\>;`
 
 XML report output:  
-* **repId**=100 : if (**repVal** >= 1) "moon is above horison", (**repVal**` <=-1`) "moon is below"
-* **repId**=101 : if (**repVal** >= 1) "lunar polar day", (**repVal**` ==0`) "no lunar polar effect", (**repVal**` <=-1`) "lunar polar night"
-* **repId**=102 : moon phase (0<=**repVal**<25 = "waxing crescent", `25<=`**repVal**`<50`="waxing gibbous",`50<=`**repVal**`<75`="waning gibbous",`75<=`**repVal**`<100`="waning crescent")
+* **repId**=100 : if (**repVal** >= 1) "moon is above horison", (**repVal** <=-1) "moon is below"
+* **repId**=101 : if (**repVal** >= 1) "lunar polar day", (**repVal** ==0) "no lunar polar effect", (**repVal** <=-1) "lunar polar night"
+* **repId**=102 : moon phase (0<=**repVal**<25 = "waxing crescent", 25<=**repVal**<50="waxing gibbous",50<=**repVal**<75="waning gibbous",75<=**repVal**<100="waning crescent")
 
 ### 105 - REPORT LOCAL VISIBLE MOON IN PERIOD
 
