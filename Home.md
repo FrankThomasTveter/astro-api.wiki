@@ -8,4 +8,4 @@ More information:
 * [astro-api **installation** documentation](installation)
 * [`cgi-bin/event.pl` documentation](event)
 * [`cgi-bin/state.pl` documentation](state)
-* [**astro.met.no** notifications](notifications)
+* [notifications](notifications)
