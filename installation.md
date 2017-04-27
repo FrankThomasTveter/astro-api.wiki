@@ -94,6 +94,8 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
     sudo aptitude install libapache2-mod-perl2
 
+    sudo mkdir /var/www/cgi-bin  
+
     cd /etc/apache2/
     
     ls
@@ -131,7 +133,6 @@ The apache2 webserver should now be running and availabel under your [localhost]
 
 ### Copy the html and cgi-bin code to their dedicated directories
 
-    sudo mkdir  /var/www/cgi-bin  
     sudo mv /astro/astro-api/html/astro     /var/www/html  
     sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
 
