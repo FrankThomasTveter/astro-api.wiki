@@ -105,8 +105,8 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
     ########## add script aliases as indicated below
         DocumentRoot /home/www/html
 
-        ScriptAlias "/cgi-bin/" "/home/www/cgi-bin/"
-        <Directory "/home/www/cgi-bin">
+        ScriptAlias "/astro/cgi-bin/" "/var/www/cgi-bin/astro/"
+        <Directory "/var/www/cgi-bin/astro/">
         AllowOverride None
         Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
         Require all granted
@@ -131,8 +131,9 @@ The apache2 webserver should now be running and availabel under your [localhost]
 
 ### Copy the html and cgi-bin code to their dedicated directories
 
-    sudo mv /astro/astro/html/astro     /var/www/html
-    sudo mv /astro/astro/cgi-bin/astro  /astro/cgi-bin
+    sudo mkdir  /var/www/cgi-bin  
+    sudo mv /astro/html/astro     /var/www/html  
+    sudo mv /astro/cgi-bin/astro  /var/www/cgi-bin  
 
 ### Test your installation
 
