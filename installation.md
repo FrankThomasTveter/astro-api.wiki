@@ -58,7 +58,7 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
 ### Compile the **astro-api** code
 
-    cd astro/src
+    cd astro-api/astro/src
 
     make
 
@@ -132,8 +132,8 @@ The apache2 webserver should now be running and availabel under your [localhost]
 ### Copy the html and cgi-bin code to their dedicated directories
 
     sudo mkdir  /var/www/cgi-bin  
-    sudo mv /astro/html/astro     /var/www/html  
-    sudo mv /astro/cgi-bin/astro  /var/www/cgi-bin  
+    sudo mv /astro/astro-api/html/astro     /var/www/html  
+    sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
 
 ### Test your installation
 
