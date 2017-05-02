@@ -929,7 +929,7 @@ XML output:
 * **repId**=970 : event found
 * **repId**=971 : next moon rise
  
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1)
+Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;eventVal1=75.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;eventVal1=75.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1)
 
 ***
 
