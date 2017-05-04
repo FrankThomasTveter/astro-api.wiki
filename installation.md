@@ -153,8 +153,6 @@ Optional, if you want to create and install debian packages:
 
     apachectl -t  
 
-    service apache2 restart
-
     tail -f /var/log/apache2/error.log
 
     Ctrl + c
@@ -169,6 +167,9 @@ The apache2 webserver should now be running and availabel under your [localhost]
 
     sudo mv /astro/astro-api/html/astro     /var/www/html  
     sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
+
+    sudo service apache2 restart
+
 
 ### Test your installation
 
