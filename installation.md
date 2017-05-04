@@ -6,36 +6,36 @@
 
 ### Install useful tools
 
-    sudo apt update
+    sudo apt -y update
 
-    sudo apt-get install git
+    sudo apt-get -y install git
 
-    sudo apt install tcsh
+    sudo apt -y install tcsh
 
-    sudo apt install make
+    sudo apt -y install make
 
-    sudo apt-get install gfortran
+    sudo apt-get -y install gfortran
 
-    sudo apt install devscripts
+    sudo apt install -y devscripts
  
-    sudo apt install gparted
+    sudo apt install -y gparted
 
-    sudo apt-get install libdatetime-perl
+    sudo apt-get install -y libdatetime-perl
 
-    sudo apt-get install libxml-libxml-perl
+    sudo apt-get install -y libxml-libxml-perl
 
 Install emacs (and get rid of the default electric-indentation-mode):
 
-     sudo apt-get install emacs
+     sudo apt-get install -y emacs
 
      echo "(when (fboundp 'electric-indent-mode) (electric-indent-mode -1))" >> ~/.emacs
 
 
 Optional, if you will make debian-packages (with self-testing):
 
-    sudo apt-get install gdebi-core
+    sudo apt-get -y install gdebi-core
 
-    sudo apt-get install debhelper
+    sudo apt-get -y install debhelper
 
 Generate any missing "locale" (optional, gets rid of "locale" warnings):
 
@@ -52,8 +52,9 @@ Create a new partition on your unformatted disk:
 
 Select your unformatted device (/dev/vdb1) and create the new partition:
    1.  device > create partition table -> apply (msdos)
-   2.  create partition (press "icon with pluss" -> ok)
+   2.  create partition (press "icon with pluss" -> Add)
    3.  Apply all operations (press "icon with tick" -> Apply -> Close)
+   4.  "Gparted menu" -> Quit
 
 Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
@@ -92,25 +93,21 @@ Kill the `sudo su` shell:
 
     sudo make install
 
-Optional, if you want to create and install debian packages:
+Optional, if you want to create and install debian packages (you still need to do `sudo make install`):
 
     debuild -i -us -uc -b
 
-    sudo gdebi ../astro-api-perl_0.10-1_amd64.deb
+    sudo gdebi -n ../astro-api-perl_0.10-1_amd64.deb
 
 ### install apache2 with mod_perl
 
     sudo su
 
-    # tail -f /var/log/apache2/error.log
-
-    # Firefox Web-Konsole: Ctrl+shift+K
-
     sudo dpkg --configure -a
 
-    sudo apt-get install apache2
+    sudo apt-get -y install apache2
 
-    sudo apt-get install libapache2-mod-perl2
+    sudo apt-get -y install libapache2-mod-perl2
 
     # sudo apt install aptitude
 
@@ -176,4 +173,17 @@ The apache2 webserver should now be running and availabel under your [localhost]
 Compare your [local demonstration](http://localhost/astro/index.html) of the **astro-api** 
 to the [online demonstration](http://astro.met.no/astro/index.html).
 
+Debug if necessary:
+
+    tail -f /var/log/apache2/error.log  
+    Ctrl+c
+
+    cd /var/www/cgi-bin/astro
+    ./event
+    ./state
+     
+     sudo apt-get -y install firefox  
+     firefox localhost/astro/cgi-bin/test.pl
+
+Firefox Web-Konsole: `Ctrl+shift+K`
 
