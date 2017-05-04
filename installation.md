@@ -160,10 +160,12 @@ Kill the `sudo su` shell:
 
 The apache2 webserver should now be running and availabel under your [localhost](http://localhost/index.html).
 
-### Copy the html and cgi-bin code to their dedicated directories
+### Move the html and cgi-bin code to their dedicated directories
 
     sudo mv /astro/astro-api/html/astro     /var/www/html  
     sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
+
+### Restart apache2 webserver
 
     sudo service apache2 restart
 
@@ -171,19 +173,22 @@ The apache2 webserver should now be running and availabel under your [localhost]
 ### Test your installation
 
 Compare your [local demonstration](http://localhost/astro/index.html) of the **astro-api** 
-to the [online demonstration](http://astro.met.no/astro/index.html).
+to the [online demonstration](http://astro.met.no/astro/index.html). Debug if necessary.
 
-Debug if necessary:
+Check apache2 error-messages:
 
     tail -f /var/log/apache2/error.log  
     Ctrl+c
 
+Run server-scripts offline:
+
     cd /var/www/cgi-bin/astro
     ./event
     ./state
-     
+
+Check access to "dummy" webpage:     
+
      sudo apt-get -y install firefox  
      firefox localhost/astro/cgi-bin/test.pl
 
-Firefox Web-Konsole: `Ctrl+shift+K`
-
+Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
