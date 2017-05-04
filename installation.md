@@ -113,7 +113,12 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
         Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
         Require all granted
         </Directory>
+        #### Uncomment next line if you need CORS-access (from any client): 
+        # Header set Access-Control-Allow-Origin "*"
     ############
+
+    ### Add "Header" module if you are using CORS access: 
+    # cd /etc/apache2/mods-available/; a2enmod headers
 
     ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
 
