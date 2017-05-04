@@ -30,6 +30,20 @@ Install emacs (and get rid of the default electric-indentation-mode):
 
      echo "(when (fboundp 'electric-indent-mode) (electric-indent-mode -1))" >> ~/.emacs
 
+
+Optional, if you will make debian-packages (with self-testing):
+
+    sudo apt-get install gdebi-core
+
+    sudo apt-get install debhelper
+
+Generate any missing "locale" (optional, gets rid of "locale" warnings):
+
+    sudo locale-gen "nb_NO.UTF-8"
+
+    # sudo locale-gen "en_US.UTF-8"
+
+
 ### Creating a new partition (`/astro`)
 
 Create a new partition on your unformatted disk:
@@ -38,17 +52,25 @@ Create a new partition on your unformatted disk:
 
 Select your unformatted device (/dev/vdb1) and create the new partition:
    1.  device > create partition table -> apply (msdos)
-   2.  make partition
+   2.  create partition (press "icon with pluss" -> ok)
+   3.  Apply all operations (press "icon with tick" -> Apply -> Close)
 
 Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
-    sudo echo "/dev/vdb1 /astro ext4 defaults 0 0" >>  /etc/fstab
+    sudo su
+    
+    echo "/dev/vdb1 /astro ext4 defaults 0 0" >>  /etc/fstab
 
-    sudo mkdir /astro
+    mkdir /astro
 
-    sudo mount /astro
+    mount /astro
 
-    sudo chmod a+rwx /astro
+    chmod a+rwx /astro
+
+Kill the `sudo su` shell:
+
+    Ctrl + d
+
 
 ### Clone the **astro-api** source to the `/astro` partition
 
@@ -70,15 +92,15 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
     sudo make install
 
+Optional, if you want to create and install debian packages:
+
+    debuild -i -us -uc -b
+
+    sudo gdebi ../astro-api-perl_0.10-1_amd64.deb
+
 ### install apache2 with mod_perl
 
     sudo su
-
-    # sudo locale-gen en_US:en
-
-    # sudo locale-gen "en_US.UTF-8"
-
-    # sudo useradd -d /home/www -m www
 
     # tail -f /var/log/apache2/error.log
 
@@ -88,11 +110,11 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
     sudo apt-get install apache2
 
-    #sudo apt-get install libapache2-mod-perl2
+    sudo apt-get install libapache2-mod-perl2
 
-    sudo apt install aptitude
+    # sudo apt install aptitude
 
-    sudo aptitude install libapache2-mod-perl2
+    # sudo aptitude install libapache2-mod-perl2
 
     sudo mkdir /var/www/cgi-bin  
 
@@ -117,6 +139,9 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
         # Header set Access-Control-Allow-Origin "*"
     ############
 
+    # save and exit emacs:
+    Ctrl+s  Ctrl+x
+
     ### Add "Header" module if you are using CORS access: 
     # cd /etc/apache2/mods-available/; a2enmod headers
 
@@ -128,9 +153,11 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
     apachectl -t  
 
-    service apache2 reload
+    service apache2 restart
 
     tail -f /var/log/apache2/error.log
+
+    Ctrl + c
 
 Kill the `sudo su` shell:
 
