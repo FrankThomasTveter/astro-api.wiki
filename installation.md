@@ -126,6 +126,8 @@ Create the mounting point `/astro` and mount the `/dev/vdb1`:
 
     ls -l /etc/apache2/mods-enabled/ | grep cgi
 
+    apachectl -t  
+
     service apache2 reload
 
     tail -f /var/log/apache2/error.log
