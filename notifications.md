@@ -1,5 +1,7 @@
 ### Notifications
 
+(RSS feed)[https://github.com/FrankThomasTveter/astro-api/notifications/wiki.atom]
+
 `2017.05.08` FTT: a short request with mod_perl on an "ares VM" now takes ~50ms, opposed to ~150ms without mod_perl. The calculation part is about 1ms, the rest apparently being perl overhead. An clean mod_perl request (without any calculations) is about ~1ms. A direct fortran execution, without mod_perl, is about 6ms. So the fastest option seems to be mod_perl without any perl overhead, for which a short request should take about ~2ms (~1ms clean mod_perl + ~1ms fortran calculations). This would be comparable to the current api.met.no on a dedicated server, which takes about ~1ms. I will rewrite the code so that the interface becomes completely perl-overhead-free next week (with no unecessary processing in the perl code and any communication to the fortran code passed as environment variables, and results passed out using STDOUT).
 
 `2017.05.05` FTT: There is an issue with mod_perl apparently not keeping processes alive between sessions, giving a severe performance hit. If the mod_perl issue is not solved, a rewrite of the interface code may become necessary. The interface syntax will not be changed regardless of solution.
