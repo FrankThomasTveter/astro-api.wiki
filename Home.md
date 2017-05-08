@@ -10,5 +10,5 @@ More information:
 * [`cgi-bin/state.pl` documentation](state)
 * [notifications](notifications)
 
-(RSS feed)[https://github.com/FrankThomasTveter/astro-api/notifications/wiki.atom]
+[RSS feed](https://github.com/FrankThomasTveter/astro-api/notifications/wiki.atom)
 
