@@ -9,3 +9,6 @@ More information:
 * [`cgi-bin/event.pl` documentation](event)
 * [`cgi-bin/state.pl` documentation](state)
 * [notifications](notifications)
+
+(RSS feed)[https://github.com/FrankThomasTveter/astro-api/notifications/wiki.atom]
+
