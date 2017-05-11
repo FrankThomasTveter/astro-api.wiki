@@ -4,7 +4,7 @@
 
     ssh -X <ubuntu>@<astro.met.no>
 
-### Install useful tools
+### Install tools
 
     sudo apt -y update
 
@@ -20,9 +20,9 @@
  
     sudo apt install -y gparted
 
-    sudo apt-get install -y libdatetime-perl
+    # sudo apt-get install -y libdatetime-perl
 
-    sudo apt-get install -y libxml-libxml-perl
+    # sudo apt-get install -y libxml-libxml-perl
 
 Install emacs (and get rid of the default electric-indentation-mode):
 
@@ -37,32 +37,38 @@ Optional, if you will make debian-packages (with self-testing):
 
     sudo apt-get -y install debhelper
 
-Generate any missing "locale" (optional, gets rid of "locale" warnings):
+### Generate any missing "locale" (optional)
+
+This gets rid of annoying "locale" warnings.
 
     sudo locale-gen "nb_NO.UTF-8"
 
     # sudo locale-gen "en_US.UTF-8"
 
+### Make `/astro` directory
 
-### Creating a new partition (`/astro`)
+    sudo mkdir /astro
+
+    sudo chmod a+rwx /astro
+
+
+### Optional, mount a new partition (`/dev/vdb1`) on `/astro`
 
 Create a new partition on your unformatted disk:
 
     sudo gparted
 
-Select your unformatted device (/dev/vdb1) and create the new partition:
+Select your unformatted device (`/dev/vdb1`) and create the new partition:
    1.  device > create partition table -> apply (msdos)
    2.  create partition (press "icon with pluss" -> Add)
    3.  Apply all operations (press "icon with tick" -> Apply -> Close)
    4.  "Gparted menu" -> Quit
 
-Create the mounting point `/astro` and mount the `/dev/vdb1`:
+Mount `/dev/vdb1` on `/astro`:
 
     sudo su
     
     echo "/dev/vdb1 /astro ext4 defaults 0 0" >>  /etc/fstab
-
-    mkdir /astro
 
     mount /astro
 
@@ -108,7 +114,7 @@ Optional, if you want to create and install debian packages (you still need to d
     sudo apt-get -y install apache2
 
     sudo apt-get -y install libapache2-mod-perl2
-
+   
     # sudo apt install aptitude
 
     # sudo aptitude install libapache2-mod-perl2
@@ -132,6 +138,9 @@ Optional, if you want to create and install debian packages (you still need to d
         Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
         Require all granted
         </Directory>
+
+
+
         #### Uncomment next line if you need CORS-access (from any client): 
         # Header set Access-Control-Allow-Origin "*"
     ############
@@ -139,14 +148,38 @@ Optional, if you want to create and install debian packages (you still need to d
     # save and exit emacs:
     Ctrl+s  Ctrl+x
 
+    ### Add mod_perl
+
+    cat << EOF >> /etc/apache2/conf-available/mod_perl.conf 
+
+    PerlSwitches -w
+    PerlSwitches -T
+
+    Alias /astro/cgi-bin/ /var/www/cgi-bin/astro/
+    <Directory /var/www/cgi-bin/astro/>
+        AddHandler perl-script .cgi .pl
+        PerlResponseHandler ModPerl::PerlRun
+        PerlOptions +ParseHeaders
+        Options +ExecCGI
+    </Directory>
+
+    <Location /perl-status>
+        SetHandler perl-script
+        PerlResponseHandler Apache2::Status
+        Require ip 127.0.0.1 10.0.0.0/24
+    </Location>
+    EOF
+
+    a2enconf mod_perl  
+
     ### Add "Header" module if you are using CORS access: 
     # cd /etc/apache2/mods-available/; a2enmod headers
 
-    ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
+    #ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
 
-    ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
+    #ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
 
-    ls -l /etc/apache2/mods-enabled/ | grep cgi
+    #ls -l /etc/apache2/mods-enabled/ | grep cgi
 
     apachectl -t  
 
