@@ -175,9 +175,9 @@ Optional, if you want to create and install debian packages (you still need to d
     ### Add "Header" module if you are using CORS access: 
     # cd /etc/apache2/mods-available/; a2enmod headers
 
-    #ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
+    ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
 
-    #ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
+    ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
 
     #ls -l /etc/apache2/mods-enabled/ | grep cgi
 
