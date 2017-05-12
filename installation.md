@@ -20,8 +20,8 @@
  
     sudo apt install -y gparted
 
+    ### you need the following for the pre-relase:
     # sudo apt-get install -y libdatetime-perl
-
     # sudo apt-get install -y libxml-libxml-perl
 
 Install emacs (and get rid of the default electric-indentation-mode):
@@ -105,19 +105,13 @@ Optional, if you want to create and install debian packages (you still need to d
 
     sudo gdebi -n ../astro-api-perl_0.10-1_amd64.deb
 
-### install apache2 with mod_perl
+### install apache2
 
     sudo su
 
     sudo dpkg --configure -a
 
     sudo apt-get -y install apache2
-
-    sudo apt-get -y install libapache2-mod-perl2
-   
-    # sudo apt install aptitude
-
-    # sudo aptitude install libapache2-mod-perl2
 
     sudo mkdir /var/www/cgi-bin  
 
@@ -139,14 +133,36 @@ Optional, if you want to create and install debian packages (you still need to d
         Require all granted
         </Directory>
 
-
-
         #### Uncomment next line if you need CORS-access (from any client): 
         # Header set Access-Control-Allow-Origin "*"
     ############
 
     # save and exit emacs:
     Ctrl+s  Ctrl+x
+
+
+    ### Add "Header" module if you are using CORS access: 
+    # cd /etc/apache2/mods-available/; a2enmod headers
+
+    ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
+
+    ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
+
+    #ls -l /etc/apache2/mods-enabled/ | grep cgi
+
+    apachectl -t  
+
+    tail -f /var/log/apache2/error.log
+
+    Ctrl + c
+
+### Optional, add mod_perl (does not work...)
+
+    sudo apt-get -y install libapache2-mod-perl2
+   
+    # sudo apt install aptitude
+
+    # sudo aptitude install libapache2-mod-perl2
 
     ### Add mod_perl
 
@@ -172,36 +188,20 @@ Optional, if you want to create and install debian packages (you still need to d
 
     a2enconf mod_perl  
 
-    ### Add "Header" module if you are using CORS access: 
-    # cd /etc/apache2/mods-available/; a2enmod headers
-
-    ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
-
-    ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
-
-    #ls -l /etc/apache2/mods-enabled/ | grep cgi
-
-    apachectl -t  
-
-    tail -f /var/log/apache2/error.log
-
-    Ctrl + c
-
-Kill the `sudo su` shell:
+### Kill the `sudo su` shell:
 
     Ctrl + d
-
-The apache2 webserver should now be running and availabel under your [localhost](http://localhost/index.html).
 
 ### Move the html and cgi-bin code to their dedicated directories
 
     sudo mv /astro/astro-api/html/astro     /var/www/html  
     sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
 
-### Restart apache2 webserver
+### (Re)start apache2 webserver
 
     sudo service apache2 restart
 
+The apache2 webserver should now be running and available under your [localhost](http://localhost/index.html).
 
 ### Test your installation
 
