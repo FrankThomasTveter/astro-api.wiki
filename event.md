@@ -64,11 +64,8 @@ Each event contains reports with data attributes:
 
 ### `cgi-bin/event.pl` example
 
-This is an example of a `cgi-bin/event.pl?` [URL](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;):
-
-    http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;
-
-And this is the resulting XML output:  
+This is an example of a `cgi-bin/event.pl?` request: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;)
+with the resulting XML output:  
 
     <astrodata xsi:schemaLocation="http://astro.met.no/astro event.xsd"><meta licenseurl="1"/>  
       <Event Seq="1" Id="600" Start="2014-10-10T10:10:10Z" Search="1" Val1="60.0" Val2="0.0" Val3="0.0" reports="1" cost="9.8ms">  
