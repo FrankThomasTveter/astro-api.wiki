@@ -95,9 +95,7 @@ Kill the `sudo su` shell:
 
     perl Makefile.PL; make clean
 
-    perl Makefile.PL
-
-    make
+    perl Makefile.PL; make
 
     sudo make install
 
