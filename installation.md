@@ -187,6 +187,9 @@ Optional, if you want to create and install debian packages (you still need to d
     EOF
 
     a2enconf mod_perl  
+    # make mod_perl work for code that is not thread-safe (just in case)
+    a2dismod mpm_event
+    a2enmod mpm_prefork
 
 ### Kill the `sudo su` shell:
 
