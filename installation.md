@@ -93,6 +93,8 @@ Kill the `sudo su` shell:
 
     cd astro/perl
 
+    perl Makefile.PL; make clean
+
     perl Makefile.PL
 
     make
