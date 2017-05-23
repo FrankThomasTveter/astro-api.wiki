@@ -131,7 +131,7 @@ Optional, if you want to create and install debian packages (you still need to d
     
 
     # save and exit emacs:
-    Ctrl+s  Ctrl+x
+    # Ctrl+s  Ctrl+x
 
 
     ### Add "Header" module if you are using CORS access: 
