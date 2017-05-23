@@ -87,9 +87,9 @@ Kill the `sudo su` shell:
 
 ### Compile the **astro-api** code
 
-    cd astro-api/astro/src;make;cd astro/perl
+    cd astro-api/astro/src;make
 
-    perl Makefile.PL; make clean; perl Makefile.PL; make
+    cd astro/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
 
     sudo make install
 
