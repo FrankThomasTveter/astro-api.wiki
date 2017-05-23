@@ -87,15 +87,9 @@ Kill the `sudo su` shell:
 
 ### Compile the **astro-api** code
 
-    cd astro-api/astro/src
+    cd astro-api/astro/src;make;cd astro/perl
 
-    make
-
-    cd astro/perl
-
-    perl Makefile.PL; make clean
-
-    perl Makefile.PL; make
+    perl Makefile.PL; make clean; perl Makefile.PL; make
 
     sudo make install
 
@@ -121,21 +115,20 @@ Optional, if you want to create and install debian packages (you still need to d
 
     cd sites-enabled/
 
-    emacs 000-default.conf
-
-    ########## add script aliases as indicated below
-        DocumentRoot /home/www/html
-
-        ScriptAlias "/astro/cgi-bin/" "/var/www/cgi-bin/astro/"
-        <Directory "/var/www/cgi-bin/astro/">
+    # emacs 000-default.conf
+    perl -pi -w -e 's|DocumentRoot \/var\/www\/html
+    |DocumentRoot \/var\/www\/html
+        ScriptAlias \"\/astro\/cgi-bin\/\" \"\/var\/www\/cgi-bin\/astro\/\"
+        <Directory \"\/var\/www\/cgi-bin\/astro\/\">
         AllowOverride None
         Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
         Require all granted
         </Directory>
 
         #### Uncomment next line if you need CORS-access (from any client): 
-        # Header set Access-Control-Allow-Origin "*"
-    ############
+        # Header set Access-Control-Allow-Origin \"*\"
+    |g;' 000-default.conf
+    
 
     # save and exit emacs:
     Ctrl+s  Ctrl+x
