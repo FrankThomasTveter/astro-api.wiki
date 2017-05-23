@@ -760,7 +760,7 @@ URL arguments:
 XML output:  
 * **repId**=770 : event found
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;event3Val4=12.0;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event1Val4=11.1;event2Id=760;event2Val4=12.0;event3Id=770;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;event3Val4=12.0;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event1Val4=11.1;event2Id=760;event2Val4=12.0;event3Id=770;)
+Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=12.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event2Val4=11.1;event2Id=760;event3Val4=12.0;event3Id=770;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=12.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event2Val4=11.1;event2Id=760;event3Val4=12.0;event3Id=770;)
 
 ***
 
