@@ -118,15 +118,15 @@ Optional, if you want to create and install debian packages (you still need to d
     # emacs 000-default.conf
     perl -pi -w -e 's|DocumentRoot \/var\/www\/html
     |DocumentRoot \/var\/www\/html
-        ScriptAlias \"\/astro\/cgi-bin\/\" \"\/var\/www\/cgi-bin\/astro\/\"
-        <Directory \"\/var\/www\/cgi-bin\/astro\/\">
-        AllowOverride None
-        Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
-        Require all granted
-        </Directory>
+            ScriptAlias \"\/astro\/cgi-bin\/\" \"\/var\/www\/cgi-bin\/astro\/\"
+            <Directory \"\/var\/www\/cgi-bin\/astro\/\">
+               AllowOverride None
+               Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
+               Require all granted
+            </Directory>
 
-        #### Uncomment next line if you need CORS-access (from any client): 
-        # Header set Access-Control-Allow-Origin \"*\"
+            #### Allow CORS-access (access from any client): 
+            Header set Access-Control-Allow-Origin \"*\"
     |g;' 000-default.conf
     
 
@@ -135,7 +135,7 @@ Optional, if you want to create and install debian packages (you still need to d
 
 
     ### Add "Header" module if you are using CORS access: 
-    # cd /etc/apache2/mods-available/; a2enmod headers
+    cd /etc/apache2/mods-available/; a2enmod headers
 
     ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
 
