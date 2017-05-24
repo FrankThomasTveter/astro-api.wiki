@@ -99,6 +99,14 @@ Optional, if you want to create and install debian packages (you still need to d
 
     sudo gdebi -n ../astro-api-perl_0.10-1_amd64.deb
 
+### Optional, uninstall apache2 (and dependencies)
+
+    sudo apt-get remove -y --purge  `sudo dpkg --get-selections | grep apache | cut -f 1`
+
+    sudo apt autoremove -y
+
+    whereis apache2
+
 ### install apache2
 
     sudo su
