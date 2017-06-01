@@ -157,7 +157,7 @@ Optional, if you want to create and install debian packages (you still need to d
 
     Ctrl + c
 
-### Optional, add mod_perl (does not work...)
+### Install mod_perl (for optimal performance)
 
     sudo apt-get -y install libapache2-mod-perl2
    
