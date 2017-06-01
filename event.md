@@ -36,10 +36,9 @@ A `cgi-bin/event.pl?` URL-request has the following parameters:
 * **debug**:  report CPU-usage: `1` for active otherwise inactive.
 
 Several event-requests can be processed in the same URL by 
-assigning a sequence number (from 1 to 9) immediately 
+assigning a sequence number immediately 
 after **event** in the parameter name, for instance **event3Id** or **event3Val1**.
-If sequence numbers are used, parameters without sequence numbers indicate default values and are not processed as a seperate request.
-Default values must appear before the sequence values in the URL.
+If sequence numbers are used, parameters without sequence numbers indicate default values and are not processed as a separate request. An event is processed when the sequence number changes, so default values should appear before the sequence number changes. The length of the URL query_string is limited to 1000 characters.
 
 The XML output contains a list of the events found, with attributes referring to the input URL parameters:
 * **Seq** : sequence number
