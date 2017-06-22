@@ -240,12 +240,6 @@ Check access to "dummy" webpage:
 
 Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
-### Update/Upgrade Ubuntu
-
-    sudo apt-get update        # Fetches the list of available updates
-    sudo apt-get upgrade       # Strictly upgrades the current packages
-    sudo apt-get dist-upgrade  # Installs updates (new ones)
-
 ### Install new JPL ephemeride files
 
     cd /astro/astro-api/astro/src/asc2eph/work
@@ -258,6 +252,30 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
     cd  /astro/astro-api/astro/src/astro/perl
     sudo make install
 
+### Update/Upgrade Ubuntu
 
+    sudo apt-get update        # Fetches the list of available updates
+    sudo apt-get upgrade       # Strictly upgrades the current packages
+    sudo apt-get dist-upgrade  # Installs updates (new ones)
 
+### Re-install `astro-api`
 
+    cd /astro
+
+    rm -rf astro-api.old; mv astro-api astro-api.old
+
+    git clone https://github.com/FrankThomasTveter/astro-api 
+
+    cd astro-api/astro/src;make
+
+    cd astro/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
+
+    cp /astro/astro-api/astro/src/asc2eph/work/JPLEPH.1600-2200  /astro/astro-api/astro/src/astro/perl/lib/Astro/JPLEPH.405
+
+    sudo make install
+
+    sudo rm -rf /var/www/html/astro;    sudo mv /astro/astro-api/html/astro     /var/www/html
+
+    sudo rm -rf /var/www/cgi-bin/astro; sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
+
+    sudo service apache2 restart
