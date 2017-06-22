@@ -99,6 +99,8 @@ Opional, install extended JPL ephemeride file (1600-2200)
 
     cp JPLEPH.1600-2200  /astro/astro-api/astro/src/astro/perl/lib/Astro/JPLEPH.405
 
+    cd /astro/astro-api/astro/src/astro/perl
+
     sudo make install
 
 Optional, if you want to create and install debian packages (you still need to do `sudo make install`):
