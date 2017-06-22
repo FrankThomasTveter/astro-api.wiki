@@ -235,3 +235,19 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
     sudo apt-get update        # Fetches the list of available updates
     sudo apt-get upgrade       # Strictly upgrades the current packages
     sudo apt-get dist-upgrade  # Installs updates (new ones)
+
+### Install new JPL ephemeride files
+
+    cd /astro/astro-api/astro/src/asc2eph/work
+    # download the new ephemeride files that cover your desired time-span
+    wget ftp://ssd.jpl.nasa.gov/pub/eph/planets/ascii/de405/ascp1990.405
+    # ...or download all the available ephemeride files (Year 1600 - 2200)
+    wget ftp://ssd.jpl.nasa.gov/pub/eph/planets/ascii/de405/ascp\*
+    ./run.pl   # generate the new ephemeride file
+    cp JPLEPH  /astro/astro-api/astro/src/astro/perl/lib/Astro/JPLEPH.405
+    cd  /astro/astro-api/astro/src/astro/perl
+    sudo make install
+
+    
+
+
