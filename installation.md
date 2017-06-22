@@ -229,3 +229,9 @@ Check access to "dummy" webpage:
      firefox localhost/astro/cgi-bin/test.pl
 
 Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
+
+### Update/Upgrade Ubuntu
+
+    sudo apt-get update        # Fetches the list of available updates
+    sudo apt-get upgrade       # Strictly upgrades the current packages
+    sudo apt-get dist-upgrade  # Installs updates (new ones)
