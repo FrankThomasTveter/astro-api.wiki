@@ -1,4 +1,6 @@
 ### Notifications
+`2017.10.20` FTT: http://astro.met.no/astro is upgraded with a faster nutation model. Downtime ~10 seconds. Other servers will be upgraded next week.
+
 `2017.10.20` FTT: all servers will be upgraded to latest bugfix, which solves to problem of extra grayzone events (for instance sun rise close to maximum solar elevation). Downtime ~10 seconds.
 
 `2017.06.26` FTT: all servers will be upgraded to latest bugfixes, including error-reporting. Downtime ~10 seconds.
