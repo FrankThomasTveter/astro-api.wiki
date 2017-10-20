@@ -1,4 +1,6 @@
 ### Notifications
+`2017.10.20` FTT: all servers will be upgraded to latest bugfix, which solves to problem of extra grayzone events (for instance sun rise close to maximum solar elevation). Downtime ~10 seconds.
+
 `2017.06.26` FTT: all servers will be upgraded to latest bugfixes, including error-reporting. Downtime ~10 seconds.
 
 `2017.05.23` FTT: mod_perl now apparently works with astro-api, giving latency of about 1.6ms (which is comparable to api.met.no). The system needs further testing before release 1.0, possibly late this week.
