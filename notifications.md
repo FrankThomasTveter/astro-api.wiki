@@ -1,4 +1,6 @@
 ### Notifications
+`2017.10.23` FTT: All servers are now upgraded with a faster nutation model. Downtime ~10 seconds. New installation processes requests 10x faster than the old installation. 50% of processing time is used for ephemeride interpolation, 30% in SOFA-astronomical-algorithms and 20% in general processing (including 5% in formatting).
+
 `2017.10.20` FTT: http://astro.met.no/astro is upgraded with a faster nutation model. Downtime ~10 seconds. Other servers will be upgraded next week.
 
 `2017.10.20` FTT: all servers will be upgraded to latest bugfix, which solves to problem of extra grayzone events (for instance sun rise close to maximum solar elevation). Downtime ~10 seconds.
