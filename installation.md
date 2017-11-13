@@ -167,7 +167,7 @@ Optional, if you want to create and install debian packages (you still need to d
 
     Ctrl + c
 
-### Optional, for optimal performance install `mod_perl`
+Optional, for optimal performance install `mod_perl`
 
     sudo apt-get -y install libapache2-mod-perl2
    
@@ -202,16 +202,16 @@ Optional, if you want to create and install debian packages (you still need to d
     a2dismod mpm_event
     a2enmod mpm_prefork
 
-### Kill the `sudo su` shell:
+Kill the `sudo su` shell:
 
     Ctrl + d
 
-### Move the html and cgi-bin code to their dedicated directories
+Move the html and cgi-bin code to their dedicated directories
 
     sudo mv /astro/astro-api/html/astro     /var/www/html  
     sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
 
-### (Re)start apache2 webserver
+(Re)start apache2 webserver
 
     sudo service apache2 restart
 
@@ -227,18 +227,19 @@ Check apache2 error-messages:
     tail -f /var/log/apache2/error.log  
     Ctrl+c
 
-Run server-scripts offline:
-
-    cd /var/www/cgi-bin/astro
-    ./event
-    ./state
-
 Check access to "dummy" webpage:     
 
      sudo apt-get -y install firefox  
      firefox localhost/astro/cgi-bin/test.pl
 
 Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
+
+### Run server-scripts offline:
+
+    cd /var/www/cgi-bin/astro
+    ./event
+    ./state
+    ./offline
 
 ### Install new JPL ephemeride files
 
