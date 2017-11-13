@@ -241,6 +241,7 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
     ./state
     ./offline.pl '?debug=1&eventVal1=59.417084&eventVal2=10.483212900000012&eventVal3=0&eventStart=2017-11-12T16%3A11%3A43.108Z&eventSearch=0&event1Id=600'
 
+Note that you do not have to install **Apache2** nor **mod_perl** to run the server-scripts offline.
 ### Install new JPL ephemeride files
 
     cd /astro/astro-api/astro/src/asc2eph/work
