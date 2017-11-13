@@ -52,7 +52,7 @@ This gets rid of annoying "locale" warnings.
     sudo chmod a+rwx /astro
 
 
-### Optional, mount a new partition (`/dev/vdb1`) on `/astro`
+Optional, mount a new partition (`/dev/vdb1`) on `/astro`.
 
 Create a new partition on your unformatted disk:
 
