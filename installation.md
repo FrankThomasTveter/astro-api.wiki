@@ -239,7 +239,7 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
     cd /var/www/cgi-bin/astro
     ./event
     ./state
-    ./offline
+    ./offline.pl '?debug=1&eventVal1=59.417084&eventVal2=10.483212900000012&eventVal3=0&eventStart=2017-11-12T16%3A11%3A43.108Z&eventSearch=0&event1Id=600'
 
 ### Install new JPL ephemeride files
 
