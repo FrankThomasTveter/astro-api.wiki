@@ -206,7 +206,7 @@ Kill the `sudo su` shell:
 
     Ctrl + d
 
-Move the html and cgi-bin code to their dedicated directories
+Move the html and cgi-bin code to their dedicated apache2 directories (only do this if you are installing apache2):
 
     sudo mv /astro/astro-api/html/astro     /var/www/html  
     sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
@@ -236,12 +236,15 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
 ### Run server-scripts offline:
 
-    cd /var/www/cgi-bin/astro
+    cd /var/www/cgi-bin/astro            # apache2 directory
+    # cd /astro/astro-api/cgi-bin/astro  # use this instead if the server-scripts were not moved to the apache2 directory
+
     ./event
     ./state
     ./offline.pl '?debug=1&eventVal1=59.417084&eventVal2=10.483212900000012&eventVal3=0&eventStart=2017-11-12T16%3A11%3A43.108Z&eventSearch=0&event1Id=600'
 
-Note that you do not have to install **apache2**/**mod_perl** to run the server-scripts offline.
+Note that you do NOT have to install **apache2**/**mod_perl** to run the server-scripts offline.
+
 ### Install new JPL ephemeride files
 
     cd /astro/astro-api/astro/src/asc2eph/work
