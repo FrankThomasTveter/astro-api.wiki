@@ -325,7 +325,7 @@ You may specify additional perl library search directories using a `use lib` sta
 
 You may have several `use lib` statements. Perl expects to find the directory `Astro/` that contains the file `Astro.pm` in one of the perl library search directories. 
 
-### File locations
+### Location of astro-api system files
 In a standard astro-api installation, the perl library search directories are
 
       perl -V
@@ -348,3 +348,5 @@ The astro-api system files are located at:
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/auto/Astro/Astro.so
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/Api.pm
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/JPLEPH.405
+
+Note that `astro-api` here is located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1` .
