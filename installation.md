@@ -366,4 +366,4 @@ The **astro-api** system files are located at:
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/Api.pm
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/JPLEPH.405
 
-Note that **astro-api** here is located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1` .
+Note that **astro-api** system files are here located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1`.
