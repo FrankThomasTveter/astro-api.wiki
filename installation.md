@@ -91,6 +91,8 @@ Kill the `sudo su` shell:
 
     cd astro/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
 
+Your installation is local up to this point. The next command will move your files to the system directories.
+
     sudo make install
 
 Opional, install extended JPL ephemeride file (1600-2200)
@@ -284,3 +286,65 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
     sudo rm -rf /var/www/cgi-bin/astro; sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
 
     sudo service apache2 restart
+
+### Notes on local installation
+
+If you can not run root commands (sudo), and have to run the scripts offline from the command line you must install astro-api locally. Your commands are then typically:
+
+    git clone https://github.com/FrankThomasTveter/astro-api 
+
+    cd astro-api/astro/src;make
+
+    cd astro/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
+
+If you also have a local **gfortran** installation, perl will need to know the path to the gfortran library, typically named `libgfortran.a` or `libgfortran.so`. If perl does not have the gfortran library available, your offline script may abort saying that it can not locate some gfortran-function. If you locate the gfortran library you could try to include a `-L/full/path` statement to the directory the library resides in, in the `LIBS` variable in the `astro-api/astro/src/astro/perl/Makefile.PL` file.
+
+In your local **astro-api** installation, your `offline.pl` script needs to know where the following files can be found:
+
+       Astro/Api.pm 
+       Astro/Astro.pm 
+       Astro/Astro.so
+       Astro/JPLEPH.405
+
+The `JPLEPH.405` file must be located together with `Astro.pm`. 
+Use `perl -V` to see the default perl library search directories that perl will search for these files.
+You may specify additional perl library search directories using a `use lib` statement in your script, for instance:
+
+      #!/usr/bin/perl
+      #
+      use 5.006;
+      use lib '/tmp/build_ee1ebcc2df7a4ead15b8692674cde431/astro-api/astro/src/astro/perl/blib';
+      use Astro::Astro;
+      use strict;
+      use warnings;
+      use Carp qw(croak);
+      my @lines=Astro::Astro::pm_event(shift);
+      foreach my $line (@lines) {
+          print "$line\n";
+      }
+
+You may have several `use lib` statements. Perl expects to find the directory `Astro/` that contains the file `Astro.pm` in one of the perl library search directories. 
+
+### File locations
+In a standard astro-api installation, the perl library search directories are
+
+      perl -V
+      ...
+      @INC:
+      /etc/perl
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1
+      /usr/local/share/perl/5.22.1
+      /usr/lib/x86_64-linux-gnu/perl5/5.22
+      /usr/share/perl5
+      /usr/lib/x86_64-linux-gnu/perl/5.22
+      /usr/share/perl/5.22
+      /usr/local/lib/site_perl
+      /usr/lib/x86_64-linux-gnu/perl-base
+      .
+
+The astro-api system files are located at:
+
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/Astro.pm
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/auto/Astro/Astro.so
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/Api.pm
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/JPLEPH.405
