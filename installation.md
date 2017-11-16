@@ -303,7 +303,7 @@ If you can not run root commands (sudo), and have to run the scripts offline fro
 
     cd astro/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
 
-In your local **astro-api** installation, your `offline.pl` script needs to know where the **astro-api** system files can be found:
+To execute your `offline.pl` script, perl needs to know where the **astro-api** system files can be found:
 
        Astro/Api.pm 
        Astro/Astro.pm 
@@ -331,15 +331,20 @@ Several `use lib` statements can be used. Perl expects to find the directory `As
 
 ### Notes on local gfortran installation
 
-If you have a local **gfortran** installation, perl will need to know the path to the gfortran library file, typically named `libgfortran.a` or `libgfortran.so`. If **astro-api** is compiled without this information, you will typically get a warning of the type 
+If you have a local **gfortran** installation, perl will need to know the path to the gfortran library file, typically named `libgfortran.a` or `libgfortran.so`, before it creates the **astro-api** object. If **astro-api** is compiled without this information, you will typically get a warning of the type 
 
+      cd astro/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
+      ...
       Warning (mostly harmless): No library found for -lgfortran 
+      ...
 
-If you ignore the warning and try to execute the offline script, perl will abort saying 
+If you ignore this warning and try to execute the `offline.pl` script, perl will abort saying 
 
       Astro.so: undefined symbol: _gfortran_st_open
 
-To fix this you should try to specify the directory where the gfortran library resides in a `-L/full/path/` statement in the `LIBS` variable in the `astro-api/astro/src/astro/perl/Makefile.PL` file (this Makefile is used when perl builds the object file, `Astro.so`).
+To fix this you should try to specify the directory where the gfortran library resides in a `-L/full/path/` statement in the `LIBS` variable in the `astro-api/astro/src/astro/perl/Makefile.PL` file before re-compiling **astro-api** in `astro-api/astro/src/astro/perl`:
+
+      make clean; perl Makefile.PL; make
 
 ### Location of **astro-api** system files
 In a standard **astro-api** installation, the perl library search directories are
