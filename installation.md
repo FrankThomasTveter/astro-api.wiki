@@ -287,7 +287,7 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     sudo service apache2 restart
 
-### Notes on local installation
+### Notes on local astro-api installation
 
 If you can not run root commands (sudo), and have to run the scripts offline from the command line you must install astro-api locally. Your commands are then typically:
 
@@ -296,8 +296,6 @@ If you can not run root commands (sudo), and have to run the scripts offline fro
     cd astro-api/astro/src;make
 
     cd astro/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
-
-If you also have a local **gfortran** installation, perl will need to know the path to the gfortran library, typically named `libgfortran.a` or `libgfortran.so`. If perl does not have the gfortran library available, your offline script may abort saying that it can not locate some gfortran-function. If you locate the gfortran library you could try to include a `-L/full/path` statement to the directory the library resides in, in the `LIBS` variable in the `astro-api/astro/src/astro/perl/Makefile.PL` file.
 
 In your local **astro-api** installation, your `offline.pl` script needs to know where the following files can be found:
 
@@ -324,6 +322,19 @@ You may specify additional perl library search directories using a `use lib` sta
       }
 
 You may have several `use lib` statements. Perl expects to find the directory `Astro/` that contains the file `Astro.pm` in one of the perl library search directories. 
+
+### Notes on local gfortran installation
+
+If you have a local **gfortran** installation, perl will need to know the path to the gfortran library file, typically named `libgfortran.a` or `libgfortran.so`. This situation will typically generate a warning of the type 
+
+      Warning (mostly harmless): No library found for -lgfortran 
+
+when you compile the perl object `Astro.so`. If you try to execute the offline script, perl will abort saying 
+
+      Astro.so: undefined symbol: _gfortran_st_open
+
+To fix this you could try to specify the directory where the gfortran library resides in a `-L/full/path/` statement in the `LIBS` variable in the `astro-api/astro/src/astro/perl/Makefile.PL` file (this Makefile is used when perl builds the object file, `Astro.so`).
+
 
 ### Location of astro-api system files
 In a standard astro-api installation, the perl library search directories are
