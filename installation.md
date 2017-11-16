@@ -289,7 +289,7 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
 ### Notes on local astro-api installation
 
-If you can not run root commands (sudo), and have to run the scripts offline from the command line you must install astro-api locally. Your commands are then typically:
+If you can not run root commands (sudo), and have to run the scripts offline from the command line, you must install astro-api locally. Your commands are then typically:
 
     git clone https://github.com/FrankThomasTveter/astro-api 
 
