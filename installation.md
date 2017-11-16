@@ -303,11 +303,11 @@ If you can not run root commands (sudo), and have to run the scripts offline fro
 
     cd astro/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
 
-In your local **astro-api** installation, your `offline.pl` script needs to know where the following files can be found:
+In your local **astro-api** installation, your `offline.pl` script needs to know where the **astro-api** system files can be found:
 
        Astro/Api.pm 
        Astro/Astro.pm 
-       Astro/Astro.so
+       auto/Astro/Astro.so
        Astro/JPLEPH.405
 
 The `JPLEPH.405` file must be located together with `Astro.pm`. 
@@ -327,7 +327,7 @@ You may specify additional perl library search directories using a `use lib` sta
           print "$line\n";
       }
 
-You may have several `use lib` statements. Perl expects to find the directory `Astro/` that contains the file `Astro.pm` in one of the perl library search directories. 
+Several `use lib` statements can be used. Perl expects to find the directory `Astro/`, that contains the file `Astro.pm`, in one of the perl library search directories. 
 
 ### Notes on local gfortran installation
 
