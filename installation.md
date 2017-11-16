@@ -111,6 +111,12 @@ Optional, if you want to create and install debian packages (you still need to d
 
     sudo gdebi -n ../astro-api-perl_0.10-1_amd64.deb
 
+Optional, compile binary programs:
+   
+    cd /astro/astro-api/astro/src;make bin
+
+The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bin`), or test **astro-api** calculations without using perl or the XML interface (`astro.bin`).
+
 ### Optional, uninstall apache2 (and dependencies)
 
     sudo apt-get remove -y --purge  `sudo dpkg --get-selections | grep apache | cut -f 1`
@@ -265,7 +271,7 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
     sudo apt-get upgrade -y      # Strictly upgrades the current packages
     sudo apt-get dist-upgrade -y # Installs updates (new ones)
 
-### Re-install `astro-api`
+### Re-install **astro-api**
 
     cd /astro
 
@@ -287,9 +293,9 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     sudo service apache2 restart
 
-### Notes on local astro-api installation
+### Notes on local **astro-api** installation
 
-If you can not run root commands (sudo), and have to run the scripts offline from the command line, you must install astro-api locally. Your commands are then typically:
+If you can not run root commands (sudo), and have to run the scripts offline from the command line, you must install **astro-api** locally. Your commands are then typically:
 
     git clone https://github.com/FrankThomasTveter/astro-api 
 
@@ -336,8 +342,8 @@ when you compile the perl object `Astro.so`. If you try to execute the offline s
 To fix this you could try to specify the directory where the gfortran library resides in a `-L/full/path/` statement in the `LIBS` variable in the `astro-api/astro/src/astro/perl/Makefile.PL` file (this Makefile is used when perl builds the object file, `Astro.so`).
 
 
-### Location of astro-api system files
-In a standard astro-api installation, the perl library search directories are
+### Location of **astro-api** system files
+In a standard **astro-api** installation, the perl library search directories are
 
       perl -V
       ...
@@ -353,11 +359,11 @@ In a standard astro-api installation, the perl library search directories are
       /usr/lib/x86_64-linux-gnu/perl-base
       .
 
-The astro-api system files are located at:
+The **astro-api** system files are located at:
 
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/Astro.pm
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/auto/Astro/Astro.so
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/Api.pm
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/JPLEPH.405
 
-Note that `astro-api` here is located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1` .
+Note that **astro-api** here is located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1` .
