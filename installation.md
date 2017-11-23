@@ -253,7 +253,7 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
 Note that you do NOT have to install **apache2**/**mod_perl** to run the server-scripts offline.
 
-### Install new JPL ephemeride files
+### Compile new JPL ephemeride files
 
     cd /astro/astro-api/astro/src/asc2eph/work
     # download the new ephemeride files that cover your desired time-span
@@ -261,9 +261,18 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
     # ...or download all the available ephemeride files (Year 1600 - 2200)
     wget ftp://ssd.jpl.nasa.gov/pub/eph/planets/ascii/de405/ascp\*
     ./run.pl   # generate the new ephemeride file
+
+### Install new JPL ephemeride files
+
+    cd /astro/astro-api/astro/src/asc2eph/work
+
     cp JPLEPH  /astro/astro-api/astro/src/astro/perl/lib/Astro/JPLEPH.405
+
+    ### cp JPLEPH.1600-2200  /astro/astro-api/astro/src/astro/perl/lib/Astro/JPLEPH.405
+
     cd  /astro/astro-api/astro/src/astro/perl
-    sudo make install
+
+    make clean;perl Makefile.PL;make;sudo make install
 
 ### Update/Upgrade Ubuntu
 
