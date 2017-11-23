@@ -371,3 +371,21 @@ The **astro-api** system files are located at:
       /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/Astro/JPLEPH.405
 
 Note that **astro-api** system files are here located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1`.
+
+### Servers currently running astro-api at met.no:
+
+Datarom-A:
+* astro-a1   http://157.249.177.132/astro   ssh ubuntu@157.249.177.132
+* astro-a2   http://157.249.177.133/astro   ssh ubuntu@157.249.177.133
+* astro-a3   http://157.249.177.134/astro   ssh ubuntu@157.249.177.134
+
+Datarom-B:
+* astro-b1   http://157.249.177.151/astro   ssh ubuntu@157.249.177.151
+* astro-b2   http://157.249.177.152/astro   ssh ubuntu@157.249.177.152
+* astro-b3   http://157.249.177.153/astro   ssh ubuntu@157.249.177.153
+
+Demo (astro.met.no/astro):
+* astro-a  http://157.249.177.113/astro
+
+Test:
+* astroA   http://157.249.177.142/astro   ssh ubuntu@157.249.177.142
