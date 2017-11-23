@@ -274,6 +274,8 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     make clean;perl Makefile.PL;make;sudo make install
 
+    sudo service apache2 restart
+
 ### Update/Upgrade Ubuntu
 
     sudo apt-get update          # Fetches the list of available updates
