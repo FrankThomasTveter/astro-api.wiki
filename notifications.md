@@ -1,4 +1,7 @@
 ### Notifications
+
+`2017.12.20` FTT: The client legal notice will be standardized to comply with the "met.no" legal notice. This should not affect server performance.
+
 `2017.11.23` FTT: All servers will be upgraded with EPHEMERIDE file JPLEPH.1600-2200. Downtime ~10 seconds.
 
 `2017.10.23` FTT: All servers are now upgraded with a faster nutation model. Downtime ~10 seconds. New installation processes requests 10x faster than the old installation. 50% of processing time is used for ephemeride interpolation, 30% in SOFA-astronomical-algorithms and 20% in general processing (including 5% in formatting).
