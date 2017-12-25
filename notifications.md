@@ -1,5 +1,7 @@
 ### Notifications
 
+`2017.12.23` FTT: The astro.met.no demonstration server was down at around 20h about 1h 45min due to hardware problems.
+
 `2017.12.20` FTT: The client legal notice will be standardized to comply with the "met.no" legal notice. This should not affect server performance.
 
 `2017.11.23` FTT: All servers will be upgraded with EPHEMERIDE file JPLEPH.1600-2200. Downtime ~10 seconds.
