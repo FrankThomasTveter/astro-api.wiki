@@ -1,6 +1,6 @@
 ### Notifications
 
-`2017.12.23` FTT: The astro.met.no demonstration server was down at around 20h about 1h 45min due to hardware problems.
+`2017.12.23` FTT: The astro.met.no demonstration server was down for 1h45m at around 20:00h due to hardware problems.
 
 `2017.12.20` FTT: The client legal notice will be standardized to comply with the "met.no" legal notice. This should not affect server performance.
 
