@@ -1,5 +1,7 @@
 ### Notifications
 
+`2018.01.08` FTT: IT warns that planned HW maintenance later this week will result in individual server downtime.
+
 `2017.12.23` FTT: The astro.met.no demonstration server and astro-a2 production server were down for 1h45m at around 20:00h due to hardware problems. The other production servers (astro-a1,astro-a3,astro-b1,astro-b2,astro-b3) were not affected.
 
 `2017.12.20` FTT: The client legal notice will be standardized to comply with the "met.no" legal notice. This should not affect server performance.
