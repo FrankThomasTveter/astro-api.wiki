@@ -30,6 +30,7 @@ Install emacs (and get rid of the default electric-indentation-mode):
 
      echo "(when (fboundp 'electric-indent-mode) (electric-indent-mode -1))" >> ~/.emacs
 
+     echo "(set-default 'truncate-lines t)" >> ~/.emacs
 
 Optional, if you will make debian-packages (with self-testing):
 
