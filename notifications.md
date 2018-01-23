@@ -1,4 +1,5 @@
 ### Notifications
+`2018.01.23`FTT: IT warns that planned HW maintenance on 2018.01.18 between 10:00Z and 14Z may result in downtime on all dataroom A servers (servers with _a in their name, in addition to the dem-server).
 
 `2018.01.08` FTT: IT warns that planned HW maintenance later this week will result in individual server downtime.
 
