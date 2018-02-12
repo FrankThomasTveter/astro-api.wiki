@@ -1,7 +1,8 @@
 # astro-api manual installation documentation
 
-Here you will find the relevant console commands for a manual installation of 'astro-api' on an ubuntu-server.
-A more convenient approach to the installation of astro-api seems to be by using [Docker](https://en.wikipedia.org/wiki/Docker_(software)), preferably through a deployment platform like [Captainduckduck](http://www.Captainduckduck.com). For more details see [astro-api Docker installation documentation](docker).
+This document contains the relevant console commands for the manual installation of 'astro-api' on an ubuntu-server.
+
+Note that a convenient approach to the installation of astro-api is to use [Docker](https://en.wikipedia.org/wiki/Docker_(software)), preferably through a deployment platform like [Captainduckduck](http://www.Captainduckduck.com). For more details see [astro-api Docker installation documentation](docker).
 
 ### Remote login to your Ubuntu Xenial server (with graphics-forwarding)
 
