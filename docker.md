@@ -1,4 +1,4 @@
-# Docker installation
+# astro-api docker installation documentation
 
 It seems that [Docker](https://en.wikipedia.org/wiki/Docker_(software)) is the preferred framework for a local installation of 'astro-api'.
 
