@@ -1,6 +1,6 @@
 # astro-api Docker installation documentation
 
-[Docker](https://en.wikipedia.org/wiki/Docker_(software)) is a convenient framework for the installation of `astro-api` on `ubuntu`.
+[Docker](https://en.wikipedia.org/wiki/Docker_(software)) is a convenient framework for the installation of `astro-api`.
 
 ## Plain `Docker` installation
 
