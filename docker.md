@@ -1,6 +1,6 @@
 # astro-api Docker installation documentation
 
-It seems that [Docker](https://en.wikipedia.org/wiki/Docker_(software)) is the preferred framework for a local installation of 'astro-api'.
+It seems that [Docker](https://en.wikipedia.org/wiki/Docker_(software)) is the preferred framework for a local installation of `astro-api`.
 
 ## Plain Docker installation
 
@@ -9,9 +9,9 @@ The plain Docker installation files were provided by the [yr.no](http://yr.no)-t
       https://github.com/FrankThomasTveter/astro-api/blob/master/Dockerfile-app
       https://github.com/FrankThomasTveter/astro-api/blob/master/Dockerfile-base
 
-This 'astro-api' installation did not meet the high performance requirements of the yr.no team.
+This `astro-api` installation did not meet the high performance requirements of the yr.no team.
 
-## Installation using the 'Captainduckduck' deployment platform (ubuntu)
+## Installation using the Captainduckduck deployment platform (ubuntu)
 
 The [Captainduckduck](http://www.Captainduckduck.com) Docker files were provided by the [meteograms.com](http://meteograms.com)-team. 
 
@@ -19,4 +19,4 @@ The [Captainduckduck](http://www.Captainduckduck.com) Docker files were provided
       https://github.com/FrankThomasTveter/astro-api/blob/master/captain-definition
       https://github.com/FrankThomasTveter/astro-api/blob/master/captain-dummy
 
-This 'astro-api' installation has been tested on a cloud ubuntu server where it achieved comparable performance to the [astro.met.no](http://astro.met.no/astro) demonstration server.
+This `astro-api` installation has been tested on a cloud ubuntu server where it achieved comparable performance to the [astro.met.no](http://astro.met.no/astro) demonstration server.
