@@ -19,6 +19,5 @@ The `Captainduckduck` `Docker` files were provided by the [meteograms.com](http:
 
       https://github.com/FrankThomasTveter/astro-api/blob/master/captain-apache2.conf
       https://github.com/FrankThomasTveter/astro-api/blob/master/captain-definition
-      https://github.com/FrankThomasTveter/astro-api/blob/master/captain-dummy
 
 This `astro-api` installation has been tested on a cloud `ubuntu` server where it achieved comparable performance to the [astro.met.no](http://astro.met.no/astro) demonstration server.
