@@ -1,5 +1,7 @@
 ### Notifications
-`2018.o4.27` FTT: All servers will be updated with date-rounding-error fix.
+`2018.04.27` FTT: Maintenance due to water leak in data room A planned 14/5 09-15. A-servers (including astro.met.no) will experience downtime. B-servers should not be affected.
+
+`2018.o4.27` FTT: All servers will be updated with date-rounding-error fix. All servers were successfully upgraded.
 
 `2018.01.23` FTT: IT warns that planned HW maintenance on 2018.01.18 between 10:00Z and 14Z may result in downtime on all dataroom A servers (servers with _a in their name, in addition to the dem-server).
 
