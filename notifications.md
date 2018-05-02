@@ -1,5 +1,5 @@
 ### Notifications
-`2018.05.02` FTT: "Moon shadow angles" added to astro-api. All servers have been updated.
+`2018.05.02` FTT: "Moon shadow angles" added to astro-api. All servers have been upgraded.
 
 `2018.04.27` FTT: Maintenance due to water leak in data room A planned 14/5 09-15. A-servers (including astro.met.no) will experience downtime. B-servers should not be affected.
 
