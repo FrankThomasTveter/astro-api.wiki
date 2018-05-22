@@ -1,5 +1,7 @@
 ### Notifications
-`2018.05.22` FTT: Planned increase of the maximum report length from 100 to 1000.
+`2018.05.22` FTT: Maximum report length increased from 100 to 1000. No noticable change in performance. All servers have been updated.
+
+`2018.05.18` FTT: Planned increase of the maximum report length from 100 to 1000 on `2018.05.22`.
 
 `2018.05.02` FTT: "Moon shadow angles" added to astro-api. All servers have been upgraded.
 
