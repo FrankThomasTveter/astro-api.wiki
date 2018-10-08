@@ -473,10 +473,12 @@ Edit `sensu` client configuration on your `astro-api` server
       EOF
       emacs /etc/sensu/conf.d/client_config.json
  
-Remember to update certificates from https://gitlab.met.no/infra/sensu-client/tree/master/files
+Remember to update server certificates:
 
-    /etc/sensu/ssl/rabbit-clients-cert.pem
-    /etc/sensu/ssl/rabbit-clients-key.pem
+    cd /etc/sensu/ssl/
+    wget https://gitlab.met.no/infra/sensu-client/tree/master/files/rabbit-clients-cert.pem
+    wget https://gitlab.met.no/infra/sensu-client/tree/master/files/rabbit-clients-key.pem
+
 
 Add cpu-load check on your `astro-api` server:
 
