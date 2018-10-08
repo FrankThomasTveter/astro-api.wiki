@@ -481,7 +481,7 @@ Remember to update server certificates:
     wget https://gitlab.met.no/infra/sensu-client/raw/master/files/rabbit-clients-key.pem?inline=false -O rabbit-clients-key.pem
 
 
-Add cpu-load check on your `astro-api` server:
+Add cpu-load and web-server check on your `astro-api` server:
 
       cat /etc/sensu/conf.d/check-cpu-load.json
       cat << EOF > /etc/sensu/conf.d/check-cpu-load.json
