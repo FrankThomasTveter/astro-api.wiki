@@ -480,8 +480,8 @@ Remember to update server certificates:
 
     mkdir -p /etc/sensu/ssl
     cd /etc/sensu/ssl/
-    wget https://gitlab.met.no/infra/sensu-client/tree/master/files/rabbit-clients-cert.pem
-    wget https://gitlab.met.no/infra/sensu-client/tree/master/files/rabbit-clients-key.pem
+    wget https://gitlab.met.no/infra/sensu-client/tree/master/files/rabbit-clients-cert.pem?inline=false
+    wget https://gitlab.met.no/infra/sensu-client/tree/master/files/rabbit-clients-key.pem?inline=false
 
 
 Add cpu-load check on your `astro-api` server:
