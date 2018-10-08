@@ -413,17 +413,21 @@ Test:
 Install `sensu` software on your `astro-api` server:
 
       sudo su
+
       cd /astro
+
       git clone https://github.com/sensu-plugins/sensu-plugins-load-checks
+      git clone https://github.com/sensu-plugins/sensu-plugins-disk-checks
+      ### gem install sensu-plugins-disk-checks
+
       wget -O - http://repositories.sensuapp.org/apt/pubkey.gpg | apt-key add
       echo deb http://repositories.sensuapp.org/apt sensu main > /etc/apt/sources.list.d/sensu.list
       apt-get update
       apt-get install sensu 
-      gem install sensu-plugins-disk-checks
 
 Edit `sensu` client configuration on your `astro-api` server 
 
-      vim /etc/sensu/conf.d/client_config.json
+      cat /etc/sensu/conf.d/client_config.json
       cat << EOF >> /etc/sensu/conf.d/client_config.json
       {
           "client": {
@@ -466,6 +470,8 @@ Edit `sensu` client configuration on your `astro-api` server
           }
         ]
       }
+      EOF
+      emacs /etc/sensu/conf.d/client_config.json
  
 Remember to update certificates from https://gitlab.met.no/infra/sensu-client/tree/master/files
 
@@ -474,8 +480,8 @@ Remember to update certificates from https://gitlab.met.no/infra/sensu-client/tr
 
 Add cpu-load check on your `astro-api` server:
 
-      vim /etc/sensu/conf.d/check-cpu-load.json
-
+      cat /etc/sensu/conf.d/check-cpu-load.json
+      cat << EOF >> /etc/sensu/conf.d/check-cpu-load.json
       {
         "checks": {
           "cpu-load": {
@@ -487,5 +493,6 @@ Add cpu-load check on your `astro-api` server:
           }
         }
       }
+      EOF
 
       /etc/init.d/sensu-client restart
