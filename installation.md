@@ -1,14 +1,14 @@
-# [astro-api manual installation documentation](#installation)
+# [astro-api manual installation documentation](#astro-api-manual-installation-documentation)
 
 This document contains the relevant console commands for the manual installation of 'astro-api' on an ubuntu-server.
 
 Note that a convenient approach to the installation of astro-api is to use [Docker](https://en.wikipedia.org/wiki/Docker_(software)), preferably through a deployment platform like [Captainduckduck](http://www.Captainduckduck.com). For more details see [astro-api Docker installation documentation](docker).
 
-### [Remote login to your Ubuntu Xenial server (with graphics-forwarding)](#remote-login)
+### [Remote login](#Remote-login)
 
     ssh -X <ubuntu>@<astro.met.no>
 
-### [Install tools](#install-tools)
+### [Install tools](#Install-tools)
 
     sudo apt -y update
 
@@ -42,15 +42,15 @@ Optional, if you will make debian-packages (with self-testing):
 
     sudo apt-get -y install debhelper
 
-### [Generate any missing "locale" (optional)](#missing-locale)
+### [Generate locale (optional)](#Generate-locale-(optional))
 
-This gets rid of annoying "locale" warnings.
+This gets rid of annoying "missing locale" warnings.
 
     sudo locale-gen "nb_NO.UTF-8"
 
     # sudo locale-gen "en_US.UTF-8"
 
-### [Make `/astro` directory](#make-astro-directory)
+### [Make astro directory](#Make-astro-directory)
 
     sudo mkdir /astro
 
@@ -84,13 +84,13 @@ Kill the `sudo su` shell:
     Ctrl + d
 
 
-### [Clone the **astro-api** source to the `/astro` partition](#clone-astro-api)
+### [Clone astro-api](#Clone-astro-api)
 
     cd /astro
 
     git clone https://github.com/FrankThomasTveter/astro-api 
 
-### [Compile the **astro-api** code](#compile-astro-api)
+### [Compile astro-api](#Compile-astro-api)
 
     cd astro-api/astro/src;make
 
@@ -122,7 +122,7 @@ Optional, compile binary programs:
 
 The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bin`), or test **astro-api** calculations without using perl or the XML interface (`astro.bin`).
 
-### [Optional, uninstall apache2 (and dependencies)](#uninstall-apache2)
+### [Uninstall apache2 (optional)](#Uninstall-apache2-(optional))
 
     sudo apt-get remove -y --purge  `sudo dpkg --get-selections | grep apache | cut -f 1`
 
@@ -130,7 +130,7 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
     whereis apache2
 
-### [install apache2](#install-apache2)
+### [Install apache2](#Install-apache2)
 
     sudo su
 
@@ -230,7 +230,7 @@ Move the html and cgi-bin code to their dedicated apache2 directories (only do t
 
 The apache2 webserver should now be running and available under your [localhost](http://localhost/index.html).
 
-### [Test your installation](#test-astro-api)
+### [Test installation](#Test-installation)
 
 Compare your [local demonstration](http://localhost/astro/index.html) of the **astro-api** 
 to the [online demonstration](http://astro.met.no/astro/index.html). Debug if necessary.
@@ -247,7 +247,7 @@ Check access to "dummy" webpage:
 
 Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
-### [Run server-scripts offline:](#run-scripts-offline)
+### [Run server-scripts offline](#Run-server-scripts-offline)
 
     cd /var/www/cgi-bin/astro            # apache2 directory
     # cd /astro/astro-api/cgi-bin/astro  # use this instead if the server-scripts were not moved to the apache2 directory
@@ -258,7 +258,7 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
 Note that you do NOT have to install **apache2**/**mod_perl** to run the server-scripts offline.
 
-### [Compile new JPL ephemeride files](#compile-JPL-ephemeride-files)
+### [Compile new JPL ephemeride files](#Compile-new-JPL-ephemeride-files)
 
     cd /astro/astro-api/astro/src/asc2eph/work
     # download the new ephemeride files that cover your desired time-span
@@ -267,7 +267,7 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
     wget ftp://ssd.jpl.nasa.gov/pub/eph/planets/ascii/de405/ascp\*
     ./run.pl   # generate the new ephemeride file
 
-### [Install new JPL ephemeride files](#install-JPL-ephemeride-files)
+### [Install new JPL ephemeride files](#Install-new-JPL-ephemeride-files)
 
     cd /astro/astro-api/astro/src/asc2eph/work
 
@@ -281,13 +281,13 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     sudo service apache2 restart
 
-### [Update/Upgrade Ubuntu](#update-ubuntu)
+### [Upgrade Ubuntu](#Upgrade-ubuntu)
 
     sudo apt-get update          # Fetches the list of available updates
     sudo apt-get upgrade -y      # Strictly upgrades the current packages
     sudo apt-get dist-upgrade -y # Installs updates (new ones)
 
-### [Re-install **astro-api**]("reinstall-astro-api)
+### [Re-install astro-api]("Re-install-astro-api)
 
     cd /astro
 
@@ -309,7 +309,7 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     sudo service apache2 restart
 
-### [Notes on local **astro-api** installation](#local-installation)
+### [Local installation](#Local-installation)
 
 If you can not run root commands (sudo), and have to run the scripts offline from the command line, you must install **astro-api** locally. Your commands are then typically:
 
@@ -362,7 +362,7 @@ To fix this you should try to specify the directory where the gfortran library r
 
       make clean; perl Makefile.PL; make
 
-### [Location of **astro-api** system files](#file-locations)
+### [Location of astro-api files](#Location-of-astro-api-files)
 In a standard **astro-api** installation, the perl library search directories are
 
       perl -V
@@ -388,7 +388,7 @@ The **astro-api** system files are located at:
 
 Note that **astro-api** system files are here located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1`.
 
-### [Servers currently running astro-api at met.no:](#astro-api-servers)
+### [Servers](#Servers)
 
 Datarom-A:
 * astro-a1   http://157.249.177.132/astro   ssh ubuntu@157.249.177.132
@@ -406,9 +406,11 @@ Demo (astro.met.no/astro):
 Test:
 * astroA   http://157.249.177.142/astro   ssh ubuntu@157.249.177.142
 
-### [Configure sensu-monitoring of astro client CPU-load](#sensu-cpu-load-monitoring)
+### [Sensu monitoring (optional)](#Sensu-monitoring-(optional))
 
-Install sensu client load-check:
+`sensu` may be used to monitor the CPU-load on your servers.
+
+Install `sensu` software on your `astro-api` server:
 
       sudo su
       cd /astro
@@ -419,7 +421,7 @@ Install sensu client load-check:
       apt-get install sensu 
       gem install sensu-plugins-disk-checks
 
-Edit sensu client load-configuration  
+Edit `sensu` client configuration on your `astro-api` server 
 
       vim /etc/sensu/conf.d/client_config.json
       cat << EOF >> /etc/sensu/conf.d/client_config.json
@@ -470,7 +472,7 @@ Remember to update certificates from https://gitlab.met.no/infra/sensu-client/tr
     /etc/sensu/ssl/rabbit-clients-cert.pem
     /etc/sensu/ssl/rabbit-clients-key.pem
 
-Add cpu-load check:
+Add cpu-load check on your `astro-api` server:
 
       vim /etc/sensu/conf.d/check-cpu-load.json
 
