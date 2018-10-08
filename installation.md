@@ -1,10 +1,10 @@
-# astro-api manual installation documentation
+# [astro-api manual installation documentation](#installation)
 
 This document contains the relevant console commands for the manual installation of 'astro-api' on an ubuntu-server.
 
 Note that a convenient approach to the installation of astro-api is to use [Docker](https://en.wikipedia.org/wiki/Docker_(software)), preferably through a deployment platform like [Captainduckduck](http://www.Captainduckduck.com). For more details see [astro-api Docker installation documentation](docker).
 
-### Remote login to your Ubuntu Xenial server (with graphics-forwarding)
+### [Remote login to your Ubuntu Xenial server (with graphics-forwarding)](#remote-login)
 
     ssh -X <ubuntu>@<astro.met.no>
 
@@ -42,7 +42,7 @@ Optional, if you will make debian-packages (with self-testing):
 
     sudo apt-get -y install debhelper
 
-### Generate any missing "locale" (optional)
+### [Generate any missing "locale" (optional)](#missing-locale)
 
 This gets rid of annoying "locale" warnings.
 
@@ -50,7 +50,7 @@ This gets rid of annoying "locale" warnings.
 
     # sudo locale-gen "en_US.UTF-8"
 
-### Make `/astro` directory
+### [Make `/astro` directory](#make-astro-directory)
 
     sudo mkdir /astro
 
@@ -90,7 +90,7 @@ Kill the `sudo su` shell:
 
     git clone https://github.com/FrankThomasTveter/astro-api 
 
-### Compile the **astro-api** code
+### [Compile the **astro-api** code](#compile-astro-api)
 
     cd astro-api/astro/src;make
 
@@ -230,7 +230,7 @@ Move the html and cgi-bin code to their dedicated apache2 directories (only do t
 
 The apache2 webserver should now be running and available under your [localhost](http://localhost/index.html).
 
-### Test your installation
+### [Test your installation](#test-astro-api)
 
 Compare your [local demonstration](http://localhost/astro/index.html) of the **astro-api** 
 to the [online demonstration](http://astro.met.no/astro/index.html). Debug if necessary.
@@ -362,7 +362,7 @@ To fix this you should try to specify the directory where the gfortran library r
 
       make clean; perl Makefile.PL; make
 
-### Location of **astro-api** system files
+### [Location of **astro-api** system files](#file-locations)
 In a standard **astro-api** installation, the perl library search directories are
 
       perl -V
