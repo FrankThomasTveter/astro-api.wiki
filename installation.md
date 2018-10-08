@@ -445,9 +445,9 @@ Edit `sensu` client configuration on your `astro-api` server
           {
             "host": "sensu.int.met.no",
             "port": 5671,
-            "user": "23127b7ca3fa9dab32a1",
-            "password": "fbb588b97f5835a284de",
-            "vhost": "/ada7e676c910d45ffbe4",
+            "user": "",
+            "password": "",
+            "vhost": "",
             "heartbeat": 30,
             "prefetch": 50,
             "ssl": {    
@@ -458,9 +458,9 @@ Edit `sensu` client configuration on your `astro-api` server
           {
             "host": "sensu-backup.int.met.no",
             "port": 5671,
-            "user": "23127b7ca3fa9dab32a1",
-            "password": "fbb588b97f5835a284de",
-            "vhost": "/ada7e676c910d45ffbe4",
+            "user": "",
+            "password": "",
+            "vhost": "",
             "heartbeat": 30,
              "prefetch": 50,
            "ssl": {    
@@ -475,6 +475,7 @@ Edit `sensu` client configuration on your `astro-api` server
  
 Remember to update server certificates:
 
+    mkdir -p /etc/sensu/ssl
     cd /etc/sensu/ssl/
     wget https://gitlab.met.no/infra/sensu-client/tree/master/files/rabbit-clients-cert.pem
     wget https://gitlab.met.no/infra/sensu-client/tree/master/files/rabbit-clients-key.pem
