@@ -8,7 +8,7 @@ Note that a convenient approach to the installation of astro-api is to use [Dock
 
     ssh -X <ubuntu>@<astro.met.no>
 
-### Install tools
+### [Install tools](#install-tools)
 
     sudo apt -y update
 
@@ -84,7 +84,7 @@ Kill the `sudo su` shell:
     Ctrl + d
 
 
-### Clone the **astro-api** source to the `/astro` partition
+### [Clone the **astro-api** source to the `/astro` partition](#clone-astro-api)
 
     cd /astro
 
@@ -122,7 +122,7 @@ Optional, compile binary programs:
 
 The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bin`), or test **astro-api** calculations without using perl or the XML interface (`astro.bin`).
 
-### Optional, uninstall apache2 (and dependencies)
+### [Optional, uninstall apache2 (and dependencies)](#uninstall-apache2)
 
     sudo apt-get remove -y --purge  `sudo dpkg --get-selections | grep apache | cut -f 1`
 
@@ -130,7 +130,7 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
     whereis apache2
 
-### install apache2
+### [install apache2](#install-apache2)
 
     sudo su
 
@@ -247,7 +247,7 @@ Check access to "dummy" webpage:
 
 Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
-### Run server-scripts offline:
+### [Run server-scripts offline:](#run-scripts-offline)
 
     cd /var/www/cgi-bin/astro            # apache2 directory
     # cd /astro/astro-api/cgi-bin/astro  # use this instead if the server-scripts were not moved to the apache2 directory
@@ -258,7 +258,7 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
 Note that you do NOT have to install **apache2**/**mod_perl** to run the server-scripts offline.
 
-### Compile new JPL ephemeride files
+### [Compile new JPL ephemeride files](#compile-JPL-ephemeride-files)
 
     cd /astro/astro-api/astro/src/asc2eph/work
     # download the new ephemeride files that cover your desired time-span
@@ -267,7 +267,7 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
     wget ftp://ssd.jpl.nasa.gov/pub/eph/planets/ascii/de405/ascp\*
     ./run.pl   # generate the new ephemeride file
 
-### Install new JPL ephemeride files
+### [Install new JPL ephemeride files](#install-JPL-ephemeride-files)
 
     cd /astro/astro-api/astro/src/asc2eph/work
 
@@ -281,13 +281,13 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     sudo service apache2 restart
 
-### Update/Upgrade Ubuntu
+### [Update/Upgrade Ubuntu](#update-ubuntu)
 
     sudo apt-get update          # Fetches the list of available updates
     sudo apt-get upgrade -y      # Strictly upgrades the current packages
     sudo apt-get dist-upgrade -y # Installs updates (new ones)
 
-### Re-install **astro-api**
+### [Re-install **astro-api**]("reinstall-astro-api)
 
     cd /astro
 
@@ -309,7 +309,7 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     sudo service apache2 restart
 
-### Notes on local **astro-api** installation
+### [Notes on local **astro-api** installation](#local-installation)
 
 If you can not run root commands (sudo), and have to run the scripts offline from the command line, you must install **astro-api** locally. Your commands are then typically:
 
@@ -345,7 +345,7 @@ You may specify additional perl library search directories using a `use lib` sta
 
 Several `use lib` statements can be used. Perl expects to find the directory `Astro/`, that contains the file `Astro.pm`, in one of the perl library search directories. 
 
-### Notes on local gfortran installation
+### [Notes on local gfortran installation](#gfortran)
 
 If you have a local **gfortran** installation, perl will need to know the path to the gfortran library file, typically named `libgfortran.a` or `libgfortran.so`, before it creates the **astro-api** object. If **astro-api** is compiled without this information, you will typically get a warning of the type 
 
@@ -388,7 +388,7 @@ The **astro-api** system files are located at:
 
 Note that **astro-api** system files are here located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1`.
 
-### Servers currently running astro-api at met.no:
+### [Servers currently running astro-api at met.no:](#astro-api-servers)
 
 Datarom-A:
 * astro-a1   http://157.249.177.132/astro   ssh ubuntu@157.249.177.132
@@ -406,7 +406,7 @@ Demo (astro.met.no/astro):
 Test:
 * astroA   http://157.249.177.142/astro   ssh ubuntu@157.249.177.142
 
-### Configure sensu-monitoring of astro client CPU-load
+### [Configure sensu-monitoring of astro client CPU-load](#sensu-cpu-load-monitoring)
 
 Install sensu client load-check:
 
