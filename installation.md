@@ -413,7 +413,7 @@ Test:
 Install `sensu` software on your `astro-api` server:
 
       sudo su
-      apt-get -y install ruby
+      apt-get -y install ruby ruby-dev
       gem install sensu-plugins-load-checks
       gem install sensu-plugins-http
 
