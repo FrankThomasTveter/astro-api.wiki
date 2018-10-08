@@ -413,12 +413,9 @@ Test:
 Install `sensu` software on your `astro-api` server:
 
       sudo su
-
-      cd /astro
-
-      git clone https://github.com/sensu-plugins/sensu-plugins-load-checks
-      git clone https://github.com/sensu-plugins/sensu-plugins-disk-checks
-      ### gem install sensu-plugins-disk-checks
+      apt-get install ruby
+      gem install sensu-plugins-load-checks
+      gem install sensu-plugins-apache
 
       wget -O - http://repositories.sensuapp.org/apt/pubkey.gpg | apt-key add
       echo deb http://repositories.sensuapp.org/apt sensu main > /etc/apt/sources.list.d/sensu.list
