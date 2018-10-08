@@ -425,7 +425,7 @@ Install `sensu` software on your `astro-api` server:
 Edit `sensu` client configuration on your `astro-api` server 
 
       cat /etc/sensu/conf.d/client_config.json
-      cat << EOF >> /etc/sensu/conf.d/client_config.json
+      cat << EOF > /etc/sensu/conf.d/client_config.json
       {
           "client": {
           "name": "astro.met.no",
@@ -484,7 +484,7 @@ Remember to update server certificates:
 Add cpu-load check on your `astro-api` server:
 
       cat /etc/sensu/conf.d/check-cpu-load.json
-      cat << EOF >> /etc/sensu/conf.d/check-cpu-load.json
+      cat << EOF > /etc/sensu/conf.d/check-cpu-load.json
       {
         "checks": {
           "cpu-load": {
