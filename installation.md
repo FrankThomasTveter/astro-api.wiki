@@ -405,3 +405,85 @@ Demo (astro.met.no/astro):
 
 Test:
 * astroA   http://157.249.177.142/astro   ssh ubuntu@157.249.177.142
+
+### Configure sensu-monitoring of astro client CPU-load
+
+Install sensu client load-check:
+
+      sudo su
+      cd /astro
+      git clone https://github.com/sensu-plugins/sensu-plugins-load-checks
+      wget -O - http://repositories.sensuapp.org/apt/pubkey.gpg | apt-key add
+      echo deb http://repositories.sensuapp.org/apt sensu main > /etc/apt/sources.list.d/sensu.list
+      apt-get update
+      apt-get install sensu 
+      gem install sensu-plugins-disk-checks
+
+Edit sensu client load-configuration  
+
+      vim /etc/sensu/conf.d/client_config.json
+      cat << EOF >> /etc/sensu/conf.d/client_config.json
+      {
+          "client": {
+          "name": "astro.met.no",
+          "address": "157.249.177.142",
+          "subscriptions": ["mydash", "mysystem"],
+          "keepalive": {"thresholds": {"warning": 60, "critical": 120}, "handlers": ["mailer"]},
+          "redact": [
+            "password",
+            "pass",
+            "api_key"
+          ]
+        },
+        "rabbitmq": [
+          {
+            "host": "sensu.int.met.no",
+            "port": 5671,
+            "user": "23127b7ca3fa9dab32a1",
+            "password": "fbb588b97f5835a284de",
+            "vhost": "/ada7e676c910d45ffbe4",
+            "heartbeat": 30,
+            "prefetch": 50,
+            "ssl": {    
+              "cert_chain_file": "/etc/sensu/ssl/rabbit-clients-cert.pem",
+              "private_key_file": "/etc/sensu/ssl/rabbit-clients-key.pem"
+            }
+          },
+          {
+            "host": "sensu-backup.int.met.no",
+            "port": 5671,
+            "user": "23127b7ca3fa9dab32a1",
+            "password": "fbb588b97f5835a284de",
+            "vhost": "/ada7e676c910d45ffbe4",
+            "heartbeat": 30,
+             "prefetch": 50,
+           "ssl": {    
+              "cert_chain_file": "/etc/sensu/ssl/rabbit-clients-cert.pem",
+              "private_key_file": "/etc/sensu/ssl/rabbit-clients-key.pem"
+             }
+          }
+        ]
+      }
+ 
+Remember to update certificates from https://gitlab.met.no/infra/sensu-client/tree/master/files
+
+    /etc/sensu/ssl/rabbit-clients-cert.pem
+    /etc/sensu/ssl/rabbit-clients-key.pem
+
+Add cpu-load check:
+
+      vim /etc/sensu/conf.d/check-cpu-load.json
+
+      {
+        "checks": {
+          "cpu-load": {
+            "command": "/astro/sensu-plugins-load-checks-master/bin/check-load.rb  -c 100,95,90 -w 90,85,80",
+            "standalone": true,
+            "handlers": ["mailer"],
+            "interval": 60,
+            "occurrences": 1
+          }
+        }
+      }
+
+      /etc/init.d/sensu-client restart
