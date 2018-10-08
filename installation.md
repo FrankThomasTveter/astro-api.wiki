@@ -415,7 +415,7 @@ Install `sensu` software on your `astro-api` server:
       sudo su
       apt-get -y install ruby
       gem install sensu-plugins-load-checks
-      gem install sensu-plugins-apache
+      gem install sensu-plugins-http
 
       wget -O - http://repositories.sensuapp.org/apt/pubkey.gpg | apt-key add
       echo deb http://repositories.sensuapp.org/apt sensu main > /etc/apt/sources.list.d/sensu.list
@@ -488,7 +488,21 @@ Add cpu-load check on your `astro-api` server:
       {
         "checks": {
           "cpu-load": {
-            "command": "/astro/sensu-plugins-load-checks/bin/check-load.rb  -c 100,95,90 -w 90,85,80",
+            "command": "check-load.rb  -c 100,95,90 -w 90,85,80",
+            "standalone": true,
+            "handlers": ["mailer"],
+            "interval": 60,
+            "occurrences": 1
+          }
+         }
+      }
+      EOF
+
+      cat << EOF > /etc/sensu/conf.d/check-http.json
+      {
+        "checks": {
+          "web-server": {
+            "command": "check-http.rb -u http://localhost/astro/index.html",
             "standalone": true,
             "handlers": ["mailer"],
             "interval": 60,
