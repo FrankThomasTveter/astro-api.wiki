@@ -408,7 +408,7 @@ Test:
 
 ### [Sensu monitoring (optional)](#Sensu-monitoring-(optional))
 
-`sensu` may be used to monitor the CPU-load on your servers.
+`sensu` may be used to monitor the CPU-load on your `astro-api` server.
 
 Install `sensu` software on your `astro-api` server:
 
