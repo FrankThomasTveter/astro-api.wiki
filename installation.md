@@ -491,7 +491,7 @@ Add cpu-load check on your `astro-api` server:
       {
         "checks": {
           "cpu-load": {
-            "command": "/astro/sensu-plugins-load-checks-master/bin/check-load.rb  -c 100,95,90 -w 90,85,80",
+            "command": "/astro/sensu-plugins-load-checks/bin/check-load.rb  -c 100,95,90 -w 90,85,80",
             "standalone": true,
             "handlers": ["mailer"],
             "interval": 60,
