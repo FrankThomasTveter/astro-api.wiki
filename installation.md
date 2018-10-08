@@ -471,6 +471,9 @@ Edit `sensu` client configuration on your `astro-api` server
         ]
       }
       EOF
+
+Edit the empty user/password/vhost fields, according to the secrets provided by the sensu-server.
+
       emacs /etc/sensu/conf.d/client_config.json
  
 Remember to update server certificates:
