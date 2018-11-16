@@ -1,4 +1,6 @@
 ### Notifications
+`2018.11.16` FTT: HW maintenance in dataroom A this week gave 10 minute downtime on all servers. A similar HW maintenance is planned tuesday 20/11 in dataroom B. Expect a similar downtime.
+
 `2018.05.22` FTT: Maximum report length increased from 100 to 1000. No noticable change in performance. All servers have been updated.
 
 `2018.05.18` FTT: Planned increase of the maximum report length from 100 to 1000 on `2018.05.22`.
