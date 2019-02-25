@@ -124,6 +124,7 @@ XML output:
 * **repId**=112 : **repVal** = \<moon range (km)\>
 * **repId**=113 : **repVal** = shadow azimunth (deg, 0="sun up", 90="sun right", 180="sun down",270="sun left")
 * **repId**=114 : **repVal** = shadow elevation (deg, -90="100% shadow", 0="50% shadow", 90="0% shadow")
+* **repId**=115 : moon phase (0<=**repVal**<25 = "waxing crescent", 25<=**repVal**<50="waxing gibbous",50<=**repVal**<75="waning gibbous",75<=**repVal**<100="waning crescent")
 
 Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;)
 
