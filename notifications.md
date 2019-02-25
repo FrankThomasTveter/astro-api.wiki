@@ -1,5 +1,7 @@
 ### Notifications
-`2018.01.21` FTT: All servers were offline for some 10 minutes at 03:30 UTC, for unknown reasons.
+`2019.02.25` FTT: Planned upgrade of all servers later this week. Additional moon phase information will be added to eventid-110.
+
+`2019.01.21` FTT: All servers were offline for some 10 minutes at 03:30 UTC, for unknown reasons.
 
 `2018.12.11` FTT: Total network failure today. Astro-api servers are offline.
 
