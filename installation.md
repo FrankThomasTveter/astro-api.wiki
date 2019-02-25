@@ -408,7 +408,7 @@ Demo (astro.met.no/astro):
 * astro-a  http://157.249.177.113/astro
 
 Test:
-* astroA   http://157.249.177.142/astro   ssh ubuntu@157.249.177.142
+* astroA   http://157.249.177.163/astro   ssh ubuntu@157.249.177.163
 
 ### Sensu monitoring (optional)
 
