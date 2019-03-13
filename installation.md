@@ -392,6 +392,9 @@ The **astro-api** system files are located at:
 
 Note that **astro-api** system files are here located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1`.
 
+### Adding response-time to apache2 access logs
+
+Edit `/etc/apache2/apache2.conf` and add `%D` in the "LogFormat" strings (usually the "combined" format).
 ### Servers
 
 Datarom-A:
