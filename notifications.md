@@ -1,4 +1,6 @@
 ### Notifications
+`2019.03.14` FTT: Bugfix: Fixed step reports do not exceed stop time. All servers have been updated.
+
 `2019.02.25` FTT: Additional moon phase information (115) has been added to eventid-110. All servers have been updated.
 
 `2019.01.21` FTT: All servers were offline for some 10 minutes at 03:30 UTC, for unknown reasons.
