@@ -31,8 +31,8 @@ Note that a convenient approach to the installation of astro-api is to use [Dock
     ### you need the following for the pre-relase:
     # sudo apt-get install -y libdatetime-perl
     # sudo apt-get install -y libxml-libxml-perl
-    sudo apt-get install libxml-libxslt-perl                      ## used by cgi-bin/short.pl
-    sudo apt-get install libdatetime-perl libapache2-request-perl ## also used by cgi-bin/short.pl
+    sudo apt-get install -y libxml-libxslt-perl                      ## used by cgi-bin/short.pl
+    sudo apt-get install -y libdatetime-perl libapache2-request-perl ## also used by cgi-bin/short.pl
 
 
 Install emacs (and get rid of the default electric-indentation-mode):
