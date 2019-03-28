@@ -7,6 +7,7 @@ The **astro-api** can basically be used in two ways, either by `cgi-bin/event.pl
 More information:
 * [astro-api **manual installation** documentation](installation)
 * [astro-api **Docker installation** documentation](docker)
+* [`cgi-bin/short.pl` documentation](short)
 * [`cgi-bin/event.pl` documentation](event)
 * [`cgi-bin/state.pl` documentation](state)
 * [notifications](notifications)
