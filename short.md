@@ -1,5 +1,7 @@
-USAGE
-Parameters
+`cgi-bin/short.pl` supports the legacy calls to `api.met.no/sunrise` and should be replaced by [`cgi-bin/event`](event).
+
+## USAGE `cgi-bin/short.pl`:
+### Parameters
 
 The following parameters are supported:
 
@@ -10,12 +12,14 @@ The following parameters are supported:
 * **offset** timezone offset, on the format +HH:MM or -HH:MM mandatory
 * **days** number of days forward to include (default 1, max 15)
 
-Example URLs
+### Example URLs
 
 [New York](http://astro.met.no/astro/cgi-bin/short.pl?lat=40.7127&lon=-74.0059&date=2019-03-28&offset=-05:00),
 [Blindern-Oslo without DST](http://astro.met.no/astro/cgi-bin/short.pl?lat=59.933333&lon=10.716667&date=2019-03-28&offset=+01:00),
 [polar midsummer in Novaya Zemlya](http://astro.met.no/astro/cgi-bin/short.pl?lat=74&lon=56&date=2018-06-24&offset=+03:00&days=3),
 [start of polar night in Hopen-Svalbard](http://astro.met.no/astro/cgi-bin/short.pl?lat=76.51&lon=25.01&date=2018-11-01&offset=+02:00).
+
+### Output format
 
 See also https://github.com/FrankThomasTveter/astro-api/wiki/event for more info on returned values
 Output format
