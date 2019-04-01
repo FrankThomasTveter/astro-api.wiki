@@ -1,4 +1,6 @@
 ### Notifications
+`2019.04.01` FTT: Servers are being overloaded, giving production anomalies. We are working hard to solve all issues.
+
 `2019.03.25` FTT: New script, short.pl, is being tested on all servers.
 
 `2019.03.14` FTT: Bugfix: Fixed step reports do not exceed stop time. All servers have been updated.
