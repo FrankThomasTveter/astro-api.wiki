@@ -316,6 +316,21 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     sudo service apache2 restart
 
+### Log rotate
+
+Changes to `/etc/logrotate.d/apache2`
+
+     daily => hourly
+     rotate 14 => rotate 2
+
+Run these commands:
+
+     sudo cp /etc/cron.daily/logrotate /etc/cron.hourly/
+     sudo systemctl restart cron
+
+Logrotate will now keep apache2 logs for a maximum of 2 hours.
+
+
 ### Local installation
 
 If you can not run root commands (sudo), and have to run the scripts offline from the command line, you must install **astro-api** locally. Your commands are then typically:
