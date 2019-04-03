@@ -1,4 +1,6 @@
 ### Notifications
+`2019.04.04` FTT: Servers were unable to process encoded URL requests with the new update, giving problems on api.met.no. All servers were rolled back to previous astro-api version, which causes warning overflow in the log files. We are working hard to correct the encoding problems so that the servers can be upgraded to the new version.
+
 `2019.04.01` FTT: Servers are being overloaded, giving production anomalies. We are working hard to solve all issues.
 
 `2019.03.25` FTT: New script, short.pl, is being tested on all servers.
