@@ -315,7 +315,9 @@ Note that you do NOT have to install **apache2**/**mod_perl** to run the server-
 
     sudo rm -rf /var/www/cgi-bin/astro; sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
 
-    sudo service apache2 restart
+    sudo apache2ctl graceful # do not loose requests in production
+
+    #  sudo service apache2 restart
 
 ### Log rotate
 
