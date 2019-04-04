@@ -160,6 +160,7 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
             <Directory \"\/var\/www\/cgi-bin\/astro\/\">
                AllowOverride None
                Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
+               PerlOptions +ParseHeaders
                Require all granted
             </Directory>
 
