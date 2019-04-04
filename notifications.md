@@ -1,4 +1,6 @@
 ### Notifications
+`2019.04.05` FTT: All servers have been upgraded and short.pl appears to run correctly.
+
 `2019.04.04` FTT: Servers were unable to process encoded URL requests with the new update, giving problems on api.met.no. All servers were rolled back to previous astro-api version, which causes warning overflow in the log files. We are working hard to correct the encoding problems so that the servers can be upgraded to the new version.
 
 `2019.04.01` FTT: Servers are being overloaded, giving production anomalies. We are working hard to solve all issues.
