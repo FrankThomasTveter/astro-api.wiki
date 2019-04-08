@@ -418,17 +418,17 @@ Note that **astro-api** system files are here located in the perl library search
 Edit `/etc/apache2/apache2.conf` and add `%D` in the "LogFormat" strings (usually the "combined" format).
 ### Servers
 
-Datarom-B:
-* astro-b1   http://157.249.177.132/astro   ssh ubuntu@157.249.177.132
-* astro-b2   http://157.249.177.133/astro   ssh ubuntu@157.249.177.133
-* astro-b3   http://157.249.177.134/astro   ssh ubuntu@157.249.177.134
-* astro-b4   http://157.249.170.94/astro    ssh ubuntu@157.249.170.94
-
 Datarom-A:
 * astro-a1   http://157.249.177.151/astro   ssh ubuntu@157.249.177.151
 * astro-a2   http://157.249.177.152/astro   ssh ubuntu@157.249.177.152
 * astro-a3   http://157.249.177.153/astro   ssh ubuntu@157.249.177.153
-* astro-a4   http://157.249.170.95/astro    ssh ubuntu@157.249.170.95
+* astro-a4   http://157.249.178.181/astro    ssh ubuntu@157.249.178.181
+
+Datarom-B:
+* astro-b1   http://157.249.177.132/astro   ssh ubuntu@157.249.177.132
+* astro-b2   http://157.249.177.133/astro   ssh ubuntu@157.249.177.133
+* astro-b3   http://157.249.177.134/astro   ssh ubuntu@157.249.177.134
+* astro-b4   http://157.249.178.182/astro    ssh ubuntu@157.249.178.182
 
 Demo (astro.met.no/astro):
 * astro-a  http://157.249.177.113/astro
