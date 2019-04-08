@@ -188,7 +188,7 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
     Ctrl + c
 
-Optional, for optimal performance install `mod_perl`
+### Optional, for optimal performance install `mod_perl`
 
     sudo apt-get -y install libapache2-mod-perl2
    
@@ -224,7 +224,10 @@ Optional, for optimal performance install `mod_perl`
     a2dismod mpm_event
     a2enmod mpm_prefork
 
-    # finally load mod_perl in apache2
+    # Finally load mod_perl in apache2...
+    # # a2enmod : =Apache2 ENable MODule
+    # sudo a2enmod perl apreq2 # <- this is the recommended way, but I have not tested it...
+    # This works, but is not recommended:
      cd /etc/apache2/mods-enabled
      ln -sf ../mods-available/perl.load .
      ln -sf ../mods-available/apreq2.load .
