@@ -219,9 +219,15 @@ Optional, for optimal performance install `mod_perl`
     EOF
 
     a2enconf mod_perl  
+
     # make mod_perl work for code that is not thread-safe (just in case)
     a2dismod mpm_event
     a2enmod mpm_prefork
+
+    # finally load mod_perl in apache2
+     cd /etc/apache2/mods-enabled
+     ln -sf ../mods-available/perl.load .
+     ln -sf ../mods-available/apreq2.load .
 
 Kill the `sudo su` shell:
 
