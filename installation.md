@@ -442,11 +442,25 @@ Datarom-B:
 * astro-b3   http://157.249.177.134/astro   ssh ubuntu@157.249.177.134
 * astro-b4   http://157.249.178.182/astro    ssh ubuntu@157.249.178.182
 
+### Manual test:
+
+Datarom-A:
+* astro-a1   http://157.249.177.151/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
+* astro-a2   http://157.249.177.152/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
+* astro-a3   http://157.249.177.153/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
+* astro-a4   http://157.249.178.181/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
+
+Datarom-B:
+* astro-b1   http://157.249.177.132/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
+* astro-b2   http://157.249.177.133/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
+* astro-b3   http://157.249.177.134/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
+* astro-b4   http://157.249.178.182/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
+
 Demo (astro.met.no/astro):
-* astro-a  http://157.249.177.113/astro
+* astro-a  http://157.249.177.113/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
 
 Test:
-* astroA   http://157.249.177.163/astro   ssh ubuntu@157.249.177.163
+* astroA   http://157.249.177.163/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
 
 ### Sensu monitoring (optional)
 
