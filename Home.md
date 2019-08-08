@@ -8,6 +8,7 @@ More information:
 * [astro-api **manual installation** documentation](installation)
 * [astro-api **Docker installation** documentation](docker)
 * [`cgi-bin/short.pl` documentation](short)
+* [`cgi-bin/small.pl` documentation](small)
 * [`cgi-bin/event.pl` documentation](event)
 * [`cgi-bin/state.pl` documentation](state)
 * [notifications](notifications)
