@@ -624,6 +624,8 @@ URL arguments:
 
 XML output:  
 * **repId**=600 : event found
+* **repId**=601 : Solar azimuth
+* **repId**=602 : Solar elevation of upper limb.
 
 ### 610 - DETECT LOCAL DIURNAL SUN SET
 
@@ -635,6 +637,8 @@ URL arguments:
 
 XML output:  
 * **repId**=610 : event found
+* **repId**=611 : Solar azimuth
+* **repId**=612 : Solar elevation of upper limb.
 
 ### 620 - DETECT LOCAL DIURNAL MAXIMUM SOLAR ELEVATION
 
@@ -646,6 +650,8 @@ URL arguments:
 
 XML output:  
 * **repId**=620 : **repVal** = \<maximum solar elevation (deg)\>
+* **repId**=621 : Solar azimuth
+* **repId**=622 : Solar elevation of upper limb.
 
 ### 630 - DETECT LOCAL DIURNAL MINIMUM SOLAR ELEVATION
 
@@ -657,6 +663,8 @@ URL arguments:
 
 XML output:  
 * **repId**=630 : **repVal** = \<minimum solar elevation (deg)\>
+* **repId**=631 : Solar azimuth
+* **repId**=632 : Solar elevation of upper limb.
 
 Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)
 ([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)).
