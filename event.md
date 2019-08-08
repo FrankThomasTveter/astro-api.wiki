@@ -33,7 +33,7 @@ A `cgi-bin/event.pl?` URL-request has the following parameters:
 * **eventStop**:    report all events until **eventStop** given as "YYYY-MM-DDTHH:MI:SSZ", must only be present if **eventSearch**=+2.
 * **eventId**:      requested event id (SEE TABLES BELOW)
 * **eventVal**\<N\>:  input data (SEE TABLES BELOW) array, where \<N\> is the array index. Too high array indexes are ignored.
-* **debug**:  report CPU-usage: `1` for active otherwise inactive.
+* **debug**:  report CPU-usage: `1`, no hints: '-1'.
 
 Several event-requests can be processed in the same URL by 
 assigning a sequence number immediately 
