@@ -145,24 +145,9 @@ XML output:
 * **repId**=120 : if (repVal \>= 1) "sun is above horison" (repVal \<=-1) "sun is below"
 * **repId**=121 : if (repVal \>= 1) "polar day" (repVal =0) "no polar effect" (repVal\<=-1) "polar night"
 
-### 125 - REPORT LOCAL VISIBLE SUN IN PERIOD
+Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;) 
+([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;)).
 
-URL arguments:
-* **eventid**=125;
-* **eventVal1**=\<geographic latitude of observer (deg)\>;
-* **eventVal2**=\<geographic longitude of observer (deg)\>;
-* **eventVal3**=\<height of observer above reference ellipsoide (km)\>
-
-XML output:  
-* **repId**=125 : **repVal** = \<hours visible sun in period\>
-* **repId**=126 : Sun rise.
-* **repId**=127 : Sun set.
-
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;event2Id=125;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;event2Id=125;) 
-([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;event2Id=125;)).
-
-***
- 
 ### 130 - REPORT LOCAL TC EF SUN POSITION AT TIME INCREMENT
 
 URL arguments:
@@ -182,6 +167,24 @@ Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10
 
 ***
 
+### 140 - REPORT LOCAL VISIBLE SUN IN PERIOD
+
+URL arguments:
+* **eventid**=140;
+* **eventVal1**=\<geographic latitude of observer (deg)\>;
+* **eventVal2**=\<geographic longitude of observer (deg)\>;
+* **eventVal3**=\<height of observer above reference ellipsoide (km)\>
+
+XML output:  
+* **repId**=140 : **repVal** = \<hours visible sun in period\>
+* **repId**=141 : Sun rise.
+* **repId**=145 : Sun set.
+
+Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;) 
+([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;)).
+
+***
+ 
 ### 150 - DETECT NORTHERN SOLSTICE
 
 URL arguments:
