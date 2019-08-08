@@ -1040,3 +1040,7 @@ Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eve
 ([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventVal5=3;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventId=1000;)).
 
 ***
+
+# `cgi-bin/event_json.pl` documentation
+
+This script works similar to `cgi-bin/event.pl`, except that the output is in the `json` format.
