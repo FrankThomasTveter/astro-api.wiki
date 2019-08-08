@@ -77,3 +77,7 @@ Oslo: [https://api.met.no/weatherapi/sunrise/2.0?lat=59.933333&lon=10.716667&dat
             </time>
          </location>
       </astrodata>
+
+# `cgi-bin/small_json.pl` documentation
+
+This script works similar to `cgi-bin/small.pl`, except that the output is in the `json` format.
