@@ -34,6 +34,8 @@ Note that a convenient approach to the installation of astro-api is to use [Dock
     sudo apt-get install -y libxml-libxslt-perl                      ## used by cgi-bin/short.pl
     sudo apt-get install -y libdatetime-perl libapache2-request-perl ## also used by cgi-bin/short.pl
 
+    sudo cpan XML::XML2JSON   ############### need to press [enter] here
+
 
 Install emacs (and get rid of the default electric-indentation-mode):
 
