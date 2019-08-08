@@ -83,6 +83,30 @@ with the resulting XML output:
 
 ***
 
+### 90 - REPORT LOCAL VISIBLE MOON IN PERIOD
+
+URL arguments: 
+* **eventid**=90;
+* **eventVal1**=<geographic latitude of observer (deg)>;
+* **eventVal2**=<geographic longitude of observer (deg)>;
+* **eventVal3**=<height of observer above reference ellipsoide (km)>
+
+XML output:
+* **repId**=80 : **repVal** = hours visible moon in period
+* **repId**=81 : Moon rise.
+* **repId**=84 : Lunar azimuth
+* **repId**=85 : Lunar elevation of upper limb
+* **repId**=86 : Lunar illumination
+* **repId**=87 : Moon set.
+* **repId**=90 : Lunar azimuth
+* **repId**=91 : Lunar elevation of upper limb
+* **repId**=92 : Lunar illumination
+
+Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;) 
+([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;)).
+ 
+***
+
 ### 100 - REPORT LOCAL INITIAL MOON STATE
 
 URL arguments:
@@ -98,22 +122,6 @@ XML report output:
 * **repId**=103 : **repVal** = shadow azimunth (deg, 0="sun up", 90="sun right", 180="sun down",270="sun left")
 * **repId**=104 : **repVal** = shadow elevation (deg, -90="100% shadow", 0="50% shadow", 90="0% shadow")
 
-### 105 - REPORT LOCAL VISIBLE MOON IN PERIOD
-
-URL arguments: 
-* **eventid**=105;
-* **eventVal1**=<geographic latitude of observer (deg)>;
-* **eventVal2**=<geographic longitude of observer (deg)>;
-* **eventVal3**=<height of observer above reference ellipsoide (km)>
-
-XML output:
-* **Id=105** : **repVal** = hours visible moon in period
-* **Id=106** : Moon rise.
-* **Id=107** : Moon set.
-
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;event2Id=105;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;event2Id=105;) 
-([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;event2Id=105;)).
- 
 ***
 
 ### 110 - REPORT LOCAL TC EF MOON POSITION AT TIME INCREMENT
