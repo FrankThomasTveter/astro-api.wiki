@@ -11,12 +11,15 @@ All times are in UTC. Geographic coordinates are given with east and north as po
 which is also commonly used in for instance star-catalogues.
 
 A `cgi-bin/state.pl?` URL-request has the following parameters:
-* **dtg**:  requested state time given as "YYYY-MM-DDTHH:MI:SSZ"
 * **lat**:  geographic latitude of observer (deg)
 * **lon**:  geographic longitude of observer (deg)
 * **hgt**:  height of observer above reference ellipsoide (km).
 
-Several **dtg** may be specified.
+* **dtg**:  requested state time given as "YYYY-MM-DDTHH:MI:SSZ"
+* **dur**:  duration in days (optional).
+* **stp**:  step size in days (optional).
+
+Several **dtg** may be specified. The user may also specify a **dur** and *stp** which is used in the combination of the first **dtg** to add a list of dates.
 
 This is an example of a cgi-bin/state.pl? request: [http://astro.met.no/astro/cgi-bin/state.pl/?lat=60.0;lon=0.0;hgt=0.0;dtg=2010-10-10T10:10:10Z;dtg=2011-11-11T11:11:11Z;](http://astro.met.no/astro/cgi-bin/state.pl/?lat=60.0;lon=0.0;hgt=0.0;dtg=2010-10-10T10:10:10Z;dtg=2011-11-11T11:11:11Z;) 
 ([test](http://157.249.177.163/astro/cgi-bin/state.pl/?lat=60.0;lon=0.0;hgt=0.0;dtg=2010-10-10T10:10:10Z;dtg=2011-11-11T11:11:11Z;)) with the resulting XML output:
@@ -107,3 +110,6 @@ The `<zenith/>` node indicates the zenith-direction relative to the reference el
 The `<state/>` node contains a list of `<body/>` nodes that specify the position and velocity of 
 the available celestial bodies in the solar system. The default origo is here the solar system barycentre.
 
+# `cgi-bin/state_json.pl` documentation
+
+This script works similar to `cgi-bin/state.pl`, except that the output is in the `json` format.
