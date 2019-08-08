@@ -14,10 +14,13 @@ The following parameters are supported:
 
 ### Example URLs
 
-[New York](http://astro.met.no/astro/cgi-bin/short.pl?lat=40.7127&lon=-74.0059&date=2019-03-28&offset=-05:00),
-[Blindern-Oslo without DST](http://astro.met.no/astro/cgi-bin/short.pl?lat=59.933333&lon=10.716667&date=2019-03-28&offset=+01:00),
+[New York](http://astro.met.no/astro/cgi-bin/short.pl?lat=40.7127&lon=-74.0059&date=2019-03-28&offset=-05:00) 
+([test](http://157.249.177.163/astro/cgi-bin/short.pl?lat=40.7127&lon=-74.0059&date=2019-03-28&offset=-05:00)),
+[Blindern-Oslo without DST](http://astro.met.no/astro/cgi-bin/short.pl?lat=59.933333&lon=10.716667&date=2019-03-28&offset=+01:00)
+([test](http://157.249.177.163/astro/cgi-bin/short.pl?lat=59.933333&lon=10.716667&date=2019-03-28&offset=+01:00)),
 [polar midsummer in Novaya Zemlya](http://astro.met.no/astro/cgi-bin/short.pl?lat=74&lon=56&date=2018-06-24&offset=+03:00&days=3),
-[start of polar night in Hopen-Svalbard](http://astro.met.no/astro/cgi-bin/short.pl?lat=76.51&lon=25.01&date=2018-11-01&offset=+02:00).
+[start of polar night in Hopen-Svalbard](http://astro.met.no/astro/cgi-bin/short.pl?lat=76.51&lon=25.01&date=2018-11-01&offset=+02:00)
+([test](http://157.249.177.163/astro/cgi-bin/short.pl?lat=76.51&lon=25.01&date=2018-11-01&offset=+02:00)).
 
 ### Output format
 
