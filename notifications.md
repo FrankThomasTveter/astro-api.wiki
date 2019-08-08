@@ -1,4 +1,6 @@
 ### Notifications
+`2019.08.08` FTT: New features are being developed on the test-server. Includes more attributes and json format. Documentation may not be consistent with servers.
+
 `2019.06.17` FTT: Production servers were resized from 2 to 4 VCPUs and rebooted. Demo server was not resized.
 
 `2019.04.05` FTT: All servers have been upgraded and short.pl appears to run correctly.
