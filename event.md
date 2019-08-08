@@ -681,6 +681,8 @@ URL arguments:
 
 XML output:  
 * **repId**=640 : event found
+* **repId**=641 : Solar azimuth
+* **repId**=642 : Solar elevation of upper limb.
 
 ### 650 - DETECT LOCAL DIURNAL CIVIL TWILIGHT STOP
 
@@ -692,6 +694,8 @@ URL arguments:
 
 XML output:  
 * **repId**=650 : event found
+* **repId**=651 : Solar azimuth
+* **repId**=652 : Solar elevation of upper limb.
 
 ### 660 - DETECT LOCAL DIURNAL NAUTICAL TWILIGHT START
 
@@ -703,6 +707,8 @@ URL arguments:
 
 XML output:  
 * **repId**=660 : event found
+* **repId**=661 : Solar azimuth
+* **repId**=662 : Solar elevation of upper limb.
 
 ### 670 - DETECT LOCAL DIURNAL NAUTICAL TWILIGHT STOP
 
@@ -714,6 +720,8 @@ URL arguments:
 
 XML output:  
 * **repId**=670 : event found
+* **repId**=671 : Solar azimuth
+* **repId**=672 : Solar elevation of upper limb.
 
 ### 680 - DETECT LOCAL DIURNAL ASTRONOMICAL TWILIGHT START
 
@@ -725,6 +733,8 @@ URL arguments:
 
 XML output:  
 * **repId**=680 : event found
+* **repId**=681 : Solar azimuth
+* **repId**=682 : Solar elevation of upper limb.
 
 ### 690 - DETECT LOCAL DIURNAL ASTRONOMICAL TWILIGHT STOP
 
@@ -736,6 +746,8 @@ URL arguments:
 
 XML output:  
 * **repId**=690 : event found
+* **repId**=691 : Solar azimuth
+* **repId**=692 : Solar elevation of upper limb.
 
 ### 700 - DETECT LOCAL DIURNAL NIGHT START
 
@@ -747,6 +759,8 @@ URL arguments:
 
 XML output:  
 * **repId**=700 : event found
+* **repId**=701 : Solar azimuth
+* **repId**=702 : Solar elevation of upper limb.
 
 ### 710 - DETECT LOCAL DIURNAL NIGHT STOP
 
@@ -758,6 +772,8 @@ URL arguments:
 
 XML output:  
 * **repId**=710 : event found
+* **repId**=711 : Solar azimuth
+* **repId**=712 : Solar elevation of upper limb.
 
 Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;)
 ([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;)).
@@ -816,6 +832,9 @@ URL arguments:
 
 XML output:  
 * **repId**=800 : event found
+* **repId**=803 : Lunar azimuth
+* **repId**=804 : Lunar elevation of upper limb
+* **repId**=805 : Lunar illumination
 
 ### 810 - DETECT LOCAL DIURNAL MOON SET
 
@@ -827,6 +846,9 @@ URL arguments:
 
 XML output:  
 * **repId**=810 : event found
+* **repId**=813 : Lunar azimuth
+* **repId**=814 : Lunar elevation of upper limb
+* **repId**=815 : Lunar illumination
 
 ### 820 - DETECT LOCAL DIURNAL MAXIMUM MOON ELEVATION
 
@@ -838,6 +860,9 @@ URL arguments:
 
 XML output:  
 * **repId**=820 : **repVal** = \<maximum moon elevation\>
+* **repId**=823 : Lunar azimuth
+* **repId**=824 : Lunar elevation of upper limb
+* **repId**=825 : Lunar illumination
 
 ### 830 - DETECT LOCAL DIURNAL MINIMUM MOON ELEVATION
 
@@ -849,6 +874,9 @@ URL arguments:
 
 XML output:  
 * **repId**=830 : **repVal** = \<minimum moon elevation\>
+* **repId**=833 : Lunar azimuth
+* **repId**=834 : Lunar elevation of upper limb
+* **repId**=835 : Lunar illumination
 
 ### 840 - DETECT LOCAL DIURNAL MOON AZIMUTH (0=NORTH, 90=EAST)
 
@@ -878,6 +906,8 @@ URL arguments:
 XML output:  
 * **repId**=900 : event found
 * **repId**=901 : previous sun rise
+* **repId**=902 : Solar azimuth
+* **repId**=903 : Solar elevation of upper limb.
 
 ### 910 - DETECT LOCAL POLAR SUN DAY STOP
 
@@ -890,6 +920,8 @@ URL arguments:
 XML output:  
 * **repId**=910 : event found
 * **repId**=911 : next sun set
+* **repId**=912 : Solar azimuth
+* **repId**=913 : Solar elevation of upper limb.
 
 ### 920 - DETECT LOCAL POLAR SUN NIGHT START
 
@@ -902,6 +934,9 @@ URL arguments:
 XML output:  
 * **repId**=920 : event found
 * **repId**=921 : previous sun set
+* **repId**=922 : Solar azimuth
+* **repId**=923 : Solar elevation of upper limb.
+
 
 ### 930 - DETECT LOCAL POLAR SUN NIGHT STOP
 
@@ -914,12 +949,13 @@ URL arguments:
 XML output:  
 * **repId**=930 : event found
 * **repId**=931 : next sun rise
+* **repId**=932 : Solar azimuth
+* **repId**=933 : Solar elevation of upper limb.
 
 Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;)
 ([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;)).
 
 ***
- 
 
 ### 940 - DETECT LOCAL POLAR LUNAR DAY START
 
