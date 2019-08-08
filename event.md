@@ -65,16 +65,21 @@ Each event contains reports with data attributes:
 
 This is an example of a `cgi-bin/event.pl?` request: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;) 
 ([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;))
-with the resulting XML output:  
+with the resulting XML output:
 
-    <astrodata xsi:schemaLocation="http://astro.met.no/astro event.xsd"><meta licenseurl="1"/>  
-      <Event Seq="1" Id="600" Start="2014-10-10T10:10:10Z" Search="1" Val1="60.0" Val2="0.0" Val3="0.0" reports="1" cost="9.8ms">  
-        <Report no="1" time="2014-10-11T06:29:11Z" repId="600" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE"/>  
-      </Event>  
-      <Event Seq="3" Id="610" Start="2014-10-10T10:10:10Z" Search="1" Val1="60.0" Val2="0.0" Val3="0.0" reports="1" cost="5.3ms">  
-        <Report no="1" time="2014-10-10T17:06:04Z" repId="610" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET"/>  
-      </Event>  
-    </astrodata>  
+    <?xml version="1.0" encoding="utf-8"?>
+      <astrodata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://astro.met.no" xsi:schemaLocation="http://astro.met.no/astro event.xsd"><meta licenseurl="1"/>
+       <Event Seq="1" Start="2014-10-10T10:10:10Z" Search="1" reports="3" Id="600" cost="4ms" Val1="60" Val2="0" Val3="0">
+        <Report no="1" time="2014-10-11T06:29:11Z" repId="600" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE"/>
+        <Report no="2" time="2014-10-11T06:29:11Z" repId="601" repVal="102.656930789" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE (Solar azimuth)"/>
+        <Report no="3" time="2014-10-11T06:29:11Z" repId="602" repVal="-0.566420847" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE (Solar limb elevation)"/>
+       </Event>
+       <Event Seq="3" Start="2014-10-10T10:10:10Z" Search="1" reports="3" Id="610" cost="0ms" Val1="60" Val2="0" Val3="0">
+        <Report no="1" time="2014-10-10T17:06:04Z" repId="610" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET"/>
+        <Report no="2" time="2014-10-10T17:06:04Z" repId="611" repVal="257.770941159" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET (Solar azimuth)"/>
+        <Report no="3" time="2014-10-10T17:06:04Z" repId="612" repVal="-0.56637746" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET (Solar limb elevation)"/>
+       </Event>
+      </astrodata>
 
 ***
 
@@ -178,7 +183,11 @@ URL arguments:
 XML output:  
 * **repId**=140 : **repVal** = \<hours visible sun in period\>
 * **repId**=141 : Sun rise.
+* **repId**=142 : Solar azimuth
+* **repId**=143 : Solar elevation of upper limb.
 * **repId**=145 : Sun set.
+* **repId**=146 : Solar azimuth
+* **repId**=147 : Solar elevation of upper limb.
 
 Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;) 
 ([test](http://157.249.177.163/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;)).
