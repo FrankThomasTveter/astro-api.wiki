@@ -83,10 +83,10 @@ with the resulting XML output:
 
 ***
 
-### 90 - REPORT LOCAL VISIBLE MOON IN PERIOD
+### 80 - REPORT LOCAL VISIBLE MOON IN PERIOD
 
 URL arguments: 
-* **eventid**=90;
+* **eventid**=80;
 * **eventVal1**=<geographic latitude of observer (deg)>;
 * **eventVal2**=<geographic longitude of observer (deg)>;
 * **eventVal3**=<height of observer above reference ellipsoide (km)>
