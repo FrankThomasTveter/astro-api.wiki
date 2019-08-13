@@ -134,7 +134,7 @@ XML report output:
 * **eventVal4**=\<time increment (days)\>
 
 XML output:
-* **repId**=110 : **repVal** = \<moon elevation (deg)\>
+* **repId**=110 : **repVal** = \<moon elevation of upper limb (deg)\>
 * **repId**=111 : **repVal** = \<moon azimuth (deg)\>
 * **repId**=112 : **repVal** = \<moon range (km)\>
 * **repId**=113 : **repVal** = shadow azimunth (deg, 0="sun up", 90="sun right", 180="sun down",270="sun left")
@@ -171,7 +171,7 @@ URL arguments:
 * **eventVal4**=\<time increment (days)\>
 
 XML output:  
-* **repId**=130 : **repVal** = \<sun elevation (deg)\>
+* **repId**=130 : **repVal** = \<sun elevation of upper limb(deg)\>
 * **repId**=131 : **repVal** = \<sun azimuth (deg)\>
 * **repId**=132 : **repVal** = \<sun range (km)\>
 
@@ -657,7 +657,7 @@ URL arguments:
 * **eventVal3**=\<height of observer above reference ellipsoide (km)\>
 
 XML output:  
-* **repId**=620 : **repVal** = \<maximum solar elevation (deg)\>
+* **repId**=620 : **repVal** = \<maximum solar elevation of upper limb (deg)\>
 * **repId**=621 : Solar azimuth
 * **repId**=622 : Solar elevation of upper limb.
 
@@ -670,7 +670,7 @@ URL arguments:
 * **eventVal3**=\<height of observer above reference ellipsoide (km)\>
 
 XML output:  
-* **repId**=630 : **repVal** = \<minimum solar elevation (deg)\>
+* **repId**=630 : **repVal** = \<minimum solar elevation of upper limb (deg)\>
 * **repId**=631 : Solar azimuth
 * **repId**=632 : Solar elevation of upper limb.
 
@@ -867,7 +867,7 @@ URL arguments:
 * **eventVal3**=\<height of observer above reference ellipsoide (km)\>
 
 XML output:  
-* **repId**=820 : **repVal** = \<maximum moon elevation\>
+* **repId**=820 : **repVal** = \<maximum moon elevation of upper limb\>
 * **repId**=823 : Lunar azimuth
 * **repId**=824 : Lunar elevation of upper limb
 * **repId**=825 : Lunar illumination
@@ -881,7 +881,7 @@ URL arguments:
 * **eventVal3**=\<height of observer above reference ellipsoide (km)\>
 
 XML output:  
-* **repId**=830 : **repVal** = \<minimum moon elevation\>
+* **repId**=830 : **repVal** = \<minimum moon elevation of upper limb\>
 * **repId**=833 : Lunar azimuth
 * **repId**=834 : Lunar elevation of upper limb
 * **repId**=835 : Lunar illumination
