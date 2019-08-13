@@ -119,8 +119,8 @@ XML report output:
 * **repId**=100 : **repVal** = \<Moon diurnal state\> (**repVal** >= 1: "moon is above horison", **repVal** <=-1: "moon is below");
 * **repId**=101 : **repVal** = \<Moon polar state\> (**repVal** >= 1: "lunar polar day", **repVal** ==0: "no lunar polar effect", **repVal** <=-1: "lunar polar night");
 * **repId**=102 : **repVal** = \<Moon phase\> (0<=**repVal**<25 = "waxing crescent", 25<=**repVal**<50="waxing gibbous",50<=**repVal**<75="waning gibbous",75<=**repVal**<100="waning crescent");
-* **repId**=103 : **repVal** = \<Shadow azimunth\> (deg, 0:"sun up", 90:"sun right", 180:"sun down",270:"sun left");
-* **repId**=104 : **repVal** = \<Shadow elevation\> (deg, -90:"100% shadow", 0:"50% shadow", 90:"0% shadow");
+* **repId**=103 : **repVal** = \<Shadow clock angle\> (deg, 0:"sun up", 90:"sun right", 180:"sun down",270:"sun left");
+* **repId**=104 : **repVal** = \<Shadow incidence angle\> (deg, -90:"100% shadow", 0:"50% shadow", 90:"0% shadow");
 
 ***
 
@@ -137,8 +137,8 @@ XML output:
 * **repId**=110 : **repVal** = \<Moon elevation of upper limb (deg)\>;
 * **repId**=111 : **repVal** = \<Moon azimuth (deg)\>;
 * **repId**=112 : **repVal** = \<Moon range (km)\>;
-* **repId**=113 : **repVal** = \<Shadow azimunth\> (deg, 0:"sun up", 90:"sun right", 180:"sun down",270:"sun left");
-* **repId**=114 : **repVal** = \<Shadow elevation\> (deg, -90:"100% shadow", 0:"50% shadow", 90:"0% shadow");
+* **repId**=113 : **repVal** = \<Shadow clock angle\> (deg, 0:"sun up", 90:"sun right", 180:"sun down",270:"sun left");
+* **repId**=114 : **repVal** = \<Shadow incidence angle\> (deg, -90:"100% shadow", 0:"50% shadow", 90:"0% shadow");
 * **repId**=115 : **repVal** = \<Moon phase\> (0<=**repVal**<25 = "waxing crescent", 25<=**repVal**<50="waxing gibbous",50<=**repVal**<75="waning gibbous",75<=**repVal**<100="waning crescent");
 
 Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;)
