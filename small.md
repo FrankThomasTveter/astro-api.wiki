@@ -41,8 +41,12 @@ The data are sorted per location and time. For each date, 0..n of the following 
     25..50: "waxing gibbous"
     50..75: "waning gibbous"
     75..100: "waning crescent"
+* **moonshadow** (time,iangle,cangle)
 
-* **moonshadow** (time, elevation, azimuth)
+    iangle (incidence angle): -90="100% shadow", 0="50% shadow", 90="0% shadow"
+
+    cangle (clock angle): 0="sun up", 90="sun right", 180="sun down",270="sun left"
+
 * **moonposition** (time, elevation, azimuth, range)
 * **moonrise** (time, azimuth, illumination)
 * **moonset** (time, azimuth, illumination)
@@ -57,26 +61,29 @@ Example
 
 Oslo: [https://api.met.no/weatherapi/sunrise/2.0?lat=59.933333&lon=10.716667&date=2018-05-11&offset=+01:00](https://api.met.no/weatherapi/sunrise/2.0?lat=59.933333&lon=10.716667&date=2018-05-11&offset=+01:00) ([test](http://157.249.177.163/astro/cgi-bin/small.pl?lat=59.933333&lon=10.716667&date=2018-05-11&offset=+01:00)).
 
-      <astrodata xsi:noNamespaceSchemaLocation="http://schema.api.met.no/schemas/astrodata-2.0.xsd">
-         <meta licenseurl="https://api.met.no/license_data.html"/>
+      <astrodata>
+         <meta licenseurl="https://api.met.no/license_data.html" />
          <location latitude="59.933333" longitude="10.716667" height="0">
             <time date="2018-05-11">
-               <moonphase time="2018-05-11T00:00:00+01:00" value="83.993"/>
-               <moonshadow time="2018-05-11T00:00:00+01:00" elevation="-32.253" azimuth="271.265"/>
-               <moonposition time="2018-05-11T00:00:00+01:00" elevation="-25.267" azimuth="56.467" range="392860.1" phase="84.0"/>
-               <solarmidnight time="2018-05-11T00:13:10+01:00" elevation="-12.268" azimuth="359.918" visible="false"/>
-               <moonrise time="2018-05-11T03:26:15+01:00" azimuth="101.139" illumination="22.1"/>
-               <sunrise time="2018-05-11T03:50:00+01:00" azimuth="50.479"/>
-               <high_moon time="2018-05-11T09:02:58+01:00" elevation="24.775" azimuth="181.448" illumination="20.4" visible="true"/>
-               <solarnoon time="2018-05-11T12:13:43+01:00" elevation="47.993" azimuth="180.081" visible="true"/><moonset time="2018-05-11T14:43:59+01:00" azimuth="263.051" illumination="18.8"/>
-               <sunset time="2018-05-11T20:38:41+01:00" azimuth="309.961"/>
-               <low_moon time="2018-05-11T21:15:28+01:00" elevation="-32.989" azimuth="358.503" illumination="16.3" visible="false"/>
+               <moonphase time="2018-05-11T00:00:00+01:00" value="83.993" />
+               <moonshadow time="2018-05-11T00:00:00+01:00" iangle="-32.253" cangle="271.265" />
+               <moonposition time="2018-05-11T00:00:00+01:00" elevation="-25.013" azimuth="56.467" range="392860.1" phase="84.0" />
+               <solarmidnight time="2018-05-11T00:13:10+01:00" elevation="-12.009" azimuth="359.918" visible="false" />
+               <moonrise time="2018-05-11T03:26:15+01:00" azimuth="101.139" illumination="22.0" />
+               <sunrise time="2018-05-11T03:50:00+01:00" azimuth="50.479" />
+               <high_moon time="2018-05-11T09:02:59+01:00" elevation="25.034" azimuth="181.449" illumination="20.4" visible="true" />
+               <solarnoon time="2018-05-11T12:13:43+01:00" elevation="48.252" azimuth="180.081" visible="true" />
+               <moonset time="2018-05-11T14:43:59+01:00" azimuth="263.051" illumination="18.7" />
+               <sunset time="2018-05-11T20:38:41+01:00" azimuth="309.961" />
+               <low_moon time="2018-05-11T21:15:28+01:00" elevation="-32.732" azimuth="358.502" illumination="16.3" visible="false" />
             </time>
             <time date="2018-05-12">
-               <moonposition time="2018-05-12T00:00:00+01:00" elevation="-25.431" azimuth="43.264" range="387470.3" phase="87.3"/>
+               <moonposition time="2018-05-12T00:00:00+01:00" elevation="-25.174" azimuth="43.264" range="387470.3" phase="87.3" />
             </time>
          </location>
       </astrodata>
+      
+
 
 # `cgi-bin/small_json.pl` documentation
 
