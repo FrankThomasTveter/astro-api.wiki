@@ -57,6 +57,8 @@ The data are sorted per location and time. For each date, 0..n of the following 
 * **polarnightend** (time)
 * **polarnightstart** (time)
 
+Note that elevations are of the "upper-limb" of the mentioned celestial bodies, and not the body center. You may check if the body is visible above the horizon by checking if the upper-limb elevation is greater than the refraction (36"), i.e. `upper-limb-elevation > -0.5666` implies that the body is visible above horizon.
+
 Example
 
 Oslo: [https://api.met.no/weatherapi/sunrise/2.0?lat=59.933333&lon=10.716667&date=2018-05-11&offset=+01:00](https://api.met.no/weatherapi/sunrise/2.0?lat=59.933333&lon=10.716667&date=2018-05-11&offset=+01:00) ([test](http://157.249.177.163/astro/cgi-bin/small.pl?lat=59.933333&lon=10.716667&date=2018-05-11&offset=+01:00)).
