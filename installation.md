@@ -572,7 +572,7 @@ Add cpu-load and web-server check on your `astro-api` server:
 
       /etc/init.d/sensu-client restart
 
-### Logrotate
+### Logrotate (delete old logs)
 
       apt-get install logrotate
 
