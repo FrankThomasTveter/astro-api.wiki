@@ -599,7 +599,7 @@ Add cpu-load and web-server check on your `astro-api` server:
       }
       EOF
 
-      /usr/sbin/logrotate -d /usr/local/etc/logrotate.d/apache # check
+      /usr/sbin/logrotate -d /etc/logrotate.d/apache # check
 
-      /usr/sbin/logrotate -f /usr/local/etc/logrotate.d/apache # run
+      /usr/sbin/logrotate -f /etc/logrotate.d/apache # run
 
