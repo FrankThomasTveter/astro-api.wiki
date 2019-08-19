@@ -603,3 +603,14 @@ Add cpu-load and web-server check on your `astro-api` server:
 
       /usr/sbin/logrotate -f /etc/logrotate.d/apache # run
 
+### LogFormat (log access times)
+
+      cd /etc/apache2/conf-enabled/
+      ln -s /etc/apache2/conf-available/other-vhosts-access-log.conf .
+
+      cat /etc/apache2/apache2.conf
+      LogFormat "%v:%p %h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\"" vhost_combined
+      LogFormat "%h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\" %D" combined
+      LogFormat "%h %l %u %t \"%r\" %>s %O" common
+      LogFormat "%{Referer}i -> %U" referer
+      LogFormat "%{User-agent}i" agent
