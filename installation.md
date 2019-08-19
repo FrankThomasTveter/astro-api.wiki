@@ -571,3 +571,35 @@ Add cpu-load and web-server check on your `astro-api` server:
       EOF
 
       /etc/init.d/sensu-client restart
+
+### Logrotate
+
+      apt-get install logrotate
+
+      cat << EOF > /etc/logrotate.d/apache2
+      /var/log/apache2/*.log {
+        hourly
+        missingok
+        rotate 2
+        compress
+        delaycompress
+        notifempty
+        create 640 root adm
+        sharedscripts
+        postrotate
+                if /etc/init.d/apache2 status > /dev/null ; then \
+                    /etc/init.d/apache2 reload > /dev/null; \
+                fi;
+        endscript
+        prerotate
+                if [ -d /etc/logrotate.d/httpd-prerotate ]; then \
+                        run-parts /etc/logrotate.d/httpd-prerotate; \
+                fi; \
+        endscript
+      }
+      EOF
+
+      /usr/sbin/logrotate -d /usr/local/etc/logrotate.d/apache # check
+
+      /usr/sbin/logrotate -f /usr/local/etc/logrotate.d/apache # run
+
