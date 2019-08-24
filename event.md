@@ -631,7 +631,7 @@ URL arguments:
 * **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
 
 XML output:  
-* **repId**=600 : **repVal** = \<Solar elevation of upper limb\>;
+* **repId**=600 : Event found;
 * **repId**=601 : **repVal** = \<Solar azimuth\>;
 * **repId**=602 : **repVal** = \<Solar elevation\>;
 
@@ -644,7 +644,7 @@ URL arguments:
 * **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
 
 XML output:  
-* **repId**=610 : **repVal** = \<Solar elevation of upper limb\>;
+* **repId**=610 : Event found;
 * **repId**=611 : **repVal** = \<Solar azimuth\>;
 * **repId**=612 : **repVal** = \<Solar elevation\>;
 
