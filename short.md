@@ -1,4 +1,4 @@
-`cgi-bin/short.pl` supports the legacy calls to `api.met.no/sunrise` and should be replaced by [`cgi-bin/event`](event).
+`cgi-bin/short.pl` supports the legacy calls to `api.met.no/sunrise`.
 
 ## USAGE `cgi-bin/short.pl`:
 ### Parameters
