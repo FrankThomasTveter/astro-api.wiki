@@ -1,4 +1,7 @@
 ### Notifications
+
+`2019.08.28` FTT: The new version of event.pl will add some new reports for some of the events. The new reports will use new report Id's (**repId**). Please make sure that your software checks **repId**, even if there is currently only one type of reports for that event.
+
 `2019.08.08` FTT: New features are being developed on the test-server. Includes more attributes and json format. Documentation may not be consistent with servers.
 
 `2019.06.17` FTT: Production servers were resized from 2 to 4 VCPUs and rebooted. Demo server was not resized.
