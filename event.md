@@ -61,8 +61,11 @@ Each event contains reports with data attributes:
 * **repVal** : report value;
 * **hint** : a redundant description of the report;
 
-Note that new reports, with new **repId** may be added to an event without further notice. It is therefore recommended that you check the **repId** before you use the data in the report, even if there currently is only one **repId** present for that event.
+***
 
+_Note_ that a new type of report, with a different **repId**, may be added to an event without further notice. It is therefore recommended that you always check the **repId** to make sure it is the type you need, even if there currently is only one type of report present for that event.
+
+***
 
 ### `cgi-bin/event.pl` example
 
