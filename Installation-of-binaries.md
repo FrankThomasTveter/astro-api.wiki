@@ -20,6 +20,6 @@ Here are the instructions to install the `astro-api` stand-alone binaries on Ubu
       make bin
       emacs astro.in  # set your astro-api parameters here
 
-### Running the `astro-api` binary
+### Running the `astro-api` main binary
 
       ./run
