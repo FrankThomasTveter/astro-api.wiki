@@ -9,7 +9,7 @@ Here are the instructions to install the `astro-api` stand-alone binaries on Ubu
       sudo apt-get -y install gfortran
       sudo apt-get install -y emacs
 
-### Installation of `astro-api`
+### Installation of `astro-api` binaries
 
       mkdir test; cd test
 
@@ -18,8 +18,8 @@ Here are the instructions to install the `astro-api` stand-alone binaries on Ubu
       make
       cd astro
       make bin
-      emacs astro.in  # set your astro-api parameters here
 
 ### Running the `astro-api` main binary
 
+      emacs astro.in  # set your astro-api parameters here
       ./run
