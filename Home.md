@@ -1,6 +1,6 @@
 # **astro-api** standalone webservice for **yr.no**
 
-The astro-api repository contains the software that makes the astronomical calculations for `yr.no` on demand, serving some 50,000 new requests per hour. The astro-api software uses the unbeatable JPL ephemeride tables and the top notch SOFA astronomical library, along with state of the art algorithms for quick and precise searches, all to provide you with high quality astronomical data in a split second. Typical astronomical data is the sun/moon rise/set, twilight, polar day/night, moon phase, eclipse, solstice times. 
+The astro-api repository contains the software that makes the astronomical calculations for `yr.no`, serving some 50,000 new requests per hour. The astro-api software uses the unbeatable JPL ephemeride tables and the top notch SOFA astronomical library, along with state of the art algorithms for quick and precise searches, all to provide you with high quality astronomical data _on demand_. Typical astronomical data is the sun/moon rise/set, twilight, polar day/night, moon phase, eclipse, solstice times. 
 
 The astro-api repository contains all code and setup instructions for installing and running the **astro-api** on an Apache2 webserver on Ubuntu Xenial. The repository also contains a wep-page demonstration which is available online at [http://astro.met.no/astro](http://astro.met.no/astro).
 
