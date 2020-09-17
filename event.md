@@ -66,6 +66,10 @@ _Note_ that a new type of report, with a new **repId**, may be added to an event
 
 ***
 
+### astro-api versions at the demo-, test- and production- servers
+
+The astro demo server (`astro.met.no`) runs the latest stable version of astro-api. The latest stable version of astro-api is also deployed to the production servers in coordination with the yr-production team. The astro test server (`astro-test.met.no`) runs the version of astro-api that is being developed. The test-server may be corrupt or offline in periods.
+
 ### `cgi-bin/event.pl` example
 
 This is an example of a `cgi-bin/event.pl?` request: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;) 
