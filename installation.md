@@ -4,7 +4,7 @@
 [Servers](#servers)  
 [Sensu monitoring](https://sensu.int.met.no/#/clients?dc=suv)  
 
-This document contains the relevant console commands for the manual installation of 'astro-api' on an ubuntu-server.
+This document contains the relevant console commands for the manual installation of 'astro-api' (using an apache web-server) on an ubuntu-server.
 
 Note that a convenient approach to the installation of astro-api is to use [Docker](https://en.wikipedia.org/wiki/Docker_(software)), preferably through a deployment platform like [Captainduckduck](http://www.Captainduckduck.com). For more details see [astro-api Docker installation documentation](docker).
 
