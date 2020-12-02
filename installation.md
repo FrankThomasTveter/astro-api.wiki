@@ -2,7 +2,7 @@
 
 [Re-install astro-api](#re-install-astro-api)  
 [Servers](#servers)  
-[Sensu monitoring](https://sensu.int.met.no/#/clients?dc=suv)  
+[monitoring](https://prometheus-sd-b.met.no/d/unv1PZZMz/node-exporter-full?orgId=1&from=now-3h&to=now&var-job=suv&var-name=astro-test&var-node=157.249.177.134&var-port=9100&var-DS_PROMETHEUS=Prometheus)  
 
 This document contains the relevant console commands for the manual installation of 'astro-api' on an Apache2 webserver on Ubuntu Xenial.
 
@@ -464,7 +464,87 @@ Demo (astro.met.no/astro):
 Test:
 * astroA   http://157.249.177.163/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
 
-### Sensu monitoring (optional)
+## Monitoring
+
+### Prometheus
+The following receipt is used to install the latest node_exporter on each astro-api node.
+Make sure you are using `bash` shell.
+      #!/bin/bash -xe
+
+Create the working directory.
+
+      mkdir node_exporter
+      cd node_exporter
+
+Start super-user shell.
+
+      sudo su
+
+Remove old version of `node_exporter` (optional).
+
+      apt-get remove  -y prometheus-node-exporter;
+
+Create service user.
+
+      #Create User
+      adduser --no-create-home --disabled-login --shell /bin/false --gecos "Node Exporter User" node_exporter
+
+Download the latest `node_exporter` and install it.
+
+      node_exporter_version=1.0.1
+
+      # Download Binary
+      wget https://github.com/prometheus/node_exporter/releases/download/v$node_exporter_version/node_exporter-$node_exporter_version.linux-amd64.tar.gz
+
+      # Untar 
+      tar xvzf node_exporter-$node_exporter_version.linux-amd64.tar.gz
+
+      # Copy Exporter
+      cp node_exporter-$node_exporter_version.linux-amd64/node_exporter /usr/local/bin/
+
+      # Assign Ownership Again
+      chown node_exporter:node_exporter /usr/local/bin/node_exporter
+
+Create service
+
+      # Creating Service File
+      cat <<- EOF > /etc/systemd/system/node_exporter.service    
+      [Unit]
+      Description=Node Exporter
+      Wants=network-online.target
+      After=network-online.target
+      [Service]
+      User=node_exporter
+      Group=node_exporter
+      Type=simple
+      ExecStart=/usr/local/bin/node_exporter
+      [Install]
+      WantedBy=multi-user.target
+      EOF
+
+      # Reload and Start
+      export LC_ALL=en_US.UTF-8; 
+      export LANG=en_US.UTF-8; 
+      systemctl daemon-reload; 
+      systemctl enable node_exporter
+      systemctl start node_exporter
+      systemctl status node_exporter
+
+Kill the `sudo su` shell:
+
+    Ctrl + d
+
+Check if installation works:
+
+      curl localhost:9100/metrics
+      sudo service node_exporter status
+
+Stop and start service.
+
+      sudo service node_exporter stop
+      sudo service node_exporter start
+
+### Sensu monitoring (obsolete)
 
 `sensu` may be used to monitor the CPU-load on your `astro-api` server.
 
@@ -583,6 +663,7 @@ Add cpu-load and web-server check on your `astro-api` server:
       sudo service sensu-client start
       sudo service sensu-client stop
 
+## Maintenance
 ### Logrotate (delete old logs)
 
       apt-get install logrotate
