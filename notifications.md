@@ -1,4 +1,6 @@
 ### Notifications
+`2021.03.04` FTT: Preparations to migrate servers to Ostack platform will start next week. No changes to operational servers at this time. This is just a warning of major changes (new IP, upgrade to latest astro-api) coming within a few weeks.
+
 `2019.10.22` FTT: B-nodes were offline for 5 hours today due to maintenance on the cooling system. 
 
 `2019.08.28` FTT: The new version of event.pl will add some new reports for some of the events. The new reports will use new report Id's (**repId**). Please make sure that your software checks **repId**, even if there is currently only one type of reports for that event.
