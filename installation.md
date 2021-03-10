@@ -16,23 +16,13 @@ Note that a convenient approach to the installation of astro-api is to use [Dock
 
     sudo apt -y update
 
-    sudo apt-get -y install git
-
-    sudo apt -y install tcsh
-
-    sudo apt -y install make
-
-    sudo apt-get -y install gfortran
-
-    sudo apt install -y devscripts
- 
-    sudo apt install -y gparted
+    sudo apt-get -y install git tcsh make gfortran devscripts gparted
 
     ### you need the following for the pre-relase:
-    # sudo apt-get install -y libdatetime-perl
-    # sudo apt-get install -y libxml-libxml-perl
-    sudo apt-get install -y libxml-libxslt-perl                      ## used by cgi-bin/short.pl
-    sudo apt-get install -y libdatetime-perl libapache2-request-perl ## also used by cgi-bin/short.pl
+    # sudo apt-get install -y libdatetime-perl libxml-libxml-perl
+
+    ## used by cgi-bin/short.pl
+    sudo apt-get install -y libxml-libxslt-perl  libdatetime-perl libapache2-request-perl
 
     sudo cpan XML::XML2JSON   ############### need to press [enter] here
 
@@ -432,19 +422,35 @@ Note that **astro-api** system files are here located in the perl library search
 
 ### Servers
 
+* astro-test  http://157.249.72.176/astro   ssh ubuntu@157.249.72.176
+* astro-demo  http://157.249.76.102/astro   ssh ubuntu@157.249.76.102
+
+* astro-b4    http://157.249.75.186/astro   ssh ubuntu@157.249.75.186
+* astro-b3    http://157.249.72.65/astro    ssh ubuntu@157.249.72.65
+* astro-b2    http://157.249.76.5/astro     ssh ubuntu@157.249.76.5
+* astro-b1    http://157.249.75.90/astro    ssh ubuntu@157.249.75.90
+
+* astro-a4    http://157.249.76.105/astro   ssh ubuntu@157.249.76.105
+* astro-a3    http://157.249.75.223/astro   ssh ubuntu@157.249.75.223
+* astro-a2    http://157.249.72.241/astro   ssh ubuntu@157.249.72.241
+* astro-a1    http://157.249.73.201/astro   ssh ubuntu@157.249.73.201
+
+
+### Old servers
+
 Datarom-A:
 * astro-a1   http://157.249.177.151/astro   ssh ubuntu@157.249.177.151
 * astro-a2   http://157.249.177.152/astro   ssh ubuntu@157.249.177.152
 * astro-a3   http://157.249.177.153/astro   ssh ubuntu@157.249.177.153
-* astro-a4   http://157.249.178.181/astro    ssh ubuntu@157.249.178.181
+* astro-a4   http://157.249.178.181/astro   ssh ubuntu@157.249.178.181
 
 Datarom-B:
 * astro-b1   http://157.249.177.132/astro   ssh ubuntu@157.249.177.132
 * astro-b2   http://157.249.177.133/astro   ssh ubuntu@157.249.177.133
 * astro-b3   http://157.249.177.134/astro   ssh ubuntu@157.249.177.134
-* astro-b4   http://157.249.178.182/astro    ssh ubuntu@157.249.178.182
+* astro-b4   http://157.249.178.182/astro   ssh ubuntu@157.249.178.182
 
-### Manual test:
+### Old test:
 
 Datarom-A:
 * astro-a1   http://157.249.177.151/astro/cgi-bin/short.pl?lat=0.0&lon=0.0&date=2020-01-01&offset=+00:00
