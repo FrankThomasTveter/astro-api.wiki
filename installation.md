@@ -40,7 +40,7 @@ Note that a convenient approach to the installation of astro-api is to use [Dock
     # sudo apt-get install -y libdatetime-perl libxml-libxml-perl
 
     ## used by cgi-bin/short.pl
-    sudo apt-get install -y libxml-libxslt-perl  libdatetime-perl libapache2-request-perl
+    sudo apt-get install -y libxml-libxslt-perl  libdatetime-perl libapache2-request-perl libapreq2-dev
 
     sudo cpan XML::XML2JSON   ############### need to press [enter] here
 
