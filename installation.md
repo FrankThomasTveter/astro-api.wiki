@@ -440,19 +440,18 @@ Note that **astro-api** system files are here located in the perl library search
 
 ### Servers
 
-* astro-test  http://157.249.72.176/astro   ssh ubuntu@157.249.72.176
-* astro-demo  http://157.249.76.102/astro   ssh ubuntu@157.249.76.102
+* astro-test  http://157.249.72.176/astro   ssh ubuntu@157.249.72.176 [client](http://157.249.72.176/astro) [event](http://157.249.72.176/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.72.176/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
+* astro-demo  http://157.249.76.102/astro   ssh ubuntu@157.249.76.102 [client](http://157.249.76.102/astro) [event](http://157.249.76.102/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.76.102/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
 
-* astro-b4    http://157.249.75.186/astro   ssh ubuntu@157.249.75.186
-* astro-b3    http://157.249.72.65/astro    ssh ubuntu@157.249.72.65
-* astro-b2    http://157.249.76.5/astro     ssh ubuntu@157.249.76.5
-* astro-b1    http://157.249.75.90/astro    ssh ubuntu@157.249.75.90
+* astro-b4    http://157.249.75.186/astro   ssh ubuntu@157.249.75.186 [client](http://157.249.75.186/astro) [event](http://157.249.75.186/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.75.186/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
+* astro-b3    http://157.249.72.65/astro    ssh ubuntu@157.249.72.65 [client](http://157.249.72.65/astro) [event](http://157.249.72.65/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.72.65/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
+* astro-b2    http://157.249.76.5/astro     ssh ubuntu@157.249.76.5 [client](http://157.249.76.5/astro) [event](http://157.249.76.5/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.76.5/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
+* astro-b1    http://157.249.75.90/astro    ssh ubuntu@157.249.75.90 [client](http://157.249.75.90/astro) [event](http://157.249.75.90/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.75.90/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
 
-* astro-a4    http://157.249.76.105/astro   ssh ubuntu@157.249.76.105
-* astro-a3    http://157.249.75.223/astro   ssh ubuntu@157.249.75.223
-* astro-a2    http://157.249.72.241/astro   ssh ubuntu@157.249.72.241
-* astro-a1    http://157.249.73.201/astro   ssh ubuntu@157.249.73.201
-
+* astro-a4    http://157.249.76.105/astro   ssh ubuntu@157.249.76.105 [client](http://157.249.76.105/astro) [event](http://157.249.76.105/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.76.105/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
+* astro-a3    http://157.249.75.223/astro   ssh ubuntu@157.249.75.223 [client](http://157.249.75.223/astro) [event](http://157.249.75.223/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.75.223/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
+* astro-a2    http://157.249.72.241/astro   ssh ubuntu@157.249.72.241 [client](http://157.249.72.241/astro) [event](http://157.249.72.241/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.72.241/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
+* astro-a1    http://157.249.73.201/astro   ssh ubuntu@157.249.73.201 [client](http://157.249.73.201/astro) [event](http://157.249.73.201/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.73.201/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
 
 ### Old servers
 
