@@ -251,6 +251,8 @@ Move the html and cgi-bin code to their dedicated apache2 directories (only do t
     sudo mv /astro/astro-api/html/astro     /var/www/html  
     sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
 
+    chmod a+x /var/www/cgi-bin/astro/short.pl  # temporary bugfix...
+
 (Re)start apache2 webserver
 
     sudo service apache2 restart
