@@ -532,28 +532,28 @@ Download the latest `node_exporter` and install it.
 
 Create service
 
-      # Creating Service File
-      cat <<- EOF > /etc/systemd/system/node_exporter.service    
-      [Unit]
+    # Creating Service File
+    cat <<- EOF > /etc/systemd/system/node_exporter.service    
+    [Unit]
       Description=Node Exporter
       Wants=network-online.target
       After=network-online.target
-      [Service]
+    [Service]
       User=node_exporter
       Group=node_exporter
       Type=simple
       ExecStart=/usr/local/bin/node_exporter
-      [Install]
+    [Install]
       WantedBy=multi-user.target
-      EOF
+    EOF
 
-      # Reload and Start
-      export LC_ALL=en_US.UTF-8; 
-      export LANG=en_US.UTF-8; 
-      systemctl daemon-reload; 
-      systemctl enable node_exporter
-      systemctl start node_exporter
-      systemctl status node_exporter
+    # Reload and Start
+    export LC_ALL=en_US.UTF-8; 
+    export LANG=en_US.UTF-8; 
+    systemctl daemon-reload; 
+    systemctl enable node_exporter
+    systemctl start node_exporter
+    systemctl status node_exporter
 
 Kill the `sudo su` shell:
 
