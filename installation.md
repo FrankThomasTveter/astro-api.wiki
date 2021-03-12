@@ -498,8 +498,8 @@ Make sure you are using `bash` shell.
 
 Create the working directory.
 
-      mkdir node_exporter
-      cd node_exporter
+      mkdir ~/node_exporter
+      cd ~/node_exporter
 
 Start super-user shell.
 
