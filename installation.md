@@ -442,7 +442,7 @@ Note that **astro-api** system files are here located in the perl library search
 
 ### Servers
 
-* astro-test  http://157.249.72.176/astro   ssh ubuntu@157.249.72.176 [client](http://157.249.72.176/astro) [event](http://157.249.72.176/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.72.176/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
+* astro-test  http://157.249.72.176/astro   ssh ubuntu@157.249.72.176 [client](http://157.249.72.176/astro) [event](http://157.249.72.176/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.72.176/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00) [promotheus](http://157.249.72.176:9100/metrics)
 * astro-demo  http://157.249.76.102/astro   ssh ubuntu@157.249.76.102 [client](http://157.249.76.102/astro) [event](http://157.249.76.102/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.76.102/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
 
 * astro-b4    http://157.249.75.186/astro   ssh ubuntu@157.249.75.186 [client](http://157.249.75.186/astro) [event](http://157.249.75.186/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.75.186/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00)
