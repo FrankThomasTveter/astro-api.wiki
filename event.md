@@ -202,6 +202,7 @@ XML output:
     > **repVal** \>= 1: "polar day";<br />
     > **repVal** ==0: "no polar effect";<br />
     > **repVal** \<=-1: "polar night";
+* **repId**=122 : **repVal** = \<Sun elevation of upper limb (deg)\>;
 
 Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;) 
 ([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;)).
