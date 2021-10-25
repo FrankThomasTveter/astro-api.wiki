@@ -72,23 +72,25 @@ The astro demo server (`astro.met.no`) runs the latest stable version of astro-a
 
 ### `cgi-bin/event.pl` example
 
-This is an example of a `cgi-bin/event.pl?` request: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;))
+This is an example of a `cgi-bin/event.pl?` request: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=600;event3Id=610;))
 with the resulting XML output:
 
+
     <?xml version="1.0" encoding="utf-8"?>
-      <astrodata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://astro.met.no" xsi:schemaLocation="http://astro.met.no/astro event.xsd"><meta licenseurl="1"/>
-       <Event Seq="1" Start="2014-10-10T10:10:10Z" Search="1" reports="3" Id="600" cost="4ms" Val1="60" Val2="0" Val3="0">
-        <Report no="1" time="2014-10-11T06:29:11Z" repId="600" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE"/>
-        <Report no="2" time="2014-10-11T06:29:11Z" repId="601" repVal="102.656930789" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE (Solar azimuth)"/>
-        <Report no="3" time="2014-10-11T06:29:11Z" repId="602" repVal="-0.566420847" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE (Solar elevation)"/>
-       </Event>
-       <Event Seq="3" Start="2014-10-10T10:10:10Z" Search="1" reports="3" Id="610" cost="0ms" Val1="60" Val2="0" Val3="0">
-        <Report no="1" time="2014-10-10T17:06:04Z" repId="610" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET"/>
-        <Report no="2" time="2014-10-10T17:06:04Z" repId="611" repVal="257.770941159" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET (Solar azimuth)"/>
-        <Report no="3" time="2014-10-10T17:06:04Z" repId="612" repVal="-0.56637746" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET (Solar elevation)"/>
-       </Event>
-      </astrodata>
+     <astrodata xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://astro.met.no" xsi:schemaLocation="http://astro.met.no/astro event.xsd">
+     <meta licenseurl="1"/>
+      <Event Seq="1" Start="2014-10-10T10:10:10Z" Search="1" reports="3" Id="600" cost="1ms" Val1="60" Val2="0" Val3="0">
+       <Report no="1" time="2014-10-11T06:29:11Z" repId="600" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE"/>
+       <Report no="2" time="2014-10-11T06:29:11Z" repId="602" repVal="102.656930789" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE (Solar azimuth)"/>
+       <Report no="3" time="2014-10-11T06:29:11Z" repId="603" repVal="149351863.289869844" hint="2014/10/11 06:29:11 LOCAL DIURNAL SUN RISE (Solar range)"/>
+      </Event>
+      <Event Seq="3" Start="2014-10-10T10:10:10Z" Search="1" reports="3" Id="610" cost="1ms" Val1="60" Val2="0" Val3="0">
+       <Report no="1" time="2014-10-10T17:06:04Z" repId="610" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET"/>
+       <Report no="2" time="2014-10-10T17:06:04Z" repId="612" repVal="257.770941159" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET (Solar azimuth)"/>
+       <Report no="3" time="2014-10-10T17:06:04Z" repId="613" repVal="149375450.740624845" hint="2014/10/10 17:06:04 LOCAL DIURNAL SUN SET (Solar range)"/>
+      </Event>
+     </astrodata>
 
 ***
 
@@ -103,16 +105,16 @@ URL arguments:
 XML output:
 * **repId**=80 : **repVal** = \<Hours visible moon in period\>;
 * **repId**=81 : Moon rise;
-* **repId**=84 : **repVal** = \<Lunar azimuth (deg)\>;
-* **repId**=85 : **repVal** = \<Lunar elevation (deg)\>;
-* **repId**=86 : **repVal** = \<Lunar illumination (%)\>;
-* **repId**=87 : Moon set;
-* **repId**=90 : **repVal** = \<Lunar azimuth (deg)\>;
-* **repId**=91 : **repVal** = \<Lunar elevation (deg)\>;
-* **repId**=92 : **repVal** = \<Lunar illumination (%)\>;
+* **repId**=85 : **repVal** = \<Lunar azimuth (deg)\>;
+* **repId**=86 : **repVal** = \<Lunar range (km)\>;
+* **repId**=87 : **repVal** = \<Lunar illumination (%)\>;
+* **repId**=88 : Moon set;
+* **repId**=92 : **repVal** = \<Lunar azimuth (deg)\>;
+* **repId**=93 : **repVal** = \<Lunar range (km)\>;
+* **repId**=94 : **repVal** = \<Lunar illumination (%)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=105;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=105;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2015-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2015-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;)).
  
 ***
 
@@ -146,10 +148,13 @@ XML report output:
     > **repVal** =-90:"100% shadow";<br />
     > **repVal** =0:"50% shadow";<br />
     > **repVal** =90:"0% shadow";
+* **repId**=105 : **repVal** = \<Lunar elevation (deg)\>;
+* **repId**=106 : **repVal** = \<Lunar azimuth (deg)\>;
+* **repId**=107 : **repVal** = \<Lunar range (km)\>;
 
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=100;)).
  
 ***
 
@@ -163,7 +168,7 @@ Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10
 * **eventVal4**=\<Time increment (days)\>;
 
 XML output:
-* **repId**=110 : **repVal** = \<Moon elevation of upper limb (deg)\>;
+* **repId**=110 : **repVal** = \<Moon elevation (deg)\>;
 * **repId**=111 : **repVal** = \<Moon azimuth (deg)\>;
 * **repId**=112 : **repVal** = \<Moon range (km)\>;
 * **repId**=113 : **repVal** = \<Shadow clock angle (deg)\>;
@@ -181,8 +186,8 @@ XML output:
     > 50<=**repVal**<75: "waning gibbous";<br />
     > 75<=**repVal**<100: "waning crescent";
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=110;)).
 
 ***
  
@@ -202,10 +207,12 @@ XML output:
     > **repVal** \>= 1: "polar day";<br />
     > **repVal** ==0: "no polar effect";<br />
     > **repVal** \<=-1: "polar night";
-* **repId**=122 : **repVal** = \<Sun elevation of upper limb (deg)\>;
+* **repId**=122 : **repVal** = \<Sun elevation (deg)\>;
+* **repId**=123 : **repVal** = \<Sun azimunth (deg)\>;
+* **repId**=124 : **repVal** = \<Sun range (km)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=120;)).
 
 ### 130 - REPORT LOCAL TC EF SUN POSITION AT TIME INCREMENT
 
@@ -217,12 +224,12 @@ URL arguments:
 * **eventVal4**=\<Time increment (days)\>;
 
 XML output:  
-* **repId**=130 : **repVal** = \<Sun elevation of upper limb (deg)\>;
+* **repId**=130 : **repVal** = \<Sun elevation (deg)\>;
 * **repId**=131 : **repVal** = \<Sun azimuth (deg)\>;
 * **repId**=132 : **repVal** = \<Sun range (km)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=130;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=130;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=130;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=130;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=130;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=2;eventStop=2014-10-11T10:10:10Z;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventId=130;)).
 
 ***
 
@@ -237,14 +244,14 @@ URL arguments:
 XML output:  
 * **repId**=140 : **repVal** = \<Hours visible sun in period\>;
 * **repId**=141 : Sun rise;
-* **repId**=142 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=143 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=143 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=144 : **repVal** = \<Solar range (km)\>;
 * **repId**=145 : Sun set;
-* **repId**=146 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=147 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=147 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=148 : **repVal** = \<Solar range (km)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=140;)).
 
 ***
  
@@ -296,8 +303,8 @@ URL arguments:
 XML output:  
 * **repId**=195 : **repVal** = \<Sun range (km)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=195;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=195;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=195;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=195;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=195;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=150;event2Id=160;event3Id=170;event4Id=180;event5Id=190;event6Id=195;)).
 
 ***
 
@@ -383,8 +390,8 @@ URL arguments:
 XML output:  
 * **repId**=280 : Event found;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=210;event2Id=220;event3Id=230;event4Id=240;event5Id=250;event5Val1=54.321;event6Id=260;event7Id=270;event8Id=280;event8Val1=12.345;event9Id=200;event10Id=205;)).
 
 ***
 
@@ -421,8 +428,8 @@ XML output:
 * **repId**=296 : Event found;
 
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=290;event2Id=292;event3Id=294;event4Id=296;event5Id=200;event6Id=205;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=290;event2Id=292;event3Id=294;event4Id=296;event5Id=200;event6Id=205;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=290;event2Id=292;event3Id=294;event4Id=296;event5Id=200;event6Id=205;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=290;event2Id=292;event3Id=294;event4Id=296;event5Id=200;event6Id=205;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=290;event2Id=292;event3Id=294;event4Id=296;event5Id=200;event6Id=205;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=290;event2Id=292;event3Id=294;event4Id=296;event5Id=200;event6Id=205;)).
 
 ***
 
@@ -458,8 +465,8 @@ URL arguments:
 XML output:  
 * **repId**=330 : Event found;
       
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=300;event2Id=310;event3Id=320;event4Id=330;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=300;event2Id=310;event3Id=320;event4Id=330;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=300;event2Id=310;event3Id=320;event4Id=330;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=300;event2Id=310;event3Id=320;event4Id=330;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=300;event2Id=310;event3Id=320;event4Id=330;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=300;event2Id=310;event3Id=320;event4Id=330;)).
 
 ***
 
@@ -495,8 +502,8 @@ URL arguments:
 XML output:  
 * **repId**=370 : Event found;
       
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=340;event2Id=350;event3Id=360;event4Id=370;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=340;event2Id=350;event3Id=360;event4Id=370;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=340;event2Id=350;event3Id=360;event4Id=370;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=340;event2Id=350;event3Id=360;event4Id=370;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=340;event2Id=350;event3Id=360;event4Id=370;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=340;event2Id=350;event3Id=360;event4Id=370;)).
 
 ***
 
@@ -532,8 +539,8 @@ URL arguments:
 XML output:  
 * **repId**=410 : Event found;
       
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=380;event2Id=390;event3Id=400;event4Id=410;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=380;event2Id=390;event3Id=400;event4Id=410;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=380;event2Id=390;event3Id=400;event4Id=410;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=380;event2Id=390;event3Id=400;event4Id=410;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=380;event2Id=390;event3Id=400;event4Id=410;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=380;event2Id=390;event3Id=400;event4Id=410;)).
 ***
 
 ### 420 - DETECT JUPITER CONJUNCTION
@@ -568,8 +575,8 @@ URL arguments:
 XML output:  
 * **repId**=450 : Event found;
       
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=420;event2Id=430;event3Id=440;event4Id=450;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=420;event2Id=430;event3Id=440;event4Id=450;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=420;event2Id=430;event3Id=440;event4Id=450;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=420;event2Id=430;event3Id=440;event4Id=450;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=420;event2Id=430;event3Id=440;event4Id=450;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=420;event2Id=430;event3Id=440;event4Id=450;)).
 
 ***
 
@@ -605,8 +612,8 @@ URL arguments:
 XML output:  
 * **repId**=490 : Event found;
       
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=460;event2Id=470;event3Id=480;event4Id=490;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=460;event2Id=470;event3Id=480;event4Id=490;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=460;event2Id=470;event3Id=480;event4Id=490;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=460;event2Id=470;event3Id=480;event4Id=490;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=460;event2Id=470;event3Id=480;event4Id=490;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=460;event2Id=470;event3Id=480;event4Id=490;)).
 
 ***
 
@@ -628,8 +635,8 @@ XML output:
 * **repId**=520 : Transit starts;
 * **repId**=521 : Transit ends;
       
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=500;event2Id=520;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=500;event2Id=520;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=500;event2Id=520;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=500;event2Id=520;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=500;event2Id=520;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=500;event2Id=520;)).
 
 ***
 
@@ -663,8 +670,8 @@ XML output:
 * **repId**=565 : Umbra contact stops (U4);
 * **repId**=566 : Penumbra contact stops (P2);
       
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=550;event1Val1=10.0;event1Val2=100.0;event2Id=560;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=550;event1Val1=10.0;event1Val2=100.0;event2Id=560;) 
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=550;event1Val1=10.0;event1Val2=100.0;event2Id=560;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=550;event1Val1=10.0;event1Val2=100.0;event2Id=560;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=550;event1Val1=10.0;event1Val2=100.0;event2Id=560;) 
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=550;event1Val1=10.0;event1Val2=100.0;event2Id=560;)).
 
 ***
 
@@ -678,8 +685,8 @@ URL arguments:
 
 XML output:  
 * **repId**=600 : Event found;
-* **repId**=601 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=602 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=602 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=603 : **repVal** = \<Solar range (km)\>;
 
 ### 610 - DETECT LOCAL DIURNAL SUN SET
 
@@ -691,8 +698,8 @@ URL arguments:
 
 XML output:  
 * **repId**=610 : Event found;
-* **repId**=611 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=612 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=612 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=613 : **repVal** = \<Solar range (km)\>;
 
 ### 620 - DETECT LOCAL DIURNAL MAXIMUM SOLAR ELEVATION
 
@@ -703,9 +710,9 @@ URL arguments:
 * **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
 
 XML output:  
-* **repId**=620 : **repVal** = \<Maximum solar elevation of upper limb (deg)\>;
-* **repId**=621 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=622 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=620 : **repVal** = \<Maximum solar elevation (deg)\>;
+* **repId**=622 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=623 : **repVal** = \<Solar elevation (deg)\>;
 
 ### 630 - DETECT LOCAL DIURNAL MINIMUM SOLAR ELEVATION
 
@@ -716,12 +723,12 @@ URL arguments:
 * **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
 
 XML output:  
-* **repId**=630 : **repVal** = \<Minimum solar elevation of upper limb (deg)\>;
-* **repId**=631 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=632 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=630 : **repVal** = \<Minimum solar elevation (deg)\>;
+* **repId**=632 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=633 : **repVal** = \<Solar elevation (deg)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)).
 
 ***
 
@@ -735,8 +742,8 @@ URL arguments:
 
 XML output:  
 * **repId**=640 : Event found;
-* **repId**=641 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=642 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=642 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=643 : **repVal** = \<Solar range (km)\>;
 
 ### 650 - DETECT LOCAL DIURNAL CIVIL TWILIGHT STOP
 
@@ -748,8 +755,8 @@ URL arguments:
 
 XML output:  
 * **repId**=650 : Event found;
-* **repId**=651 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=652 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=652 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=653 : **repVal** = \<Solar range (km)\>;
 
 ### 660 - DETECT LOCAL DIURNAL NAUTICAL TWILIGHT START
 
@@ -761,8 +768,8 @@ URL arguments:
 
 XML output:  
 * **repId**=660 : Event found;
-* **repId**=661 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=662 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=662 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=663 : **repVal** = \<Solar range (km)\>;
 
 ### 670 - DETECT LOCAL DIURNAL NAUTICAL TWILIGHT STOP
 
@@ -774,8 +781,8 @@ URL arguments:
 
 XML output:  
 * **repId**=670 : Event found;
-* **repId**=671 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=672 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=672 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=673 : **repVal** = \<Solar range (km)\>;
 
 ### 680 - DETECT LOCAL DIURNAL ASTRONOMICAL TWILIGHT START
 
@@ -787,8 +794,8 @@ URL arguments:
 
 XML output:  
 * **repId**=680 : Event found;
-* **repId**=681 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=682 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=682 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=683 : **repVal** = \<Solar range (km)\>;
 
 ### 690 - DETECT LOCAL DIURNAL ASTRONOMICAL TWILIGHT STOP
 
@@ -800,8 +807,8 @@ URL arguments:
 
 XML output:  
 * **repId**=690 : Event found;
-* **repId**=691 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=692 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=692 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=693 : **repVal** = \<Solar range (km)\>;
 
 ### 700 - DETECT LOCAL DIURNAL NIGHT START
 
@@ -813,8 +820,8 @@ URL arguments:
 
 XML output:  
 * **repId**=700 : Event found;
-* **repId**=701 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=702 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=702 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=703 : **repVal** = \<Solar range (km)\>;
 
 ### 710 - DETECT LOCAL DIURNAL NIGHT STOP
 
@@ -826,11 +833,11 @@ URL arguments:
 
 XML output:  
 * **repId**=710 : Event found;
-* **repId**=711 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=712 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=712 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=713 : **repVal** = \<Solar range (km)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=640;event2Id=650;event3Id=660;event4Id=670;event5Id=680;event6Id=690;event7Id=700;event8Id=710;)).
 
 ***
 
@@ -870,8 +877,8 @@ URL arguments:
 XML output:  
 * **repId**=770 : Event found;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=12.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event2Val4=11.1;event2Id=760;event3Val4=12.0;event3Id=770;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=12.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event2Val4=11.1;event2Id=760;event3Val4=12.0;event3Id=770;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=12.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event2Val4=11.1;event2Id=760;event3Val4=12.0;event3Id=770;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=12.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event2Val4=11.1;event2Id=760;event3Val4=12.0;event3Id=770;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=12.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event2Val4=11.1;event2Id=760;event3Val4=12.0;event3Id=770;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=12.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=750;event2Val4=11.1;event2Id=760;event3Val4=12.0;event3Id=770;)).
 
 ***
 
@@ -886,9 +893,9 @@ URL arguments:
 
 XML output:  
 * **repId**=800 : Event found;
-* **repId**=803 : **repVal** = \<Lunar azimuth (deg)\>;
-* **repId**=804 : **repVal** = \<Lunar elevation (deg)\>;
-* **repId**=805 : **repVal** = \<Lunar illumination (%)\>;
+* **repId**=804 : **repVal** = \<Lunar azimuth (deg)\>;
+* **repId**=805 : **repVal** = \<Lunar range (km)\>;
+* **repId**=806 : **repVal** = \<Lunar illumination (%)\>;
 
 ### 810 - DETECT LOCAL DIURNAL MOON SET
 
@@ -900,9 +907,9 @@ URL arguments:
 
 XML output:  
 * **repId**=810 : Event found;
-* **repId**=813 : **repVal** = \<Lunar azimuth (deg)\>;
-* **repId**=814 : **repVal** = \<Lunar elevation (deg)\>;
-* **repId**=815 : **repVal** = \<Lunar illumination (%)\>;
+* **repId**=814 : **repVal** = \<Lunar azimuth (deg)\>;
+* **repId**=815 : **repVal** = \<Lunar range (km)\>;
+* **repId**=816 : **repVal** = \<Lunar illumination (%)\>;
 
 ### 820 - DETECT LOCAL DIURNAL MAXIMUM MOON ELEVATION
 
@@ -913,10 +920,10 @@ URL arguments:
 * **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
 
 XML output:  
-* **repId**=820 : **repVal** = \<Maximum moon elevation of upper limb (deg)\>;
-* **repId**=823 : **repVal** = \<Lunar azimuth (deg)\>;
-* **repId**=824 : **repVal** = \<Lunar elevation (deg)\>;
-* **repId**=825 : **repVal** = \<Lunar illumination (%)\>;
+* **repId**=820 : **repVal** = \<Maximum moon elevation (deg)\>;
+* **repId**=824 : **repVal** = \<Lunar azimuth (deg)\>;
+* **repId**=825 : **repVal** = \<Lunar range (km)\>;
+* **repId**=826 : **repVal** = \<Lunar illumination (%)\>;
 
 ### 830 - DETECT LOCAL DIURNAL MINIMUM MOON ELEVATION
 
@@ -927,10 +934,10 @@ URL arguments:
 * **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
 
 XML output:  
-* **repId**=830 : **repVal** = \<Minimum moon elevation of upper limb (deg)\>;
-* **repId**=833 : **repVal** = \<Lunar azimuth (deg)\>;
-* **repId**=834 : **repVal** = \<Lunar elevation (deg)\>;
-* **repId**=835 : **repVal** = \<Lunar illumination (%)\>;
+* **repId**=830 : **repVal** = \<Minimum moon elevation (deg)\>;
+* **repId**=834 : **repVal** = \<Lunar azimuth (deg)\>;
+* **repId**=835 : **repVal** = \<Lunar range (km)\>;
+* **repId**=836 : **repVal** = \<Lunar illumination (%)\>;
 
 ### 840 - DETECT LOCAL DIURNAL MOON AZIMUTH (0=NORTH, 90=EAST)
 
@@ -944,8 +951,8 @@ URL arguments:
 XML output:  
 * **repId**=840 : Event found;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=90;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=800;event2Id=810;event3Id=820;event4Id=830;event5Id=840;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=90;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=800;event2Id=810;event3Id=820;event4Id=830;event5Id=840;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=90;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=800;event2Id=810;event3Id=820;event4Id=830;event5Id=840;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=90;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=800;event2Id=810;event3Id=820;event4Id=830;event5Id=840;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=90;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=800;event2Id=810;event3Id=820;event4Id=830;event5Id=840;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=90;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=800;event2Id=810;event3Id=820;event4Id=830;event5Id=840;)).
 
 ***
       
@@ -960,8 +967,8 @@ URL arguments:
 XML output:  
 * **repId**=900 : Event found;
 * **repId**=901 : Previous sun rise;
-* **repId**=902 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=903 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=903 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=904 : **repVal** = \<Solar range (km)\>;
 
 ### 910 - DETECT LOCAL POLAR SUN DAY STOP
 
@@ -974,8 +981,8 @@ URL arguments:
 XML output:  
 * **repId**=910 : Event found;
 * **repId**=911 : Next sun set;
-* **repId**=912 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=913 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=913 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=914 : **repVal** = \<Solar range (km)\>;
 
 ### 920 - DETECT LOCAL POLAR SUN NIGHT START
 
@@ -988,8 +995,8 @@ URL arguments:
 XML output:  
 * **repId**=920 : Event found;
 * **repId**=921 : Previous sun set;
-* **repId**=922 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=923 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=923 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=924 : **repVal** = \<Solar range (km)\>;
 
 
 ### 930 - DETECT LOCAL POLAR SUN NIGHT STOP
@@ -1003,11 +1010,11 @@ URL arguments:
 XML output:  
 * **repId**=930 : Event found;
 * **repId**=931 : Next sun rise;
-* **repId**=932 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=933 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=933 : **repVal** = \<Solar azimuth (deg)\>;
+* **repId**=934 : **repVal** = \<Solar range (km)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=70.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=900;event2Id=910;event3Id=920;event4Id=930;)).
 
 ***
 
@@ -1059,8 +1066,8 @@ XML output:
 * **repId**=970 : Event found;
 * **repId**=971 : Next moon rise;
  
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=75.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=75.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=75.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=75.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=75.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=75.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=940;event2Id=950;event3Id=960;event4Id=970;)).
 
 ***
 
@@ -1096,8 +1103,8 @@ XML output:
 * **repId**=993 : Total solar eclipse stops;
 * **repId**=994 : Partial solar eclipse stops;
  
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=980;event1Val4=10.0;event1Val5=100.0;event2Id=990;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=980;event1Val4=10.0;event1Val5=100.0;event2Id=990;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=980;event1Val4=10.0;event1Val5=100.0;event2Id=990;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=980;event1Val4=10.0;event1Val5=100.0;event2Id=990;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=980;event1Val4=10.0;event1Val5=100.0;event2Id=990;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=980;event1Val4=10.0;event1Val5=100.0;event2Id=990;)).
 
 ***
 
@@ -1147,8 +1154,8 @@ XML output:
 * **repId**=1091 : **repVal** = \<Pluto azimuth (deg)\>;
 * **repId**=1092 : **repVal** = \<Pluto range (km)\>;
 
-Example: [http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventId=1000;](http://astro.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventId=1000;)
-([astro-test](http://astro-test.met.no/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventVal5=3;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventId=1000;)).
+Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventId=1000;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventId=1000;)
+([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventVal4=0.1;eventVal5=3;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventId=1000;)).
 
 ***
 
