@@ -454,6 +454,17 @@ Note that **astro-api** system files are here located in the perl library search
 * astro-a2    http://157.249.72.241/astro   ssh ubuntu@157.249.72.241 [client](http://157.249.72.241/astro) [event](http://157.249.72.241/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.72.241/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00;days=1;) [small](http://157.249.72.241/astro/cgi-bin/small.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00;days=1;)
 * astro-a1    http://157.249.73.201/astro   ssh ubuntu@157.249.73.201 [client](http://157.249.73.201/astro) [event](http://157.249.73.201/astro/cgi-bin/event.pl/?eventStart=2021-03-11T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80) [short](http://157.249.73.201/astro/cgi-bin/short.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00;days=1;) [small](http://157.249.73.201/astro/cgi-bin/small.pl?lat=60&lon=10&date=2021-03-11&offset=+01:00;days=1;)
 
+### 1.0 servers
+
+* astro-1.0-a1 http://157.249.73.189/astro ssh -X ubuntu@157.249.73.189
+* astro-1.0-a2 http://157.249.72.177/astro ssh -X ubuntu@157.249.72.177
+* astro-1.0-a3 http://157.249.74.111/astro ssh -X ubuntu@157.249.74.111
+* astro-1.0-a4 http://157.249.76.11/astro  ssh -X ubuntu@157.249.76.11
+* astro-1.0-b1 http://157.249.77.193/astro ssh -X ubuntu@157.249.77.193
+* astro-1.0-b2 http://157.249.76.190/astro ssh -X ubuntu@157.249.76.190
+* astro-1.0-b3 http://157.249.74.206/astro ssh -X ubuntu@157.249.74.206
+* astro-1.0-b4 http://157.249.77.205/astro ssh -X ubuntu@157.249.77.205
+
 ### Old servers
 
 Datarom-A:
