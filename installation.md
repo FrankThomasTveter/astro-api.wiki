@@ -200,11 +200,13 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
 ### Optional, for optimal performance install `mod_perl`
 
-    sudo apt-get -y install libapache2-mod-perl2
-   
-    # sudo apt install aptitude
+    sudo su
 
-    # sudo aptitude install libapache2-mod-perl2
+    apt-get -y install libapache2-mod-perl2
+   
+    # apt install aptitude
+
+    # aptitude install libapache2-mod-perl2
 
     ### Add mod_perl
 
