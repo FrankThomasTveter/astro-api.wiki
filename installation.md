@@ -350,8 +350,10 @@ Edit `/etc/apache2/apache2.conf` and add `%D` in the "LogFormat" strings (usuall
 
 Changes to `/etc/logrotate.d/apache2`
 
-     daily => hourly
-     rotate 14 => rotate 2
+     # daily => hourly
+     sudo perl -pi -w -e 's|daily|hourly|g;' /etc/logrotate.d/apache2
+     # rotate 14 => rotate 2
+     sudo perl -pi -w -e 's|rotate 14|rotate 2|g;' /etc/logrotate.d/apache2
 
 Run these commands:
 
