@@ -155,6 +155,8 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
     sudo apt-get -y install apache2
 
+    ###sudo apt-get -y install libapache2-request-perl
+
     sudo mkdir /var/www/cgi-bin  
 
     cd /etc/apache2/
