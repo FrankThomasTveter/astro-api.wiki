@@ -354,7 +354,7 @@ Edit `/etc/apache2/apache2.conf` and add `%D` in the "LogFormat" strings (usuall
 
     sudo perl -pi -w -e 's|\"" combined|\" %D" combined|g;' /etc/apache2/apache2.conf
 
-### Log rotate
+### Log rotate (delete old logs)
 
 Changes to `/etc/logrotate.d/apache2`
 
@@ -365,10 +365,9 @@ Changes to `/etc/logrotate.d/apache2`
      # rotate 14 => rotate 2
      sudo perl -pi -w -e 's|rotate 14|rotate 2|g;' /etc/logrotate.d/apache2
 
-### Alternative (delete old logs)
+Alternative
 
-
-      cat << EOF > /etc/logrotate.d/apache2
+      sudo cat << EOF > /etc/logrotate.d/apache2
       /var/log/apache2/*.log {
         hourly
         missingok
@@ -394,8 +393,8 @@ Changes to `/etc/logrotate.d/apache2`
 
 Finally run these commands:
 
-     /usr/sbin/logrotate -d /etc/logrotate.d/apache2 # check
-     /usr/sbin/logrotate -f /etc/logrotate.d/apache2 # run
+     sudo /usr/sbin/logrotate -d /etc/logrotate.d/apache2 # check
+     sudo /usr/sbin/logrotate -f /etc/logrotate.d/apache2 # run
 
      sudo cp /etc/cron.daily/logrotate /etc/cron.hourly/
      sudo systemctl restart cron
