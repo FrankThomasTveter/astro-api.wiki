@@ -152,7 +152,16 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
     ###sudo apt-get -y install libapache2-request-perl
 
-### Configure apache2
+
+Move the astro-api html and cgi-bin code to their dedicated apache2 directories (only do this if you are installing apache2):
+
+    sudo mv /astro/astro-api/html/astro     /var/www/html  
+    sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
+
+    chmod a+x /var/www/cgi-bin/astro/short.pl  # temporary bugfix...
+
+
+### Configure apache2 (assuming we will install mod_perl)
 
     sudo mkdir /var/www/cgi-bin  
 
@@ -191,7 +200,7 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
     #ls -l /etc/apache2/mods-enabled/ | grep cgi
 
-    apachectl -t  
+    sudo apachectl -t  
 
     tail -f /var/log/apache2/error.log
 
@@ -247,13 +256,6 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 Kill the `sudo su` shell:
 
     Ctrl + d
-
-Move the html and cgi-bin code to their dedicated apache2 directories (only do this if you are installing apache2):
-
-    sudo mv /astro/astro-api/html/astro     /var/www/html  
-    sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
-
-    chmod a+x /var/www/cgi-bin/astro/short.pl  # temporary bugfix...
 
 (Re)start apache2 webserver
 
