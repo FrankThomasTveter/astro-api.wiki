@@ -259,6 +259,7 @@ Kill the `sudo su` shell:
 (Re)start apache2 webserver
 
     sudo service apache2 restart
+    # remember to add logrotate and monitoring!!
 
 The apache2 webserver should now be running and available under your [localhost](http://localhost/index.html).
 
