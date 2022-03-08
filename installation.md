@@ -36,10 +36,9 @@ Note that a convenient approach to the installation of astro-api is to use [Dock
     ### you need the following for the pre-relase:
     # sudo apt-get install -y libdatetime-perl libxml-libxml-perl
 
-    ## used by cgi-bin/short.pl (libapreq is not used in newer versions)...
+    ## used by cgi-bin/short.pl
     sudo apt-get install -y libxml-libxslt-perl  libdatetime-perl libapache2-request-perl
-
-    sudo apt-get install libapreq2-dev libapache2-mod-apreq2   # not used in later versions of astro-api
+    sudo apt-get install -y libapreq2-dev libapache2-mod-apreq2   # not used in later versions of astro-api
 
     sudo cpan XML::XML2JSON   ############### need to press [enter] here
 
