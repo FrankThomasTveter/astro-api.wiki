@@ -155,6 +155,7 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
 Move the astro-api html and cgi-bin code to their dedicated apache2 directories (only do this if you are installing apache2):
 
+    sudo mkdir /var/www/cgi-bin
     sudo mv /astro/astro-api/html/astro     /var/www/html  
     sudo mv /astro/astro-api/cgi-bin/astro  /var/www/cgi-bin  
 
