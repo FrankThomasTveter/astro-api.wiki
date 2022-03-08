@@ -15,11 +15,10 @@ Note that a convenient approach to the installation of astro-api is to use [Dock
 ### Make sure X11 works with `sudo`
 
       xauth list | grep unix`echo $DISPLAY | cut -c10-12` > /tmp/xauth
-      sudo su
-      xauth add `cat /tmp/xauth` # OK to complain over missing: /root/.Xauthority
+      sudo xauth add `cat /tmp/xauth` # OK to complain over missing: /root/.Xauthority
 
       # test that X11 works with sudo
-      apt install -y x11-apps
+      sudo apt install -y x11-apps
       xclock
 
       Ctrl + d
