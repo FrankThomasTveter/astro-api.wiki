@@ -146,8 +146,6 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
 ### Install apache2
 
-    sudo su
-
     sudo dpkg --configure -a
 
     sudo apt-get -y install apache2
@@ -165,7 +163,7 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
     cd sites-enabled/
 
     # emacs 000-default.conf
-    perl -pi -w -e 's|DocumentRoot \/var\/www\/html
+    sudo perl -pi -w -e 's|DocumentRoot \/var\/www\/html
     |DocumentRoot \/var\/www\/html
             ScriptAlias \"\/astro\/cgi-bin\/\" \"\/var\/www\/cgi-bin\/astro\/\"
             <Directory \"\/var\/www\/cgi-bin\/astro\/\">
@@ -185,11 +183,11 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
 
     ### Add "Header" module if you are using CORS access: 
-    cd /etc/apache2/mods-available/; a2enmod headers
+    cd /etc/apache2/mods-available/; sudo a2enmod headers
 
-    ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
+    sudo ln -s /etc/apache2/mods-available/cgid.load /etc/apache2/mods-enabled/
 
-    ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
+    sudo ln -s /etc/apache2/mods-available/cgid.conf /etc/apache2/mods-enabled/
 
     #ls -l /etc/apache2/mods-enabled/ | grep cgi
 
@@ -201,18 +199,17 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
 ### Optional, for optimal performance install `mod_perl`
 
-    sudo su
-
-    apt-get -y install libapache2-mod-perl2
+    sudo apt-get -y install libapache2-mod-perl2
    
-    # apt install aptitude
+    # sudo apt install aptitude
 
-    # aptitude install libapache2-mod-perl2
+    # sudo aptitude install libapache2-mod-perl2
 
 ### Optional, configure `mod_perl`
 
     ### Add mod_perl
 
+    sudo su
     cat << EOF >> /etc/apache2/conf-available/mod_perl.conf 
 
     PerlSwitches -w
