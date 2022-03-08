@@ -358,12 +358,44 @@ Edit `/etc/apache2/apache2.conf` and add `%D` in the "LogFormat" strings (usuall
 
 Changes to `/etc/logrotate.d/apache2`
 
+     apt-get install logrotate
+
      # daily => hourly
      sudo perl -pi -w -e 's|daily|hourly|g;' /etc/logrotate.d/apache2
      # rotate 14 => rotate 2
      sudo perl -pi -w -e 's|rotate 14|rotate 2|g;' /etc/logrotate.d/apache2
 
-Run these commands:
+### Alternative (delete old logs)
+
+
+      cat << EOF > /etc/logrotate.d/apache2
+      /var/log/apache2/*.log {
+        hourly
+        missingok
+        rotate 2
+        compress
+        delaycompress
+        notifempty
+        create 640 root adm
+        sharedscripts
+        postrotate
+                if /etc/init.d/apache2 status > /dev/null ; then \
+                    /etc/init.d/apache2 reload > /dev/null; \
+                fi;
+        endscript
+        prerotate
+                if [ -d /etc/logrotate.d/httpd-prerotate ]; then \
+                        run-parts /etc/logrotate.d/httpd-prerotate; \
+                fi; \
+        endscript
+      }
+      EOF
+
+
+Finally run these commands:
+
+     /usr/sbin/logrotate -d /etc/logrotate.d/apache2 # check
+     /usr/sbin/logrotate -f /etc/logrotate.d/apache2 # run
 
      sudo cp /etc/cron.daily/logrotate /etc/cron.hourly/
      sudo systemctl restart cron
@@ -709,36 +741,6 @@ Add cpu-load and web-server check on your `astro-api` server:
       sudo service sensu-client stop
 
 ## Maintenance
-### Logrotate (delete old logs)
-
-      apt-get install logrotate
-
-      cat << EOF > /etc/logrotate.d/apache2
-      /var/log/apache2/*.log {
-        hourly
-        missingok
-        rotate 2
-        compress
-        delaycompress
-        notifempty
-        create 640 root adm
-        sharedscripts
-        postrotate
-                if /etc/init.d/apache2 status > /dev/null ; then \
-                    /etc/init.d/apache2 reload > /dev/null; \
-                fi;
-        endscript
-        prerotate
-                if [ -d /etc/logrotate.d/httpd-prerotate ]; then \
-                        run-parts /etc/logrotate.d/httpd-prerotate; \
-                fi; \
-        endscript
-      }
-      EOF
-
-      /usr/sbin/logrotate -d /etc/logrotate.d/apache # check
-
-      /usr/sbin/logrotate -f /etc/logrotate.d/apache # run
 
 ### LogFormat (log access times)
 
