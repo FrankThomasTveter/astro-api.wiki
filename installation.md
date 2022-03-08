@@ -164,8 +164,6 @@ Move the astro-api html and cgi-bin code to their dedicated apache2 directories 
 
 ### Configure apache2 (assuming we will install mod_perl)
 
-    sudo mkdir /var/www/cgi-bin  
-
     cd /etc/apache2/
     
     ls
