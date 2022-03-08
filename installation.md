@@ -212,6 +212,8 @@ The binary programs can be used to create custom `JPLEPH.405` files (`asc2eph.bi
 
     # aptitude install libapache2-mod-perl2
 
+### Optional, configure `mod_perl`
+
     ### Add mod_perl
 
     cat << EOF >> /etc/apache2/conf-available/mod_perl.conf 
