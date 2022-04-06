@@ -1,4 +1,6 @@
 ### Notifications
+`2022.04.01` FTT: Processing moved to ostack. Servers are now internal, only astro.met.no and astro-test.met.no are external.
+
 `2021.11.23` FTT: The process to point `astro.met.no` and `astro-test.met.no` aliases to the new servers will start this week. Please note that cosmetic changes to the XML-format may occur.
 
 `2021.03.04` FTT: Preparations to migrate servers to Ostack platform will start next week. No changes to operational servers at this time. This is just a warning of major changes (new IP, upgrade to latest astro-api) coming within a few weeks.
