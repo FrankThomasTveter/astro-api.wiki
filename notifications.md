@@ -1,4 +1,6 @@
 ### Notifications
+`2022.04.22` FTT: Note change in elevation, azimuth and range -indexes in main branch. This will not affect production. Changes are available on astro-test.met.no, and will be pushed to demo next week.
+
 `2022.04.01` FTT: Processing moved to ostack. Servers are now internal, only astro.met.no and astro-test.met.no are external.
 
 `2021.11.23` FTT: The process to point `astro.met.no` and `astro-test.met.no` aliases to the new servers will start this week. Please note that cosmetic changes to the XML-format may occur.
