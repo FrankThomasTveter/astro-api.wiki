@@ -103,11 +103,11 @@ URL arguments:
 XML output:
 * **repId**=80 : **repVal** = \<Hours visible moon in period\>;
 * **repId**=81 : **repVal** = \<Moon rise * Lunar azimuth (deg)\>;
-* **repId**=82 : **repVal** = \<Moon rise *Lunar range (km)\>;
-* **repId**=83 : **repVal** = \<Moon rise *Lunar illumination (%)\>;
-* **repId**=84 : **repVal** = \<Moon set *Lunar azimuth (deg)\>;
-* **repId**=85 : **repVal** = \<Moon set *Lunar range (km)\>;
-* **repId**=86 : **repVal** = \<Moon set *Lunar illumination (%)\>;
+* **repId**=82 : **repVal** = \<Moon rise * Lunar range (km)\>;
+* **repId**=83 : **repVal** = \<Moon rise * Lunar illumination (%)\>;
+* **repId**=84 : **repVal** = \<Moon set * Lunar azimuth (deg)\>;
+* **repId**=85 : **repVal** = \<Moon set * Lunar range (km)\>;
+* **repId**=86 : **repVal** = \<Moon set * Lunar illumination (%)\>;
 
 Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;) 
 ([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-10-10T10:10:10Z;eventSearch=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;event1Id=80;)).
