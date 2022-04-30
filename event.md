@@ -98,7 +98,7 @@ URL arguments:
 * **eventid**=80;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:
 * **repId**=80 : **repVal** = \<Hours visible moon in period\>;
@@ -120,15 +120,15 @@ URL arguments:
 * **eventid**=100;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML report output:  
 * **repId**=100 : **repVal** = \<Lunar elevation (deg)\>;
 * **repId**=101 : **repVal** = \<Lunar azimuth (deg)\>;
 * **repId**=102 : **repVal** = \<Lunar range (km)\>;
 * **repId**=103 : **repVal** = \<Moon diurnal state\> 
-    > **repVal** >= 1: "moon is above horison";<br />
-    > **repVal** <=-1: "moon is below";
+    > **repVal** >= 1: "moon is above horizon";<br />
+    > **repVal** <=-1: "moon is below horizon";
 * **repId**=104 : **repVal** = \<Moon polar state\>
     > **repVal** >= 1: "lunar polar day";<br />
     > **repVal** ==0: "no lunar polar effect";<br />
@@ -160,7 +160,7 @@ Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventStart=2014-
 * **eventid**=110;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 * **eventVal4**=\<Time increment (days)\>;
 
 XML output:
@@ -193,14 +193,14 @@ URL arguments:
 * **eventid**=120;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=120 : **repVal** = \<Sun elevation (deg)\>;
-* **repId**=121 : **repVal** = \<Sun azimunth (deg)\>;
+* **repId**=121 : **repVal** = \<Sun azimuth (deg)\>;
 * **repId**=122 : **repVal** = \<Sun range (km)\>;
 * **repId**=123 : **repVal** = \<Sun diurnal state\> 
-    > **repVal** \>= 1: "sun is above horison";<br />
+    > **repVal** \>= 1: "sun is above horizon";<br />
     > **repVal** \<=-1: "sun is below horizon";
 * **repId**=124 : **repVal** = \<Sun polar state\>
     > **repVal** \>= 1: "polar day";<br />
@@ -216,7 +216,7 @@ URL arguments:
 * **eventid**=130;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 * **eventVal4**=\<Time increment (days)\>;
 
 XML output:  
@@ -235,7 +235,7 @@ URL arguments:
 * **eventid**=140;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=140 : **repVal** = \<Hours visible sun in period\>;
@@ -675,7 +675,7 @@ URL arguments:
 * **eventid**=600;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=600 : **repVal** = \<Solar azimuth (deg)\>;
@@ -687,7 +687,7 @@ URL arguments:
 * **eventid**=610;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=610 : **repVal** = \<Solar azimuth (deg)\>;
@@ -699,12 +699,12 @@ URL arguments:
 * **eventid**=620;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=620 : **repVal** = \<Maximum solar elevation (deg)\>;
 * **repId**=621 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=622 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=622 : **repVal** = \<Solar range (deg)\>;
 
 ### 630 - DETECT LOCAL DIURNAL MINIMUM SOLAR ELEVATION
 
@@ -712,12 +712,12 @@ URL arguments:
 * **eventid**=630;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=630 : **repVal** = \<Minimum solar elevation (deg)\>;
 * **repId**=631 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=632 : **repVal** = \<Solar elevation (deg)\>;
+* **repId**=632 : **repVal** = \<Solar range (deg)\>;
 
 Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)
 ([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)).
@@ -730,7 +730,7 @@ URL arguments:
 * **eventid**=640;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=640 : **repVal** = \<Solar azimuth (deg)\>;
@@ -742,7 +742,7 @@ URL arguments:
 * **eventid**=650;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=650 : **repVal** = \<Solar azimuth (deg)\>;
@@ -754,7 +754,7 @@ URL arguments:
 * **eventid**=660;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=660 : **repVal** = \<Solar azimuth (deg)\>;
@@ -766,7 +766,7 @@ URL arguments:
 * **eventid**=670;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=670 : **repVal** = \<Solar azimuth (deg)\>;
@@ -778,7 +778,7 @@ URL arguments:
 * **eventid**=680;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=680 : **repVal** = \<Solar azimuth (deg)\>;
@@ -790,7 +790,7 @@ URL arguments:
 * **eventid**=690;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=690 : **repVal** = \<Solar azimuth (deg)\>;
@@ -802,7 +802,7 @@ URL arguments:
 * **eventid**=700;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=700 : **repVal** = \<Solar azimuth (deg)\>;
@@ -814,7 +814,7 @@ URL arguments:
 * **eventid**=710;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=710 : **repVal** = \<Solar azimuth (deg)\>;
@@ -831,7 +831,7 @@ URL arguments:
 * **eventid**=750;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 * **eventVal4**=\<Sun azimuth (deg)\>;
 
 XML output:  
@@ -843,7 +843,7 @@ URL arguments:
 * **eventid**=760;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 * **eventVal4**=\<Apparent solar time (0 to 24)\>;
 
 XML output:  
@@ -855,7 +855,7 @@ URL arguments:
 * **eventid**=770;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 * **eventVal4**=\<Apparent lunar time (0 to 24)\>;
 
 XML output:  
@@ -873,7 +873,7 @@ URL arguments:
 * **eventid**=800;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=800 : **repVal** = \<Lunar azimuth (deg)\>;
@@ -886,7 +886,7 @@ URL arguments:
 * **eventid**=810;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=810 : **repVal** = \<Lunar azimuth (deg)\>;
@@ -899,7 +899,7 @@ URL arguments:
 * **eventid**=820;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=820 : **repVal** = \<Maximum moon elevation (deg)\>;
@@ -913,7 +913,7 @@ URL arguments:
 * **eventid**=830;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=830 : **repVal** = \<Minimum moon elevation (deg)\>;
@@ -927,7 +927,7 @@ URL arguments:
 * **eventid**=840;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 * **eventVal4**=\<Moon azimuth (deg)\>;
 
 XML output:  
@@ -944,7 +944,7 @@ URL arguments:
 * **eventid**=900;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=900 : Event found;
@@ -957,7 +957,7 @@ URL arguments:
 * **eventid**=910;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=910 : Event found;
@@ -970,7 +970,7 @@ URL arguments:
 * **eventid**=920;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=920 : Event found;
@@ -984,7 +984,7 @@ URL arguments:
 * **eventid**=930;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=930 : Event found;
@@ -1002,7 +1002,7 @@ URL arguments:
 * **eventid**=940;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=940 : Event found;
@@ -1014,7 +1014,7 @@ URL arguments:
 * **eventid**=950;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=950 : Event found;
@@ -1026,7 +1026,7 @@ URL arguments:
 * **eventid**=960;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=960 : Event found;
@@ -1038,7 +1038,7 @@ URL arguments:
 * **eventid**=970;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=970 : Event found;
@@ -1055,7 +1055,7 @@ URL arguments:
 * **eventid**=980;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 * **eventVal4**=\<Minimum occultation (0 to 100)\>;
 * **eventVal5**=\<Maximum occultation (0 to 100)\>;
 
@@ -1074,7 +1074,7 @@ URL arguments:
 * **eventid**=990;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 
 XML output:  
 * **repId**=990 : Partial solar eclipse starts;
@@ -1096,7 +1096,7 @@ URL arguments:
 * **eventid**=1000;
 * **eventVal1**=\<Geographic latitude of observer (deg)\>;
 * **eventVal2**=\<Geographic longitude of observer (deg)\>;
-* **eventVal3**=\<Height of observer above reference ellipsoide (km)\>;
+* **eventVal3**=\<Height of observer above reference ellipsoid (km)\>;
 * **eventVal4**=\<Time increment (days)\>;
 * **eventVal5**=\<Number of planets (0..9)\>;
 
