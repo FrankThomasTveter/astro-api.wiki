@@ -704,7 +704,7 @@ URL arguments:
 XML output:  
 * **repId**=620 : **repVal** = \<Maximum solar elevation (deg)\>;
 * **repId**=621 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=622 : **repVal** = \<Solar range (deg)\>;
+* **repId**=622 : **repVal** = \<Solar range (km)\>;
 
 ### 630 - DETECT LOCAL DIURNAL MINIMUM SOLAR ELEVATION
 
@@ -717,7 +717,7 @@ URL arguments:
 XML output:  
 * **repId**=630 : **repVal** = \<Minimum solar elevation (deg)\>;
 * **repId**=631 : **repVal** = \<Solar azimuth (deg)\>;
-* **repId**=632 : **repVal** = \<Solar range (deg)\>;
+* **repId**=632 : **repVal** = \<Solar range (km)\>;
 
 Example: [http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;](http://157.249.76.102/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)
 ([astro-test](http://157.249.72.176/astro/cgi-bin/event.pl/?debug=1;eventVal1=60.0;eventVal2=0.0;eventVal3=0.0;eventStart=2014-10-10T10:10:10Z;eventSearch=1;event1Id=600;event2Id=610;event3Id=620;event4Id=630;)).
