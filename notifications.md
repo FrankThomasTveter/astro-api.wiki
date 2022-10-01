@@ -1,4 +1,6 @@
 ### Notifications
+`2022.10.01` FTT: Production has been moved to docker containers. Demo an test servers will be running for some time still, but will at some point be turned off without further notice. Thank you all for your understanding and support.
+
 `2022.04.22` FTT: Note change in elevation, azimuth and range -indexes in main branch. This will not affect production. Changes are available on astro-test.met.no, and will be pushed to demo next week.
 
 `2022.04.01` FTT: Processing moved to ostack. Servers are now internal, only astro.met.no and astro-test.met.no are external.
