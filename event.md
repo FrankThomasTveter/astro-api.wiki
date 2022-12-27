@@ -1129,9 +1129,9 @@ XML output:
 * **repId**=1070 : **repVal** = \<Uranus elevation (deg)\>;
 * **repId**=1071 : **repVal** = \<Uranus azimuth (deg)\>;
 * **repId**=1072 : **repVal** = \<Uranus range (km)\>;
-* **repId**=1080 : **repVal** = \<Neptun elevation (deg)\>;
-* **repId**=1081 : **repVal** = \<Neptun azimuth (deg)\>;
-* **repId**=1082 : **repVal** = \<Neptun range (km)\>;
+* **repId**=1080 : **repVal** = \<Neptune elevation (deg)\>;
+* **repId**=1081 : **repVal** = \<Neptune azimuth (deg)\>;
+* **repId**=1082 : **repVal** = \<Neptune range (km)\>;
 * **repId**=1090 : **repVal** = \<Pluto elevation (deg)\>;
 * **repId**=1091 : **repVal** = \<Pluto azimuth (deg)\>;
 * **repId**=1092 : **repVal** = \<Pluto range (km)\>;
