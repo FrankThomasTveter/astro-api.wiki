@@ -64,6 +64,8 @@ Each event contains reports with data attributes:
 
 _Note_ that a new type of report, with a new **repId**, may be added to an event without further notice. It is therefore recommended that you always check the **repId** to make sure it is the type you need, even if there is currently only one type of report present for that event.
 
+_Note_ also that the elevations given are relative to the body center and are not corrected for refraction. The Sun elevation at set/rise is defined as the time when the upper limb is visible on the horizon, i.e. when the elevation of the upper limb equals -refraction (-34/60 [degrees]). The elevation of the upper limb relative to the center is given by (radius/range)*(180/Pi) [degrees]. The elevation of the Sun center at set/rise is therefore not zero, but given by -(34/60  -(radius/range)*(180/Pi) [degrees]. The Sun radius is 682500 km, making the elevation of the Sun center at set/rise about -1 degree.
+
 ***
 
 ### astro-api versions at the demo-, test- and production- servers
