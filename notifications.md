@@ -1,5 +1,7 @@
 ### Notifications
-`2022.10.01` FTT: Production has been moved to docker containers. Demo an test servers will be running for some time still, but will at some point be turned off without further notice. Thank you all for your understanding and support.
+`2023.02.08` FTT: Demo test servers have been turned off. You now need to install astro-api on your own machine to run this service. If this is not an option, please contact user support at met.no/yr.no to check if you may use their api.met.no (which runs astro-api internally). Thank you all for your understanding and support for all these years.
+
+`2022.10.01` FTT: Production has been moved to docker containers. Demo test servers will be running for some time still, but will at some point be turned off without further notice. Thank you all for your understanding and support.
 
 `2022.04.22` FTT: Note change in elevation, azimuth and range -indexes in main branch. This will not affect production. Changes are available on astro-test.met.no, and will be pushed to demo next week.
 
